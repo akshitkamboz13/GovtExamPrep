@@ -1,0 +1,2313 @@
+{
+  "meta": {
+    "title": "Current Affairs (IB ACIO Tier-1)",
+    "count": 187,
+    "lastUpdated": "2025-09-10",
+    "categories": [
+      { "key": "questions1",  "title": "September 2025 Current Affairs",        "count": 10, "description": "Most recent developments" },
+      { "key": "questions2",  "title": "Government Schemes & Budget 2025",      "count": 15, "description": "PM-VBRY, Budget allocations" },
+      { "key": "questions3",  "title": "Sports & Awards 2025",                  "count": 12, "description": "IPL, Olympics, National awards" },
+      { "key": "questions4",  "title": "International Relations & Trade",       "count": 10, "description": "FTAs, diplomatic relations" },
+      { "key": "questions5",  "title": "Science & Technology",                  "count": 10, "description": "Space missions, AI, semiconductors" },
+      { "key": "questions6",  "title": "Defence & Security",                    "count": 10, "description": "Operations, treaties, security" },
+      { "key": "questions7",  "title": "Economic & Banking",                    "count": 10, "description": "Markets, policies, financial sector" },
+      { "key": "questions8",  "title": "Health & Medical",                      "count": 10, "description": "Healthcare schemes, medical advances" },
+      { "key": "questions9",  "title": "Environment & Climate",                 "count": 10, "description": "Climate action, environmental issues" },
+      { "key": "questions10", "title": "Infrastructure & Urban Development",    "count": 10, "description": "Smart cities, urban planning" },
+      { "key": "questions11", "title": "Agriculture & Rural Development",       "count": 10, "description": "Farmer schemes, rural policies" },
+      { "key": "questions12", "title": "Education & Digital India",             "count": 10, "description": "NEP, digital initiatives" },
+      { "key": "questions13", "title": "Social Welfare & Women Empowerment",    "count": 10, "description": "Women schemes, social justice" },
+      { "key": "questions14", "title": "Governance & Administration",           "count": 10, "description": "RTI, Panchayati Raj, elections" },
+      { "key": "questions15", "title": "Awards & Recognitions",                 "count": 10, "description": "National awards, recognitions" },
+      { "key": "questions16", "title": "Employment & Labour Affairs",           "count": 10, "description": "Job schemes, skill development" },
+      { "key": "questions17", "title": "Constitutional & Legal Affairs",        "count": 10, "description": "Amendments, legal reforms" },
+      { "key": "questions18", "title": "Recent Global & National Events",       "count": 10, "description": "Breaking news, current events" }
+    ],
+    "distributionIntegrity": {
+      "totalDeclared": 187,
+      "sumOfCategories": 187,
+      "validated": true
+    },
+    "note": "Current affairs questions covering March-September 2025. No repetitions. Each question is distinct and exam-focused."
+  },
+  "questions1": [
+    {
+      "id": 1,
+      "text": "Which country signed India's first Bilateral Investment Treaty under the new model investment framework in September 2025?",
+      "options": [
+        "Germany",
+        "Israel",
+        "Japan",
+        "France"
+      ],
+      "answerIndex": 1,
+      "explanation": "Israel became the first OECD member state to sign a BIT with India under the new model investment treaty framework in September 2025."
+    },
+    {
+      "id": 2,
+      "text": "What is India's literacy rate as announced on International Literacy Day 2025?",
+      "options": [
+        "78.9%",
+        "80.9%",
+        "82.1%",
+        "84.3%"
+      ],
+      "answerIndex": 1,
+      "explanation": "India's literacy rate has risen to 80.9% in 2023-24, up from 74% in 2011, as announced by Education Minister Dharmendra Pradhan."
+    },
+    {
+      "id": 3,
+      "text": "When did the PM Viksit Bharat Rozgar Yojana (PM-VBRY) come into effect?",
+      "options": [
+        "July 1, 2025",
+        "August 1, 2025",
+        "September 1, 2025",
+        "October 1, 2025"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM-VBRY came into effect from August 1, 2025, with an outlay of ₹99,446 crore to create 3.5 crore jobs."
+    },
+    {
+      "id": 4,
+      "text": "How many first-time job entrants will benefit from PM-VBRY?",
+      "options": [
+        "1.52 crore",
+        "1.72 crore",
+        "1.92 crore",
+        "2.12 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "Out of 3.5 crore jobs under PM-VBRY, 1.92 crore beneficiaries will be first-time entrants to the workforce."
+    },
+    {
+      "id": 5,
+      "text": "Which Indian Army operation rescued over 6,000 people from flood-hit northern states?",
+      "options": [
+        "Operation Vijay",
+        "Operation Rahat",
+        "Operation Sahayata",
+        "Operation Bachao"
+      ],
+      "answerIndex": 1,
+      "explanation": "Operation Rahat was conducted by Indian Army's Western Command across Punjab, Himachal Pradesh, and J&K, rescuing over 6,000 people."
+    },
+    {
+      "id": 6,
+      "text": "On which date will RBI release a commemorative coin for Bhupen Hazarika?",
+      "options": [
+        "September 8, 2025",
+        "September 13, 2025",
+        "September 15, 2025",
+        "September 20, 2025"
+      ],
+      "answerIndex": 1,
+      "explanation": "RBI will release a commemorative coin for legendary singer Bhupen Hazarika on September 13, 2025, during his birth centenary year."
+    },
+    {
+      "id": 7,
+      "text": "What is the theme of Combined Commanders' Conference (CCC) 2025?",
+      "options": [
+        "Defence Preparedness",
+        "Year of Reforms – Transforming for the Future",
+        "Military Modernization",
+        "Strategic Partnerships"
+      ],
+      "answerIndex": 1,
+      "explanation": "CCC 2025 theme is 'Year of Reforms – Transforming for the Future', focusing on institutional reforms and operational preparedness."
+    },
+    {
+      "id": 8,
+      "text": "Which country's national fish Hilsa was exported to India for Durga Puja 2025?",
+      "options": [
+        "Myanmar",
+        "Bangladesh",
+        "Sri Lanka",
+        "Thailand"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bangladesh exported its national fish Hilsa to India ahead of Durga Puja 2025 as a gesture of friendship."
+    },
+    {
+      "id": 9,
+      "text": "What percentage of world's Hilsa production comes from Bangladesh?",
+      "options": [
+        "60%",
+        "65%",
+        "70%",
+        "75%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bangladesh produces about 70% of the world's Hilsa and it contributes 12% to Bangladesh's total fish catch."
+    },
+    {
+      "id": 10,
+      "text": "Which ministry launched 'Adi Vaani' AI-based translation tool?",
+      "options": [
+        "Ministry of Education",
+        "Ministry of Tribal Affairs",
+        "Ministry of Electronics & IT",
+        "Ministry of Culture"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ministry of Tribal Affairs launched 'Adi Vaani' beta version for translating tribal languages using AI technology."
+    }
+  ],
+  "questions2": [
+    {
+      "id": 11,
+      "text": "What is the total outlay of Prime Minister Dhan-Dhaanya Krishi Yojana?",
+      "options": [
+        "₹75,000 crore",
+        "₹85,000 crore",
+        "₹95,000 crore",
+        "₹1,05,000 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "PM Dhan-Dhaanya Krishi Yojana has an outlay of ₹95,000 crore to support 1.7 crore farmers in low productivity districts."
+    },
+    {
+      "id": 12,
+      "text": "Under new income tax slabs in Budget 2025, what is the tax-free income limit?",
+      "options": [
+        "₹10 lakh",
+        "₹12 lakh",
+        "₹15 lakh",
+        "₹18 lakh"
+      ],
+      "answerIndex": 1,
+      "explanation": "Budget 2025 provides no income tax for annual incomes up to ₹12 lakh, extended to ₹12.75 lakh for salaried taxpayers."
+    },
+    {
+      "id": 13,
+      "text": "What is the increased limit for Credit Guarantee Scheme for Startups?",
+      "options": [
+        "₹15 crore",
+        "₹20 crore",
+        "₹25 crore",
+        "₹30 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Credit Guarantee Scheme for Startups limit has been increased to ₹20 crore to support entrepreneurial ventures."
+    },
+    {
+      "id": 14,
+      "text": "In which state will the National Institute of Food Technology, Entrepreneurship, and Management be established?",
+      "options": [
+        "Uttar Pradesh",
+        "Bihar",
+        "West Bengal",
+        "Odisha"
+      ],
+      "answerIndex": 1,
+      "explanation": "National Institute of Food Technology, Entrepreneurship, and Management will be established in Bihar."
+    },
+    {
+      "id": 15,
+      "text": "What is the fiscal deficit target as percentage of GDP in Budget 2025?",
+      "options": [
+        "4.2%",
+        "4.4%",
+        "4.6%",
+        "4.8%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Budget 2025 targets fiscal deficit of 4.4% of GDP, showing commitment to fiscal consolidation."
+    },
+    {
+      "id": 16,
+      "text": "How many new medical seats are planned to be added as part of 75,000 seats expansion?",
+      "options": [
+        "10,000",
+        "15,000",
+        "20,000",
+        "25,000"
+      ],
+      "answerIndex": 0,
+      "explanation": "10,000 new medical seats are planned as part of the target to add 75,000 seats over five years."
+    },
+    {
+      "id": 17,
+      "text": "What is the allocation for Centre of Excellence for AI in Education?",
+      "options": [
+        "₹300 crore",
+        "₹400 crore",
+        "₹500 crore",
+        "₹600 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "₹500 crore has been allocated for Centre of Excellence for AI in Education to advance AI-driven learning."
+    },
+    {
+      "id": 18,
+      "text": "What is the credit limit for PM SVANidhi Scheme under Budget 2025?",
+      "options": [
+        "₹20,000",
+        "₹30,000",
+        "₹40,000",
+        "₹50,000"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM SVANidhi Scheme provides UPI-linked credit cards with ₹30,000 limit for street vendors."
+    },
+    {
+      "id": 19,
+      "text": "What is the allocation for SWAMIH Fund 2.0 to complete stalled housing units?",
+      "options": [
+        "₹10,000 crore",
+        "₹15,000 crore",
+        "₹20,000 crore",
+        "₹25,000 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "SWAMIH Fund 2.0 has ₹15,000 crore allocation to complete 1 lakh stalled housing units."
+    },
+    {
+      "id": 20,
+      "text": "Which board is being established in Bihar according to Budget 2025?",
+      "options": [
+        "Bamboo Board",
+        "Makhana Board",
+        "Jute Board",
+        "Cotton Board"
+      ],
+      "answerIndex": 1,
+      "explanation": "Makhana Board is being established in Bihar to promote cultivation and processing of fox nuts."
+    },
+    {
+      "id": 21,
+      "text": "What is the allocation for Urban Challenge Fund?",
+      "options": [
+        "₹75,000 crore",
+        "₹1 lakh crore",
+        "₹1.25 lakh crore",
+        "₹1.5 lakh crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Urban Challenge Fund has ₹1 lakh crore allocation for urban development including water, sanitation, and redevelopment."
+    },
+    {
+      "id": 22,
+      "text": "Which pulses are focus of Aatmanirbharta in Pulses initiative?",
+      "options": [
+        "Moong, Masoor, Chana",
+        "Urad, Tur, Masoor",
+        "Chana, Rajma, Lobia",
+        "Arhar, Moong, Urad"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aatmanirbharta in Pulses is a six-year initiative focusing on Urad, Tur, and Masoor with climate-resilient seeds."
+    },
+    {
+      "id": 23,
+      "text": "What is the target for Scheme for First-Time Entrepreneurs?",
+      "options": [
+        "3 lakh entrepreneurs",
+        "4 lakh entrepreneurs",
+        "5 lakh entrepreneurs",
+        "6 lakh entrepreneurs"
+      ],
+      "answerIndex": 2,
+      "explanation": "Scheme provides term loans up to ₹2 crore for 5 lakh entrepreneurs over five years, especially women and SC/ST."
+    },
+    {
+      "id": 24,
+      "text": "How many Atal Tinkering Labs are planned in government schools?",
+      "options": [
+        "40,000",
+        "50,000",
+        "60,000",
+        "70,000"
+      ],
+      "answerIndex": 1,
+      "explanation": "50,000 Atal Tinkering Labs are to be established in government schools over five years to foster innovation."
+    },
+    {
+      "id": 25,
+      "text": "Saksham Anganwadi and Poshan 2.0 targets how many children?",
+      "options": [
+        "6 crore",
+        "8 crore",
+        "10 crore",
+        "12 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Saksham Anganwadi and Poshan 2.0 targets 8 crore children, 1 crore mothers, and 20 lakh adolescent girls."
+    }
+  ],
+  "questions3": [
+    {
+      "id": 26,
+      "text": "Who won the Major Dhyan Chand Khel Ratna Award 2024 in Shooting?",
+      "options": [
+        "Abhinav Bindra",
+        "Manu Bhaker",
+        "Gagan Narang",
+        "Anjum Moudgil"
+      ],
+      "answerIndex": 1,
+      "explanation": "Manu Bhaker won the Major Dhyan Chand Khel Ratna Award 2024 for her outstanding shooting performance."
+    },
+    {
+      "id": 27,
+      "text": "Which team won IPL 2025 championship?",
+      "options": [
+        "Mumbai Indians",
+        "Chennai Super Kings",
+        "Royal Challengers Bengaluru",
+        "Punjab Kings"
+      ],
+      "answerIndex": 2,
+      "explanation": "Royal Challengers Bengaluru won IPL 2025, defeating Punjab Kings by six runs in the final."
+    },
+    {
+      "id": 28,
+      "text": "Who was the captain when RCB won their first IPL title?",
+      "options": [
+        "Virat Kohli",
+        "Rajat Patidar",
+        "Glenn Maxwell",
+        "Faf du Plessis"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rajat Patidar captained Royal Challengers Bengaluru when they won their maiden IPL title in 2025."
+    },
+    {
+      "id": 29,
+      "text": "Which country won the ICC Champions Trophy 2025?",
+      "options": [
+        "Australia",
+        "England",
+        "India",
+        "New Zealand"
+      ],
+      "answerIndex": 2,
+      "explanation": "India won the ICC Champions Trophy 2025, defeating New Zealand in the final for their third title."
+    },
+    {
+      "id": 30,
+      "text": "Who won the Orange Cap in IPL 2025?",
+      "options": [
+        "Virat Kohli",
+        "Sai Sudharsan",
+        "Shubman Gill",
+        "Ruturaj Gaikwad"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sai Sudharsan won the Orange Cap in IPL 2025 with 759 runs for Gujarat Titans."
+    },
+    {
+      "id": 31,
+      "text": "Which team won the World Test Championship 2025?",
+      "options": [
+        "India",
+        "Australia",
+        "South Africa",
+        "England"
+      ],
+      "answerIndex": 2,
+      "explanation": "South Africa won the World Test Championship 2025, their first ICC title in 27 years."
+    },
+    {
+      "id": 32,
+      "text": "17-year-old Unnati Hooda defeated which Olympic medalist in China Open 2025?",
+      "options": [
+        "Saina Nehwal",
+        "PV Sindhu",
+        "Carolina Marin",
+        "Tai Tzu-ying"
+      ],
+      "answerIndex": 1,
+      "explanation": "Unnati Hooda defeated two-time Olympic medalist PV Sindhu in three sets at China Open 2025."
+    },
+    {
+      "id": 33,
+      "text": "Which Indian player won gold at World Junior Squash Championship after 15 years?",
+      "options": [
+        "Anahat Singh",
+        "Unnati Hooda",
+        "Sifat Kaur",
+        "Tanvi Sharma"
+      ],
+      "answerIndex": 0,
+      "explanation": "Anahat Singh won India's first individual medal at World Junior Squash Championship in 15 years."
+    },
+    {
+      "id": 34,
+      "text": "Who entered the final of FIDE Women's World Chess Cup?",
+      "options": [
+        "Koneru Humpy",
+        "Divya Deshmukh",
+        "Harika Dronavalli",
+        "Vaishali Rameshbabu"
+      ],
+      "answerIndex": 1,
+      "explanation": "International Master Divya Deshmukh entered the final of FIDE Women's World Chess Cup."
+    },
+    {
+      "id": 35,
+      "text": "Which state topped the medal tally at Khelo India Youth Games 2025?",
+      "options": [
+        "Maharashtra",
+        "Haryana",
+        "Punjab",
+        "Kerala"
+      ],
+      "answerIndex": 1,
+      "explanation": "Haryana topped the medal tally with 147 medals at Khelo India Youth Games 2025."
+    },
+    {
+      "id": 36,
+      "text": "Who received Lifetime Arjuna Award in National Sports Awards 2025?",
+      "options": [
+        "P.T. Usha",
+        "Murlikant Rajaram Petkar",
+        "Milkha Singh",
+        "Kapil Dev"
+      ],
+      "answerIndex": 1,
+      "explanation": "80-year-old war hero and Paralympic gold medallist Murlikant Petkar received Lifetime Arjuna Award."
+    },
+    {
+      "id": 37,
+      "text": "Which university won MAKA Trophy 2025?",
+      "options": [
+        "Delhi University",
+        "Chandigarh University",
+        "Jawaharlal Nehru University",
+        "Banaras Hindu University"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chandigarh University won the Maulana Abul Kalam Azad Trophy 2025 along with LPU and GNDU."
+    }
+  ],
+  "questions4": [
+    {
+      "id": 38,
+      "text": "When was the India-UK Free Trade Agreement officially signed?",
+      "options": [
+        "July 20, 2025",
+        "July 24, 2025",
+        "July 28, 2025",
+        "August 1, 2025"
+      ],
+      "answerIndex": 1,
+      "explanation": "India-UK FTA was signed on July 24, 2025, projected to enhance bilateral trade by US$34 billion annually."
+    },
+    {
+      "id": 39,
+      "text": "When will the EFTA-India TEPA be implemented?",
+      "options": [
+        "September 1, 2025",
+        "October 1, 2025",
+        "November 1, 2025",
+        "December 1, 2025"
+      ],
+      "answerIndex": 1,
+      "explanation": "EFTA-India Trade and Economic Partnership Agreement will be implemented from October 1, 2025."
+    },
+    {
+      "id": 40,
+      "text": "How much investment has EFTA committed to India over 15 years?",
+      "options": [
+        "US$80 billion",
+        "US$100 billion",
+        "US$120 billion",
+        "US$150 billion"
+      ],
+      "answerIndex": 1,
+      "explanation": "EFTA has committed US$100 billion investment in India over 15 years, creating around one million jobs."
+    },
+    {
+      "id": 41,
+      "text": "Which countries comprise EFTA?",
+      "options": [
+        "Norway, Sweden, Denmark, Finland",
+        "Iceland, Liechtenstein, Norway, Switzerland",
+        "Austria, Belgium, Luxembourg, Netherlands",
+        "Ireland, Portugal, Spain, Italy"
+      ],
+      "answerIndex": 1,
+      "explanation": "EFTA comprises Iceland, Liechtenstein, Norway, and Switzerland."
+    },
+    {
+      "id": 42,
+      "text": "India and the EU concluded which round of FTA negotiations in May 2025?",
+      "options": [
+        "10th round",
+        "11th round",
+        "12th round",
+        "13th round"
+      ],
+      "answerIndex": 1,
+      "explanation": "India and EU concluded the 11th round of FTA negotiations on May 18, 2025."
+    },
+    {
+      "id": 43,
+      "text": "India and Chile signed CEPA Terms of Reference on which date?",
+      "options": [
+        "May 6, 2025",
+        "May 8, 2025",
+        "May 10, 2025",
+        "May 12, 2025"
+      ],
+      "answerIndex": 1,
+      "explanation": "India and Chile signed Terms of Reference for CEPA on May 8, 2025."
+    },
+    {
+      "id": 44,
+      "text": "Qatari Emir visited New Delhi on which dates to discuss trade enhancement?",
+      "options": [
+        "February 16-17, 2025",
+        "February 18-19, 2025",
+        "February 20-21, 2025",
+        "February 22-23, 2025"
+      ],
+      "answerIndex": 1,
+      "explanation": "Qatari Emir visited New Delhi on February 18-19, 2025, to discuss doubling trade to US$28 billion."
+    },
+    {
+      "id": 45,
+      "text": "India-Mauritius CECPA was signed in which year as India's first trade agreement with Africa?",
+      "options": [
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "answerIndex": 1,
+      "explanation": "India-Mauritius CECPA was signed in 2021, marking India's first trade agreement with an African nation."
+    },
+    {
+      "id": 46,
+      "text": "What percentage of Indian exports to UAE benefit from duty-free entry under CEPA?",
+      "options": [
+        "85%",
+        "90%",
+        "95%",
+        "98%"
+      ],
+      "answerIndex": 1,
+      "explanation": "More than 90% of Indian exports to UAE benefit from duty-free entry under India-UAE CEPA."
+    },
+    {
+      "id": 47,
+      "text": "India-Australia ECTA removes tariffs on what percentage of Indian exports?",
+      "options": [
+        "80%",
+        "85%",
+        "90%",
+        "95%"
+      ],
+      "answerIndex": 1,
+      "explanation": "India-Australia ECTA removes tariffs on 85% of Indian exports and 96% of Australian exports."
+    }
+  ],
+  "questions5": [
+    {
+      "id": 48,
+      "text": "SpaDeX Mission made India which number country to achieve space docking?",
+      "options": [
+        "3rd",
+        "4th",
+        "5th",
+        "6th"
+      ],
+      "answerIndex": 1,
+      "explanation": "SpaDeX Mission made India the 4th country after USA, Russia, and China to achieve space docking technology."
+    },
+    {
+      "id": 49,
+      "text": "Who was India's first astronaut to reach the International Space Station?",
+      "options": [
+        "Wing Commander Rakesh Sharma",
+        "Group Captain Shubhanshu Shukla",
+        "Squadron Leader Prashanth Nair",
+        "Flight Lieutenant Angad Pratap"
+      ],
+      "answerIndex": 1,
+      "explanation": "Group Captain Shubhanshu Shukla became India's first astronaut to set foot on the ISS in 2025."
+    },
+    {
+      "id": 50,
+      "text": "India's first bamboo-based bio-refinery was completed in which state?",
+      "options": [
+        "West Bengal",
+        "Assam",
+        "Odisha",
+        "Jharkhand"
+      ],
+      "answerIndex": 1,
+      "explanation": "EIL successfully completed India's first bamboo-based bio-refinery in Assam for sustainable fuel production."
+    },
+    {
+      "id": 51,
+      "text": "When is the first-ever ESTIC conference scheduled by DST?",
+      "options": [
+        "October 15-17, 2025",
+        "November 3-5, 2025",
+        "December 1-3, 2025",
+        "January 15-17, 2026"
+      ],
+      "answerIndex": 1,
+      "explanation": "DST will organize first-ever Earth Sciences Technology and Innovation Conference from November 3-5, 2025."
+    },
+    {
+      "id": 52,
+      "text": "How many semiconductor plants has India approved under Semiconductor Mission?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "15"
+      ],
+      "answerIndex": 1,
+      "explanation": "India has approved 10 semiconductor plants including 2 fabrication and 8 packaging/testing facilities."
+    },
+    {
+      "id": 53,
+      "text": "What is the financial outlay of India Semiconductor Mission?",
+      "options": [
+        "₹66,000 crore",
+        "₹76,000 crore",
+        "₹86,000 crore",
+        "₹96,000 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "India Semiconductor Mission was launched in 2021 with ₹76,000 crore financial outlay."
+    },
+    {
+      "id": 54,
+      "text": "NASA-ISRO NISAR satellite cost how much?",
+      "options": [
+        "$1 billion",
+        "$1.5 billion",
+        "$2 billion",
+        "$2.5 billion"
+      ],
+      "answerIndex": 1,
+      "explanation": "NASA-ISRO NISAR satellite is a $1.5 billion first-of-its-kind radar imaging satellite."
+    },
+    {
+      "id": 55,
+      "text": "NPCI granted TPAP approval to which fintech company for UPI services?",
+      "options": [
+        "Paytm Fintech",
+        "Viyona Fintech",
+        "PhonePe",
+        "Google Pay"
+      ],
+      "answerIndex": 1,
+      "explanation": "NPCI granted Third Party Application Provider approval to Viyona Fintech for UPI services."
+    },
+    {
+      "id": 56,
+      "text": "UPI-UPU Integration was launched by Union Minister in which city?",
+      "options": [
+        "London",
+        "Dubai",
+        "New York",
+        "Singapore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Union Minister Jyotiraditya Scindia launched UPI-UPU Integration in Dubai, UAE."
+    },
+    {
+      "id": 57,
+      "text": "National Mission on Quantum Technologies was launched with what budget?",
+      "options": [
+        "₹6,000 crore",
+        "₹7,000 crore",
+        "₹8,000 crore",
+        "₹9,000 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "National Mission on Quantum Technologies was launched with ₹8,000 crore budget over 5 years."
+    }
+  ],
+  "questions6": [
+    {
+      "id": 58,
+      "text": "Operation Sindoor targeted how many locations across Pakistan and PoJK?",
+      "options": [
+        "Seven",
+        "Eight",
+        "Nine",
+        "Ten"
+      ],
+      "answerIndex": 2,
+      "explanation": "Operation Sindoor targeted nine locations: four in Pakistan and five in PoJK as retaliation for Pahalgam attack."
+    },
+    {
+      "id": 59,
+      "text": "Which treaty did India suspend following the Pahalgam terror attack?",
+      "options": [
+        "Simla Agreement",
+        "Indus Waters Treaty 1960",
+        "Composite Dialogue",
+        "SAARC Charter"
+      ],
+      "answerIndex": 1,
+      "explanation": "India suspended the Indus Waters Treaty 1960 as retaliatory measure following Pahalgam terror attack."
+    },
+    {
+      "id": 60,
+      "text": "Pakistani High Commission staff strength was reduced from how many to how many?",
+      "options": [
+        "65 to 35",
+        "55 to 30",
+        "60 to 25",
+        "70 to 40"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pakistani High Commission strength was reduced to 30 from 55 personnel by May 1."
+    },
+    {
+      "id": 61,
+      "text": "Which border crossing did India close after Pahalgam attack?",
+      "options": [
+        "Wagah Border",
+        "Integrated Check Post Attari",
+        "Suchetgarh Border",
+        "Jammu Border"
+      ],
+      "answerIndex": 1,
+      "explanation": "India closed Integrated Check Post Attari with immediate effect following Pahalgam terror attack."
+    },
+    {
+      "id": 62,
+      "text": "For how many years did Kashmir Valley not observe shutdown against terror attacks before 2025?",
+      "options": [
+        "30 years",
+        "35 years",
+        "40 years",
+        "45 years"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kashmir Valley observed shutdown against terror attack for first time in 35 years on April 23, 2025."
+    },
+    {
+      "id": 63,
+      "text": "How many camps in Muzaffarabad were targeted during Operation Sindoor?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answerIndex": 1,
+      "explanation": "Two camps in Muzaffarabad were targeted: Shawai Nalla Camp and Syedna Bilal Camp."
+    },
+    {
+      "id": 64,
+      "text": "What is the new name for Waqf Amendment Act 2025?",
+      "options": [
+        "HOPE Act",
+        "TRUST Act",
+        "UMEED Act",
+        "FAITH Act"
+      ],
+      "answerIndex": 2,
+      "explanation": "Waqf Amendment Act 2025 was renamed as UMEED Act (Unified Waqf Management, Empowerment, Efficiency, and Development)."
+    },
+    {
+      "id": 65,
+      "text": "Which act does the UMEED Act 2025 repeal?",
+      "options": [
+        "Muslim Personal Law Act",
+        "Mussalman Wakf Act 1923",
+        "Islamic Endowment Act",
+        "Religious Properties Act"
+      ],
+      "answerIndex": 1,
+      "explanation": "UMEED Act 2025 repeals the Mussalman Wakf Act 1923."
+    },
+    {
+      "id": 66,
+      "text": "Approximately how many barrels of oil flow through Bab-el-Mandeb strait daily?",
+      "options": [
+        "15 million",
+        "20 million",
+        "25 million",
+        "30 million"
+      ],
+      "answerIndex": 1,
+      "explanation": "Approximately 20 million barrels of oil flow through Bab-el-Mandeb strait daily, making it vital for global energy."
+    },
+    {
+      "id": 67,
+      "text": "Which multilateral military exercise are Indian Armed Forces joining in Russia?",
+      "options": [
+        "Eastern Shield",
+        "Northern Thunder",
+        "Collective Security Drill",
+        "Regional Cooperation Exercise"
+      ],
+      "answerIndex": 2,
+      "explanation": "Indian Armed Forces contingent joined multilateral military exercise focused on collective security in Russia."
+    }
+  ],
+  "questions7": [
+    {
+      "id": 68,
+      "text": "India's rank in Global Gender Gap Index 2025 is what?",
+      "options": [
+        "129",
+        "130",
+        "131",
+        "132"
+      ],
+      "answerIndex": 2,
+      "explanation": "India's rank in Global Gender Gap Index 2025 is 131, as released by World Economic Forum."
+    },
+    {
+      "id": 69,
+      "text": "Which country tops Global Gender Gap Index 2025?",
+      "options": [
+        "Finland",
+        "Iceland",
+        "Norway",
+        "Sweden"
+      ],
+      "answerIndex": 1,
+      "explanation": "Iceland tops Global Gender Gap Index 2025, followed by Finland and Norway."
+    },
+    {
+      "id": 70,
+      "text": "According to PSA, agriculture contributes what percentage to India's economy?",
+      "options": [
+        "10-15%",
+        "15-20%",
+        "20-25%",
+        "25-30%"
+      ],
+      "answerIndex": 1,
+      "explanation": "According to Principal Scientific Advisor, agriculture powers 15-20% of India's economy."
+    },
+    {
+      "id": 71,
+      "text": "Whose tenure as MD & CEO of IOB was extended till October 2027?",
+      "options": [
+        "Parameswaran Iyer",
+        "Ajay Kumar Srivastava",
+        "Dinesh Khara",
+        "Challa Sreenivasulu Setty"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ajay Kumar Srivastava's tenure as MD & CEO of IOB was extended till October 2027."
+    },
+    {
+      "id": 72,
+      "text": "What is the current interest rate of Public Provident Fund?",
+      "options": [
+        "7.0%",
+        "7.1%",
+        "7.2%",
+        "7.3%"
+      ],
+      "answerIndex": 1,
+      "explanation": "PPF currently offers 7.1% interest rate with 15-year lock-in period and max investment of ₹1.5 lakh annually."
+    },
+    {
+      "id": 73,
+      "text": "Sukanya Samriddhi Yojana offers what interest rate?",
+      "options": [
+        "8.0%",
+        "8.1%",
+        "8.2%",
+        "8.3%"
+      ],
+      "answerIndex": 2,
+      "explanation": "SSY offers 8.2% interest rate with lock-in till girl's marriage or 21 years, whichever is earlier."
+    },
+    {
+      "id": 74,
+      "text": "What is the current interest rate of EPF?",
+      "options": [
+        "8.15%",
+        "8.25%",
+        "8.35%",
+        "8.45%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Employees' Provident Fund currently offers 8.25% interest rate till retirement."
+    },
+    {
+      "id": 75,
+      "text": "SBI listed how much worth Reg-S bond on NSE-IX in GIFT City?",
+      "options": [
+        "400 million dollar",
+        "500 million dollar",
+        "600 million dollar",
+        "700 million dollar"
+      ],
+      "answerIndex": 1,
+      "explanation": "SBI listed 500 million dollar Reg-S bond on NSE International Exchange in GIFT City."
+    },
+    {
+      "id": 76,
+      "text": "SMBC is exiting which bank in a block deal worth 700 million dollars?",
+      "options": [
+        "HDFC Bank",
+        "ICICI Bank",
+        "Kotak Bank",
+        "Axis Bank"
+      ],
+      "answerIndex": 2,
+      "explanation": "SMBC is exiting Kotak Bank in a 700 million dollar block deal."
+    },
+    {
+      "id": 77,
+      "text": "RBI raised how much through auction of state government securities?",
+      "options": [
+        "₹12,900 crore",
+        "₹14,900 crore",
+        "₹16,900 crore",
+        "₹18,900 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "RBI raised ₹14,900 crore through auction of state government securities."
+    }
+  ],
+  "questions8": [
+    {
+      "id": 78,
+      "text": "How many firms received licences for India's first indigenous malaria vaccine?",
+      "options": [
+        "3 firms",
+        "4 firms",
+        "5 firms",
+        "6 firms"
+      ],
+      "answerIndex": 2,
+      "explanation": "Centre granted licences to five firms to manufacture India's first indigenous malaria vaccine."
+    },
+    {
+      "id": 79,
+      "text": "Day Care Cancer Centres are planned in which healthcare facilities?",
+      "options": [
+        "Metro hospitals only",
+        "State capitals only",
+        "All district hospitals",
+        "Medical colleges only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Day Care Cancer Centres are planned to be set up in all district hospitals over next three years."
+    },
+    {
+      "id": 80,
+      "text": "How many new medical seats are part of the 75,000 seats addition plan?",
+      "options": [
+        "8,000",
+        "10,000",
+        "12,000",
+        "15,000"
+      ],
+      "answerIndex": 1,
+      "explanation": "10,000 new medical seats are planned as part of target to add 75,000 seats over five years."
+    },
+    {
+      "id": 81,
+      "text": "ULLAS program enrolled how many learners for literacy?",
+      "options": [
+        "2 crore",
+        "3 crore",
+        "4 crore",
+        "5 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "ULLAS-Nav Bharat Saaksharta Karyakram enrolled over 3 crore learners with 90% success rate."
+    },
+    {
+      "id": 82,
+      "text": "In how many Indian languages does ULLAS offer materials?",
+      "options": [
+        "22",
+        "24",
+        "26",
+        "28"
+      ],
+      "answerIndex": 2,
+      "explanation": "ULLAS program offers materials in 26 Indian languages to ensure inclusivity in literacy education."
+    },
+    {
+      "id": 83,
+      "text": "Which states achieved full literacy according to 2025 data?",
+      "options": [
+        "Kerala, Tamil Nadu only",
+        "Himachal Pradesh, Tripura, Mizoram, Goa, Ladakh",
+        "Maharashtra, Gujarat only",
+        "All northeastern states"
+      ],
+      "answerIndex": 1,
+      "explanation": "Himachal Pradesh, Tripura, Mizoram, Goa, and UT Ladakh have achieved full literacy."
+    },
+    {
+      "id": 84,
+      "text": "Himachal Pradesh achieved what literacy rate to be declared fully literate?",
+      "options": [
+        "98.3%",
+        "99.3%",
+        "99.8%",
+        "100%"
+      ],
+      "answerIndex": 1,
+      "explanation": "Himachal Pradesh was declared fully literate with 99.3% literacy rate."
+    },
+    {
+      "id": 85,
+      "text": "What was the theme of International Literacy Day 2025?",
+      "options": [
+        "Education for All",
+        "Promoting Literacy in the Digital Era",
+        "Literacy for Life",
+        "Digital Learning Revolution"
+      ],
+      "answerIndex": 1,
+      "explanation": "International Literacy Day 2025 theme was 'Promoting Literacy in the Digital Era'."
+    },
+    {
+      "id": 86,
+      "text": "Between March-June 2025, how many human avian influenza cases were reported globally?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "answerIndex": 1,
+      "explanation": "20 cases of avian influenza virus infection in humans were reported between March 8 and June 6, 2025."
+    },
+    {
+      "id": 87,
+      "text": "How many deaths occurred among the human avian influenza cases?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2,
+      "explanation": "Four deaths were reported among the 20 human avian influenza cases globally."
+    }
+  ],
+  "questions9": [
+    {
+      "id": 88,
+      "text": "How many HPAI A(H5) virus detections were reported in Europe during March-June 2025?",
+      "options": [
+        "345",
+        "355",
+        "365",
+        "375"
+      ],
+      "answerIndex": 2,
+      "explanation": "365 highly pathogenic avian influenza A(H5) virus detections were reported across 24 European countries."
+    },
+    {
+      "id": 89,
+      "text": "Out of 365 HPAI detections in Europe, how many were in domestic birds?",
+      "options": [
+        "157",
+        "167",
+        "177",
+        "187"
+      ],
+      "answerIndex": 1,
+      "explanation": "167 detections were in domestic birds and 198 in wild birds out of total 365 HPAI detections."
+    },
+    {
+      "id": 90,
+      "text": "HPAI was detected for the first time in which animal in the United Kingdom?",
+      "options": [
+        "Cow",
+        "Pig",
+        "Sheep",
+        "Horse"
+      ],
+      "answerIndex": 2,
+      "explanation": "For the first time ever, HPAI A(H5N1) viral infection was detected in a sheep in the UK."
+    },
+    {
+      "id": 91,
+      "text": "In which mammals were HPAI detections reported in Europe?",
+      "options": [
+        "Only domestic cats",
+        "Domestic cat, red foxes, Eurasian otters, grey seals",
+        "Only wild animals",
+        "Farm animals only"
+      ],
+      "answerIndex": 1,
+      "explanation": "HPAI detections were reported in domestic cat, red foxes, Eurasian otters and grey seals in Europe."
+    },
+    {
+      "id": 92,
+      "text": "USA continued to report A(H5N1) detections in which animals?",
+      "options": [
+        "Poultry only",
+        "Dairy cattle",
+        "Wild birds only",
+        "Domestic cats"
+      ],
+      "answerIndex": 1,
+      "explanation": "USA continued to report A(H5N1) virus detections in dairy cattle outside Europe."
+    },
+    {
+      "id": 93,
+      "text": "Most HPAI detections in wild birds concerned which species?",
+      "options": [
+        "Eagles and hawks",
+        "Waterfowl, particularly swans and geese",
+        "Pigeons and crows",
+        "Sparrows and finches"
+      ],
+      "answerIndex": 1,
+      "explanation": "Most detections in wild birds concerned waterfowl, particularly swans and geese, and gulls."
+    },
+    {
+      "id": 94,
+      "text": "In how many countries were human avian influenza cases reported?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answerIndex": 2,
+      "explanation": "Human cases were reported in six countries: Bangladesh, Cambodia, China, India, Mexico, and Vietnam."
+    },
+    {
+      "id": 95,
+      "text": "How many A(H9N2) cases were reported in China?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answerIndex": 1,
+      "explanation": "China reported 11 A(H9N2) cases along with one A(H10N3) and one A(H5N1) case."
+    },
+    {
+      "id": 96,
+      "text": "India's coal imports in July 2025 declined by what percentage?",
+      "options": [
+        "14.4%",
+        "15.4%",
+        "16.4%",
+        "17.4%"
+      ],
+      "answerIndex": 2,
+      "explanation": "India's coal imports declined by 16.4% in July 2025 amid low demand, showing reduced dependency."
+    },
+    {
+      "id": 97,
+      "text": "Which organization completed India's first bamboo-based bio-refinery?",
+      "options": [
+        "ONGC",
+        "EIL",
+        "GAIL",
+        "IOCL"
+      ],
+      "answerIndex": 1,
+      "explanation": "Engineers India Limited successfully completed India's first bamboo-based bio-refinery in Assam."
+    }
+  ],
+  "questions10": [
+    {
+      "id": 98,
+      "text": "What is AMRUT's budget allocation for 2025-26?",
+      "options": [
+        "₹8,000 crore",
+        "₹10,000 crore",
+        "₹12,000 crore",
+        "₹15,000 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "AMRUT (Atal Mission for Rejuvenation and Urban Transformation) has ₹10,000 crore allocation for 2025-26."
+    },
+    {
+      "id": 99,
+      "text": "PM-eBus Sewa supports deployment of how many electric buses?",
+      "options": [
+        "8,000",
+        "10,000",
+        "12,000",
+        "15,000"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM-eBus Sewa supports deployment of 10,000 electric buses under PPP model with ₹1,310 crore allocation."
+    },
+    {
+      "id": 100,
+      "text": "National Urban Digital Mission allocation for 2025-26 is what?",
+      "options": [
+        "₹1,150 crore",
+        "₹1,250 crore",
+        "₹1,350 crore",
+        "₹1,450 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "NUDM has ₹1,250 crore allocation for 2025-26, increased from ₹1,150 crore in 2024-25."
+    },
+    {
+      "id": 101,
+      "text": "Jal Jeevan Mission Extension focuses on infrastructure until which year?",
+      "options": [
+        "2027",
+        "2028",
+        "2029",
+        "2030"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jal Jeevan Mission Extension focuses on rural piped water supply infrastructure until 2028."
+    },
+    {
+      "id": 102,
+      "text": "Interlinking of Rivers project allocation for 2025-26 is what?",
+      "options": [
+        "₹2,000 crore",
+        "₹2,400 crore",
+        "₹2,800 crore",
+        "₹3,200 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Interlinking of Rivers project has ₹2,400 crore allocation for 2025-26."
+    },
+    {
+      "id": 103,
+      "text": "PM Krishi Sinchai Yojna allocation for 2025-26 is what?",
+      "options": [
+        "₹8,160 crore",
+        "₹8,260 crore",
+        "₹8,360 crore",
+        "₹8,460 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pradhan Mantri Krishi Sinchai Yojna has ₹8,260 crore allocation for 2025-26."
+    },
+    {
+      "id": 104,
+      "text": "Swachh Bharat Mission Urban has what allocation for 2025-26?",
+      "options": [
+        "₹3,000 crore",
+        "₹4,000 crore",
+        "₹5,000 crore",
+        "₹6,000 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "Swachh Bharat Mission Urban has ₹5,000 crore allocation for 2025-26."
+    },
+    {
+      "id": 105,
+      "text": "Scheme for Industrial Housing allocation is what?",
+      "options": [
+        "₹2,000 crore",
+        "₹2,500 crore",
+        "₹3,000 crore",
+        "₹3,500 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Scheme for Industrial Housing under MoHUA has ₹2,500 crore allocation for 2025-26."
+    },
+    {
+      "id": 106,
+      "text": "What does PM-eBus Sewa include for seamless urban travel?",
+      "options": [
+        "Unified ticketing",
+        "National Common Mobility Card",
+        "Digital payments",
+        "GPS tracking"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM-eBus Sewa includes National Common Mobility Card for seamless urban travel experience."
+    },
+    {
+      "id": 107,
+      "text": "Jal Jeevan Mission aims to provide water through what means?",
+      "options": [
+        "Community taps",
+        "Individual household taps",
+        "Tanker supply",
+        "Wells"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jal Jeevan Mission aims to provide water to each rural household through individual taps."
+    }
+  ],
+  "questions11": [
+    {
+      "id": 108,
+      "text": "Rural Prosperity and Resilience Programme targets which groups?",
+      "options": [
+        "Only large farmers",
+        "Young farmers, rural women, small-scale farmers, landless families",
+        "Corporate entities",
+        "Agricultural companies"
+      ],
+      "answerIndex": 1,
+      "explanation": "Programme targets young farmers, rural women, small-scale farmers, and landless families to combat rural underemployment."
+    },
+    {
+      "id": 109,
+      "text": "Aatmanirbharta in Pulses emphasizes what type of seeds?",
+      "options": [
+        "Hybrid seeds",
+        "Climate-resilient seeds",
+        "Imported seeds",
+        "Traditional seeds only"
+      ],
+      "answerIndex": 1,
+      "explanation": "Initiative emphasizes climate-resilient seeds with improved protein content in pulses."
+    },
+    {
+      "id": 110,
+      "text": "National Mission on High Yielding Seeds aims to provide what?",
+      "options": [
+        "Seed storage",
+        "High-yield crop varieties",
+        "Seed distribution network",
+        "Seed certification"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mission introduces high-yield crop varieties to support farmers under Annadata pillar."
+    },
+    {
+      "id": 111,
+      "text": "Where is new Urea Plant being established according to Budget 2025?",
+      "options": [
+        "West Bengal",
+        "Assam",
+        "Odisha",
+        "Jharkhand"
+      ],
+      "answerIndex": 1,
+      "explanation": "New Urea Plant is being established in Assam to support agricultural fertilizer needs."
+    },
+    {
+      "id": 112,
+      "text": "Enhanced Credit through KCC provides better access to whom?",
+      "options": [
+        "Urban businesses",
+        "Farmers",
+        "Industrial sector",
+        "Service providers"
+      ],
+      "answerIndex": 1,
+      "explanation": "Enhanced Credit through Kisan Credit Card provides better credit access to farmers."
+    },
+    {
+      "id": 113,
+      "text": "Mission for Cotton Productivity focuses on which aspect?",
+      "options": [
+        "Cotton processing",
+        "Agricultural productivity in cotton farming",
+        "Cotton export",
+        "Cotton manufacturing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mission focuses on improving agricultural productivity in cotton farming sector."
+    },
+    {
+      "id": 114,
+      "text": "Comprehensive Programme for Vegetables & Fruits aims at what?",
+      "options": [
+        "Export only",
+        "Processing only",
+        "Agricultural productivity and farmer income",
+        "Storage facilities only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Programme aims at improving agricultural productivity and increasing farmer income."
+    },
+    {
+      "id": 115,
+      "text": "Fisheries development is part of which pillar in Budget 2025?",
+      "options": [
+        "Garib",
+        "Youth",
+        "Annadata",
+        "Nari"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fisheries sector development is part of Annadata (Farmers) pillar in Budget 2025."
+    },
+    {
+      "id": 116,
+      "text": "Pulse procurement under Aatmanirbharta will be through which organizations?",
+      "options": [
+        "FCI and CWC",
+        "NAFED and NCCF",
+        "State agencies only",
+        "Private companies"
+      ],
+      "answerIndex": 1,
+      "explanation": "Procurement through NAFED and NCCF from registered farmers under Aatmanirbharta initiative."
+    },
+    {
+      "id": 117,
+      "text": "Agriculture is identified as which engine in Budget 2025?",
+      "options": [
+        "1st Engine",
+        "2nd Engine",
+        "3rd Engine",
+        "4th Engine"
+      ],
+      "answerIndex": 0,
+      "explanation": "Agriculture is identified as 1st Engine of Development in Union Budget 2025."
+    }
+  ],
+  "questions12": [
+    {
+      "id": 118,
+      "text": "Bharatiya Bhasha Pustak Scheme provides what type of books?",
+      "options": [
+        "Physical books",
+        "Digital Indian language books",
+        "English books",
+        "Technical books"
+      ],
+      "answerIndex": 1,
+      "explanation": "Scheme provides digital Indian language books for educational purposes under Digital India."
+    },
+    {
+      "id": 119,
+      "text": "Broadband Connectivity initiative targets which institutions?",
+      "options": [
+        "Private schools",
+        "Government Secondary Schools and PHCs",
+        "Colleges only",
+        "Corporate offices"
+      ],
+      "answerIndex": 1,
+      "explanation": "Initiative targets Government Secondary Schools and Primary Health Centers."
+    },
+    {
+      "id": 120,
+      "text": "UPI transactions in India have reached what milestone?",
+      "options": [
+        "100 billion annually",
+        "Over 131 billion transactions",
+        "50 billion monthly",
+        "200 billion total"
+      ],
+      "answerIndex": 1,
+      "explanation": "India's UPI transactions crossed 131 billion, making it world's leading digital payment system."
+    },
+    {
+      "id": 121,
+      "text": "How many Aadhaar numbers have been generated?",
+      "options": [
+        "Over 1.3 billion",
+        "Over 1.35 billion",
+        "Over 1.4 billion",
+        "Over 1.45 billion"
+      ],
+      "answerIndex": 1,
+      "explanation": "Over 1.35 billion Aadhaar numbers generated, covering most of India's population."
+    },
+    {
+      "id": 122,
+      "text": "Common Service Centers have been established in how many locations?",
+      "options": [
+        "Over 4 lakh",
+        "Over 4.5 lakh",
+        "Over 5 lakh",
+        "Over 5.5 lakh"
+      ],
+      "answerIndex": 1,
+      "explanation": "Over 4.5 lakh Common Service Centers established across rural and urban areas."
+    },
+    {
+      "id": 123,
+      "text": "e-NAM platform connects how many mandis?",
+      "options": [
+        "Over 1000",
+        "Over 1200",
+        "Over 1300",
+        "Over 1400"
+      ],
+      "answerIndex": 1,
+      "explanation": "e-NAM connects over 1200 mandis across states for transparent agricultural marketing."
+    },
+    {
+      "id": 124,
+      "text": "DigiLocker has how many registered users?",
+      "options": [
+        "Over 100 million",
+        "Over 130 million",
+        "Over 150 million",
+        "Over 180 million"
+      ],
+      "answerIndex": 1,
+      "explanation": "DigiLocker has over 130 million registered users for digital document storage."
+    },
+    {
+      "id": 125,
+      "text": "PMGDISHA scheme aims to make how many people digitally literate?",
+      "options": [
+        "5 crore",
+        "6 crore",
+        "7 crore",
+        "8 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "PMGDISHA aims to make 6 crore rural people digitally literate by 2025."
+    },
+    {
+      "id": 126,
+      "text": "What percentage of Indian villages have mobile connectivity?",
+      "options": [
+        "Over 95%",
+        "Over 98%",
+        "Over 99%",
+        "100%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Over 99% of Indian villages are covered by mobile connectivity under Digital India."
+    },
+    {
+      "id": 127,
+      "text": "BharatNet project aims to connect how many gram panchayats?",
+      "options": [
+        "2.5 lakh",
+        "2.7 lakh",
+        "3 lakh",
+        "3.2 lakh"
+      ],
+      "answerIndex": 0,
+      "explanation": "BharatNet aims to connect 2.5 lakh gram panchayats with high-speed broadband."
+    }
+  ],
+  "questions13": [
+    {
+      "id": 128,
+      "text": "Mahila Samman Savings Certificate maximum investment limit is what?",
+      "options": [
+        "₹1.5 lakh",
+        "₹2 lakh",
+        "₹2.5 lakh",
+        "₹3 lakh"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mahila Samman Savings Certificate allows maximum investment of ₹2 lakh with 7.5% interest rate."
+    },
+    {
+      "id": 129,
+      "text": "Pradhan Mantri Matru Vandana Yojana provides cash incentive of what amount?",
+      "options": [
+        "₹4000",
+        "₹5000",
+        "₹6000",
+        "₹7000"
+      ],
+      "answerIndex": 2,
+      "explanation": "PMMVY provides ₹6000 cash incentive to pregnant and lactating women for institutional delivery."
+    },
+    {
+      "id": 130,
+      "text": "How many LPG connections have been provided under Ujjwala Yojana?",
+      "options": [
+        "6 crore",
+        "8 crore",
+        "9 crore",
+        "10 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "Over 9 crore LPG connections provided to women from BPL families under PM Ujjwala Yojana."
+    },
+    {
+      "id": 131,
+      "text": "Women's reservation in Panchayati Raj institutions is what percentage?",
+      "options": [
+        "25%",
+        "30%",
+        "33%",
+        "50%"
+      ],
+      "answerIndex": 2,
+      "explanation": "33% seats reserved for women in Panchayati Raj institutions including leadership positions."
+    },
+    {
+      "id": 132,
+      "text": "One Stop Centre scheme provides what services?",
+      "options": [
+        "Only legal aid",
+        "Integrated services to women affected by violence",
+        "Only counseling",
+        "Only shelter"
+      ],
+      "answerIndex": 1,
+      "explanation": "OSC provides integrated services including medical aid, legal aid, psychological counseling."
+    },
+    {
+      "id": 133,
+      "text": "Women Helpline number for 24x7 support is what?",
+      "options": [
+        "100",
+        "181",
+        "1098",
+        "1091"
+      ],
+      "answerIndex": 1,
+      "explanation": "Women Helpline 181 provides 24x7 support to women in distress with emergency response."
+    },
+    {
+      "id": 134,
+      "text": "Sukanya Samriddhi Yojana can be opened for girls up to what age?",
+      "options": [
+        "8 years",
+        "10 years",
+        "12 years",
+        "15 years"
+      ],
+      "answerIndex": 1,
+      "explanation": "SSY can be opened for girl children up to 10 years of age with 8.2% interest rate."
+    },
+    {
+      "id": 135,
+      "text": "How many women are part of Self Help Groups across India?",
+      "options": [
+        "5 crore",
+        "7 crore",
+        "9 crore",
+        "12 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "Around 9 crore women are part of Self Help Groups under National Rural Livelihood Mission."
+    },
+    {
+      "id": 136,
+      "text": "Maternity Benefit Act provides paid leave for how many days?",
+      "options": [
+        "90 days",
+        "120 days",
+        "180 days",
+        "210 days"
+      ],
+      "answerIndex": 2,
+      "explanation": "Maternity Benefit Act provides 180 days (26 weeks) of paid maternity leave."
+    },
+    {
+      "id": 137,
+      "text": "Mission Indradhanush 2.0 targets what vaccination coverage?",
+      "options": [
+        "80%",
+        "85%",
+        "90%",
+        "95%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Intensified Mission Indradhanush 2.0 targets 90% full immunization coverage."
+    }
+  ],
+  "questions14": [
+    {
+      "id": 138,
+      "text": "Right to Information Act was enacted in which year?",
+      "options": [
+        "2005",
+        "2006",
+        "2007",
+        "2008"
+      ],
+      "answerIndex": 0,
+      "explanation": "RTI Act was enacted in 2005 to promote transparency and accountability in governance."
+    },
+    {
+      "id": 139,
+      "text": "Central Information Commission can impose penalty up to what amount?",
+      "options": [
+        "₹10,000 per day",
+        "₹25,000 per day",
+        "₹50,000 per day",
+        "₹1 lakh per day"
+      ],
+      "answerIndex": 1,
+      "explanation": "CIC can impose penalty up to ₹25,000 per day for RTI violations by PIOs."
+    },
+    {
+      "id": 140,
+      "text": "Lokpal and Lokayuktas Act was passed in which year?",
+      "options": [
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "answerIndex": 2,
+      "explanation": "Lokpal Act passed in 2013 to establish institutional framework against corruption."
+    },
+    {
+      "id": 141,
+      "text": "73rd Constitutional Amendment relates to what?",
+      "options": [
+        "Urban local bodies",
+        "Panchayati Raj institutions",
+        "Cooperative societies",
+        "Education"
+      ],
+      "answerIndex": 1,
+      "explanation": "73rd Amendment (1992) gave constitutional status to Panchayati Raj institutions."
+    },
+    {
+      "id": 142,
+      "text": "What is the term of Panchayati Raj institutions?",
+      "options": [
+        "4 years",
+        "5 years",
+        "6 years",
+        "3 years"
+      ],
+      "answerIndex": 1,
+      "explanation": "Panchayati Raj institutions have 5-year term from date of first meeting."
+    },
+    {
+      "id": 143,
+      "text": "Election to Panchayati Raj institutions is conducted by whom?",
+      "options": [
+        "Election Commission of India",
+        "State Election Commission",
+        "District Collector",
+        "Panchayat Secretary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Elections to PRIs are conducted by State Election Commission."
+    },
+    {
+      "id": 144,
+      "text": "Minimum voting age in India is what?",
+      "options": [
+        "16 years",
+        "18 years",
+        "21 years",
+        "25 years"
+      ],
+      "answerIndex": 1,
+      "explanation": "Minimum voting age is 18 years as per 61st Constitutional Amendment (1989)."
+    },
+    {
+      "id": 145,
+      "text": "Minimum age for contesting Lok Sabha election is what?",
+      "options": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "30 years"
+      ],
+      "answerIndex": 2,
+      "explanation": "Minimum age for contesting Lok Sabha election is 25 years as per Constitution."
+    },
+    {
+      "id": 146,
+      "text": "Anti-defection law is contained in which schedule?",
+      "options": [
+        "Ninth Schedule",
+        "Tenth Schedule",
+        "Eleventh Schedule",
+        "Twelfth Schedule"
+      ],
+      "answerIndex": 1,
+      "explanation": "Anti-defection law is in Tenth Schedule added by 52nd Amendment."
+    },
+    {
+      "id": 147,
+      "text": "No-confidence motion can be moved against whom?",
+      "options": [
+        "Prime Minister only",
+        "Council of Ministers",
+        "Individual Minister",
+        "President"
+      ],
+      "answerIndex": 1,
+      "explanation": "No-confidence motion can be moved against Council of Ministers in Lok Sabha."
+    }
+  ],
+  "questions15": [
+    {
+      "id": 148,
+      "text": "How many Anubhav Awards are proposed to be conferred in 2025?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "10"
+      ],
+      "answerIndex": 1,
+      "explanation": "5 Anubhav Awards proposed to be conferred for best write-ups in 2025."
+    },
+    {
+      "id": 149,
+      "text": "How many Jury certificates are proposed for National Anubhav Awards 2025?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "answerIndex": 1,
+      "explanation": "10 Jury certificates may be presented to outstanding write-ups in Anubhav Awards."
+    },
+    {
+      "id": 150,
+      "text": "Till date, how many Anubhav Awards have been conferred?",
+      "options": [
+        "49",
+        "59",
+        "69",
+        "79"
+      ],
+      "answerIndex": 1,
+      "explanation": "59 Anubhav Awards and 19 Jury Certificates conferred till date."
+    },
+    {
+      "id": 151,
+      "text": "Anubhav Awards scheme was first introduced in which year?",
+      "options": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "answerIndex": 2,
+      "explanation": "Awards scheme to incentivize retiring employees was introduced in 2015."
+    },
+    {
+      "id": 152,
+      "text": "PM Awards for Excellence in Public Administration 2025 will confer how many awards?",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "answerIndex": 2,
+      "explanation": "Total 16 awards under PM Awards for Excellence in Public Administration 2025."
+    },
+    {
+      "id": 153,
+      "text": "Which award category traditionally receives highest nominations?",
+      "options": [
+        "Aspirational Blocks",
+        "Innovation category",
+        "Good Governance",
+        "Digital Transformation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Innovation category traditionally receives highest number of nominations."
+    },
+    {
+      "id": 154,
+      "text": "Innovation category recognizes innovations at how many levels?",
+      "options": [
+        "2 levels",
+        "3 separate categories",
+        "4 levels",
+        "5 categories"
+      ],
+      "answerIndex": 1,
+      "explanation": "Innovation recognizes innovations at National/State/District level in 3 categories."
+    },
+    {
+      "id": 155,
+      "text": "National Awards for e-Governance 2025 has how many award categories?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answerIndex": 2,
+      "explanation": "6 award categories including AI innovation, cyber security, digital transformation."
+    },
+    {
+      "id": 156,
+      "text": "Which institutions are eligible for National Awards for e-Governance?",
+      "options": [
+        "Only Central Ministries",
+        "Central Ministries, State/UT Govts, Districts, Local Bodies, PSUs",
+        "Only State Governments",
+        "Only Public Sector"
+      ],
+      "answerIndex": 1,
+      "explanation": "All Central Ministries, State/UT Govts, Districts, Local Bodies, PSUs eligible."
+    },
+    {
+      "id": 157,
+      "text": "DOPPW conducts Anubhav webinar series with what frequency?",
+      "options": [
+        "Weekly",
+        "Monthly",
+        "Quarterly",
+        "Bi-annually"
+      ],
+      "answerIndex": 1,
+      "explanation": "DOPPW conducts Anubhav Awardees' Speak webinar series monthly."
+    }
+  ],
+  "questions16": [
+    {
+      "id": 158,
+      "text": "e-Shram portal has registered how many unorganized workers?",
+      "options": [
+        "Over 25 crore",
+        "Over 28 crore",
+        "Over 30 crore",
+        "Over 32 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "e-Shram portal registered over 28 crore unorganized workers for social security."
+    },
+    {
+      "id": 159,
+      "text": "MGNREGA provides employment guarantee for how many days?",
+      "options": [
+        "50 days",
+        "100 days",
+        "150 days",
+        "200 days"
+      ],
+      "answerIndex": 1,
+      "explanation": "MGNREGA provides 100 days employment guarantee per rural household annually."
+    },
+    {
+      "id": 160,
+      "text": "Skill India Mission aims to train how many people?",
+      "options": [
+        "30 crore",
+        "40 crore",
+        "50 crore",
+        "60 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Skill India Mission aims to skill 40 crore people by 2025."
+    },
+    {
+      "id": 161,
+      "text": "DDU-GKY placement target is what percentage?",
+      "options": [
+        "50%",
+        "60%",
+        "70%",
+        "80%"
+      ],
+      "answerIndex": 2,
+      "explanation": "DDU-GKY aims for 70% placement of trained rural poor youth with minimum wages."
+    },
+    {
+      "id": 162,
+      "text": "MUDRA loans are categorized into how many categories?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answerIndex": 1,
+      "explanation": "MUDRA loans categorized into Shishu, Kishore, and Tarun categories."
+    },
+    {
+      "id": 163,
+      "text": "MUDRA Tarun category loan limit is what?",
+      "options": [
+        "Up to ₹5 lakh",
+        "₹5 lakh to ₹10 lakh",
+        "₹10 lakh to ₹50 lakh",
+        "Above ₹50 lakh"
+      ],
+      "answerIndex": 1,
+      "explanation": "MUDRA Tarun provides loans from ₹5 lakh to ₹10 lakh."
+    },
+    {
+      "id": 164,
+      "text": "Start-up India provides tax exemption for how many years?",
+      "options": [
+        "1 year",
+        "2 years",
+        "3 years",
+        "5 years"
+      ],
+      "answerIndex": 2,
+      "explanation": "Start-up India provides 3 years tax exemption and regulatory benefits."
+    },
+    {
+      "id": 165,
+      "text": "Stand-Up India loan range is what?",
+      "options": [
+        "₹5 lakh to ₹1 crore",
+        "₹10 lakh to ₹1 crore",
+        "₹1 crore to ₹5 crore",
+        "₹5 lakh to ₹5 crore"
+      ],
+      "answerIndex": 1,
+      "explanation": "Stand-Up India provides ₹10 lakh to ₹1 crore loans for SC/ST and women entrepreneurs."
+    },
+    {
+      "id": 166,
+      "text": "Focus Product Scheme for Footwear & Leather facilitates employment for how many?",
+      "options": [
+        "18 lakh",
+        "20 lakh",
+        "22 lakh",
+        "25 lakh"
+      ],
+      "answerIndex": 2,
+      "explanation": "Scheme expected to facilitate employment for 22 lakh persons with ₹4 lakh crore turnover."
+    },
+    {
+      "id": 167,
+      "text": "Customized Credit Cards for Micro Enterprises have what limit?",
+      "options": [
+        "₹3 lakh",
+        "₹5 lakh",
+        "₹7 lakh",
+        "₹10 lakh"
+      ],
+      "answerIndex": 1,
+      "explanation": "Customized Credit Cards for Micro Enterprises tailored with ₹5 lakh limit."
+    }
+  ],
+  "questions17": [
+    {
+      "id": 168,
+      "text": "Article 370 was abrogated on which date?",
+      "options": [
+        "August 5, 2019",
+        "August 5, 2020",
+        "August 5, 2021",
+        "August 5, 2022"
+      ],
+      "answerIndex": 0,
+      "explanation": "Article 370 giving special status to J&K was abrogated on August 5, 2019."
+    },
+    {
+      "id": 169,
+      "text": "J&K was reorganized into how many Union Territories?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answerIndex": 1,
+      "explanation": "J&K reorganized into two UTs: J&K (with legislature) and Ladakh (without legislature)."
+    },
+    {
+      "id": 170,
+      "text": "CAA was passed by Parliament in which year?",
+      "options": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "answerIndex": 1,
+      "explanation": "Citizenship Amendment Act passed by Parliament in 2019, rules notified in 2024."
+    },
+    {
+      "id": 171,
+      "text": "CAA provides citizenship to persecuted minorities from how many countries?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answerIndex": 1,
+      "explanation": "CAA covers persecuted minorities from Pakistan, Afghanistan, and Bangladesh."
+    },
+    {
+      "id": 172,
+      "text": "Triple Talaq was criminalized through which act?",
+      "options": [
+        "Muslim Personal Law Act 2019",
+        "Muslim Women Protection Act 2019",
+        "Triple Talaq Prohibition Act",
+        "Personal Law Amendment Act"
+      ],
+      "answerIndex": 1,
+      "explanation": "Criminalized through Muslim Women (Protection of Rights on Marriage) Act, 2019."
+    },
+    {
+      "id": 173,
+      "text": "Supreme Court recognized Digital Access as what type of right?",
+      "options": [
+        "Legal Right",
+        "Fundamental Right",
+        "Constitutional Right",
+        "Statutory Right"
+      ],
+      "answerIndex": 1,
+      "explanation": "Supreme Court recognized Digital Access as Fundamental Right for digital inclusion."
+    },
+    {
+      "id": 174,
+      "text": "Which Constitutional Amendment gave status to Panchayati Raj?",
+      "options": [
+        "72nd Amendment",
+        "73rd Amendment",
+        "74th Amendment",
+        "75th Amendment"
+      ],
+      "answerIndex": 1,
+      "explanation": "73rd Constitutional Amendment (1992) gave constitutional status to Panchayati Raj."
+    },
+    {
+      "id": 175,
+      "text": "74th Constitutional Amendment relates to what?",
+      "options": [
+        "Panchayati Raj",
+        "Urban local bodies",
+        "Cooperative societies",
+        "Education"
+      ],
+      "answerIndex": 1,
+      "explanation": "74th Amendment (1992) gave constitutional status to urban local bodies."
+    },
+    {
+      "id": 176,
+      "text": "Whistleblower Protection Act provides protection to whom?",
+      "options": [
+        "Only govt employees",
+        "Anyone disclosing corruption or willful misuse of power",
+        "Only private employees",
+        "Only journalists"
+      ],
+      "answerIndex": 1,
+      "explanation": "Protects anyone making disclosure about corruption or willful misuse by public servants."
+    },
+    {
+      "id": 177,
+      "text": "Central Vigilance Commission was established in which year?",
+      "options": [
+        "1964",
+        "1965",
+        "1966",
+        "1967"
+      ],
+      "answerIndex": 0,
+      "explanation": "CVC established in 1964 as apex integrity institution with advisory powers."
+    }
+  ],
+  "questions18": [
+    {
+      "id": 178,
+      "text": "Central government sanctioned how much relief for six flood-affected states?",
+      "options": [
+        "₹866 crore",
+        "₹966 crore",
+        "₹1,066 crore",
+        "₹1,166 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "₹1,066 crore relief assistance sanctioned for six flood-affected states."
+    },
+    {
+      "id": 179,
+      "text": "Stampede at Haridwar's Mansa Devi Temple resulted in how many deaths?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answerIndex": 1,
+      "explanation": "Six people died in stampede at Mansa Devi temple stairs in Haridwar, Uttarakhand."
+    },
+    {
+      "id": 180,
+      "text": "Donald Trump declared what percentage import tax on Canadian products?",
+      "options": [
+        "25%",
+        "30%",
+        "35%",
+        "40%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Trump declared 35% import tax on Canadian products starting August 1, 2025."
+    },
+    {
+      "id": 181,
+      "text": "Third Regional Security Dialogue on Afghanistan was held where?",
+      "options": [
+        "Tehran",
+        "New Delhi",
+        "Islamabad",
+        "Beijing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Third Regional Security Dialogue on Afghanistan held in New Delhi on September 10, 2021."
+    },
+    {
+      "id": 182,
+      "text": "India's NSA who participated in Afghanistan dialogue is whom?",
+      "options": [
+        "Shivshankar Menon",
+        "Ajit Doval",
+        "M.K. Narayanan",
+        "Brajesh Mishra"
+      ],
+      "answerIndex": 1,
+      "explanation": "NSA Ajit Doval participated in Regional Security Dialogue on Afghanistan."
+    },
+    {
+      "id": 183,
+      "text": "Pakistan's NSA who rejected Afghanistan dialogue invitation was whom?",
+      "options": [
+        "Lt Gen Faiz Hameed",
+        "Moeed Yusuf",
+        "Shah Mahmood Qureshi",
+        "Tariq Fatemi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Moeed Yusuf rejected invitation stating 'a spoiler (India) cannot be mediator'."
+    },
+    {
+      "id": 184,
+      "text": "Attack on Indian Saurabh Anand occurred in which Australian city?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Perth",
+        "Adelaide"
+      ],
+      "answerIndex": 1,
+      "explanation": "33-year-old Saurabh Anand attacked in Melbourne, highlighting youth crime issues."
+    },
+    {
+      "id": 185,
+      "text": "How many teenagers arrested in Melbourne attack case?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answerIndex": 2,
+      "explanation": "Four teenagers arrested in connection with attack on Saurabh Anand."
+    },
+    {
+      "id": 186,
+      "text": "Thai-Cambodia border conflict killed how many people?",
+      "options": [
+        "23",
+        "33",
+        "43",
+        "53"
+      ],
+      "answerIndex": 1,
+      "explanation": "Thai-Cambodia border fighting killed 33 people and displaced over 1,30,000."
+    },
+    {
+      "id": 187,
+      "text": "Russia cancelled navy parade due to what reason?",
+      "options": [
+        "Bad weather",
+        "Security reasons",
+        "Budget constraints",
+        "International sanctions"
+      ],
+      "answerIndex": 1,
+      "explanation": "Russia cancelled annual navy parade due to 'security reasons' without detailed explanation."
+    }
+  ]
+}

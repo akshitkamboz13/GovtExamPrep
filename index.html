@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>GK MCQ Quiz – IB ACIO Tier‑1 (40 Qs)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0e7afe" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+  <h1 id="app-title">Quiz App</h1>
+  <p class="subtitle" id="app-subtitle">Choose a subject and question range to begin</p>
+  </header>
+
+  <main class="container">
+    <noscript>
+      <div class="card error">
+        JavaScript is required to run this quiz.
+      </div>
+    </noscript>
+
+    <!-- Start Screen -->
+    <section id="start-screen" class="card">
+      <h2>Start Quiz</h2>
+      
+      <form id="start-form">
+        <div class="form-row">
+            <label for="exam-select">Exam</label>
+            <select id="exam-select">
+              <!-- populated from metadata.json -->
+            </select>
+        </div>
+
+          <div class="form-row" id="mode-row">
+            <label>Mode</label>
+            <div class="segmented" id="mode-segmented">
+              <button type="button" data-mode="exam" class="seg-btn active">Exam Type</button>
+              <button type="button" data-mode="sets" class="seg-btn">Sets</button>
+            </div>
+            <select id="mode-select" hidden>
+              <option value="exam">Exam Type</option>
+              <option value="sets">Sets</option>
+            </select>
+          </div>
+
+        
+
+        <div class="form-row" id="subject-row">
+          <label for="subject-select">Subject</label>
+          <select id="subject-select">
+            <!-- populated dynamically from metadata -> selected exam -->
+          </select>
+        </div>
+
+        <!-- Customizer for multi-subject tests (IB ACIO) -->
+        <div id="customizer" class="card small hidden">
+          <h3>Customize IB ACIO test</h3>
+          <p>Select number of questions per subject (total will be randomized).</p>
+          <div id="customizer-list"><!-- subject rows injected here --></div>
+          <div class="form-row">
+            <label for="total-custom">Total questions</label>
+            <div class="number-group" data-enhance="number">
+              <button type="button" class="num-dec" aria-label="Decrease total questions">–</button>
+              <input id="total-custom" type="number" min="10" max="4040" value="40" />
+              <button type="button" class="num-inc" aria-label="Increase total questions">+</button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label><input type="checkbox" id="customize-randomize" checked /> Randomize selection</label>
+          </div>
+        </div>
+
+        <div class="form-row" id="range-row" hidden>
+          <label for="range-select">Question range</label>
+          <select id="range-select">
+            <!-- ranges injected here -->
+          </select>
+          <div id="sets-pane" class="sets-pane"><!-- visual set buttons injected here --></div>
+        </div>
+        <div class="form-row">
+          <label for="use-timer" class="switch">
+            <input type="checkbox" id="use-timer" />
+            <span class="slider"></span>
+          </label>
+          <label for="use-timer" class="switch-label">Enable Timer</label>
+        </div>
+
+        <div class="form-row timer-row" id="timer-config" hidden>
+          <label for="timer-minutes">Duration (minutes)</label>
+          <div class="number-group" data-enhance="number">
+            <button type="button" class="num-dec" aria-label="Decrease minutes">–</button>
+            <input id="timer-minutes" type="number" inputmode="numeric" min="5" max="180" value="40" />
+            <button type="button" class="num-inc" aria-label="Increase minutes">+</button>
+          </div>
+        </div>
+
+        <div class="form-row" id="shuffle-row">
+          <label for="shuffle">Shuffle Questions</label>
+          <select id="shuffle">
+            <option value="no" selected>No</option>
+            <option value="yes">Yes</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn primary">Start</button>
+      </form>
+
+      <div id="data-warning" class="hint" hidden>
+        Having trouble loading questions? If you opened this file directly (file://), please serve via a local server (e.g., VS Code Live Server, or run “python -m http.server” in this folder) and open http://localhost:8000/
+      </div>
+    </section>
+
+    <!-- Quiz Screen -->
+    <section id="quiz-screen" class="hidden">
+      <div class="topbar">
+        <div class="progress">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <div class="status">
+          <span id="q-counter">Q 1 / 40</span>
+          <span id="score">Score: 0</span>
+          <span id="timer" class="timer" hidden>40:00</span>
+        </div>
+      </div>
+
+      <article class="card question-card" aria-live="polite">
+  <div id="set-info" class="set-info" hidden></div>
+        <h2 id="question-text">Loading...</h2>
+        <ul id="options" class="options" role="list">
+          <!-- options injected here -->
+        </ul>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+        <div id="explanation" class="explanation" hidden></div>
+      </article>
+
+      <nav class="nav">
+        <button id="prev-btn" class="btn" disabled>Previous</button>
+        <button id="next-btn" class="btn" disabled>Next</button>
+        <button id="submit-btn" class="btn accent" disabled>Submit</button>
+      </nav>
+    </section>
+
+    <!-- Result Screen -->
+    <section id="result-screen" class="card hidden">
+      <h2>Quiz Completed</h2>
+      <p id="result-summary">You scored 0/40 (0%).</p>
+      <details class="review">
+        <summary>Review Answers</summary>
+        <div id="review-list"></div>
+      </details>
+      <div class="actions">
+  <button id="restart-btn" class="btn primary">Restart</button>
+  <button id="new-test-btn" class="btn">Start New Test</button>
+  <button id="next-set-btn" class="btn">Start Next Set</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Share to your friends 👨🏻‍🤝‍🧑🏽 • Best of luck for exam ❤️ </small>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

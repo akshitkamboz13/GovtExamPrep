@@ -1,0 +1,853 @@
+{
+  "meta": {
+    "title": "General Knowledge (IB ACIO Tier-1)",
+    "count": 120,
+    "note": "Some 'current as of 2025' questions may vary over the year; see explanations where applicable."
+  },
+  "questions1": [
+    {
+      "id": 1,
+      "text": "Which of the following is called the “Father of the Indian Constitution”?",
+      "options": ["Rajendra Prasad", "B.R. Ambedkar", "Jawaharlal Nehru", "Mahatma Gandhi"],
+      "answerIndex": 1,
+      "explanation": "Dr. B.R. Ambedkar was the Chairman of the Drafting Committee and is often called the Father of the Indian Constitution."
+    },
+    {
+      "id": 2,
+      "text": "Which is the longest river in the world?",
+      "options": ["Amazon", "Nile", "Mississippi", "Yangtze"],
+      "answerIndex": 1,
+      "explanation": "Most traditional references list the Nile as the longest by length, though some studies argue the Amazon may be slightly longer."
+    },
+    {
+      "id": 3,
+      "text": "The Battle of Plassey was fought in:",
+      "options": ["1757", "1761", "1857", "1799"],
+      "answerIndex": 0,
+      "explanation": "The Battle of Plassey was fought in 1757 between the British East India Company and the Nawab of Bengal."
+    },
+    {
+      "id": 4,
+      "text": "Who is the author of Discovery of India?",
+      "options": ["Mahatma Gandhi", "B.R. Ambedkar", "Jawaharlal Nehru", "Subhash Chandra Bose"],
+      "answerIndex": 2,
+      "explanation": "The Discovery of India was written by Jawaharlal Nehru in 1944–1946."
+    },
+    {
+      "id": 5,
+      "text": "Which one of the following is a renewable source of energy?",
+      "options": ["Coal", "Petroleum", "Wind Energy", "Natural Gas"],
+      "answerIndex": 2,
+      "explanation": "Wind energy is renewable; coal, petroleum, and natural gas are fossil fuels."
+    },
+    {
+      "id": 6,
+      "text": "What is the currency of Japan?",
+      "options": ["Yen", "Yuan", "Won", "Ringgit"],
+      "answerIndex": 0,
+      "explanation": "Japan’s currency is the Japanese Yen (JPY)."
+    },
+    {
+      "id": 7,
+      "text": "The term “Operation Flood” in India is related to:",
+      "options": ["Irrigation", "Milk Production", "Food Grains Storage", "Flood Control"],
+      "answerIndex": 1,
+      "explanation": "Operation Flood (launched in 1970) was India’s White Revolution, boosting milk production."
+    },
+    {
+      "id": 8,
+      "text": "Who is known as the “Missile Man of India”?",
+      "options": ["Homi J. Bhabha", "Vikram Sarabhai", "A.P.J. Abdul Kalam", "Satish Dhawan"],
+      "answerIndex": 2,
+      "explanation": "Dr. A.P.J. Abdul Kalam earned the title for his work with India’s missile and space programs."
+    },
+    {
+      "id": 9,
+      "text": "Which of the following planets is known as the “Red Planet”?",
+      "options": ["Venus", "Jupiter", "Mars", "Saturn"],
+      "answerIndex": 2,
+      "explanation": "Mars appears reddish due to iron oxide (rust) on its surface."
+    },
+    {
+      "id": 10,
+      "text": "The headquarters of ISRO is located in:",
+      "options": ["Hyderabad", "Bengaluru", "Chennai", "New Delhi"],
+      "answerIndex": 1,
+      "explanation": "ISRO HQ is in Bengaluru, Karnataka."
+    },
+    {
+      "id": 11,
+      "text": "The “Chipko Movement” was related to:",
+      "options": ["Water Conservation", "Tree Protection", "Land Reform", "Wildlife Protection"],
+      "answerIndex": 1,
+      "explanation": "Chipko (1970s, Uttarakhand region) involved hugging trees to prevent deforestation."
+    },
+    {
+      "id": 12,
+      "text": "Who is the current Secretary-General of the United Nations (as of 2025)?",
+      "options": ["Ban Ki-moon", "António Guterres", "Kofi Annan", "Boutros Boutros-Ghali"],
+      "answerIndex": 1,
+      "explanation": "António Guterres (Portugal) became UN Secretary‑General in 2017; his second term runs through 2026."
+    },
+    {
+      "id": 13,
+      "text": "Which article of the Indian Constitution deals with “Right to Equality”?",
+      "options": ["Article 12", "Article 14", "Article 19", "Article 21"],
+      "answerIndex": 1,
+      "explanation": "Article 14 guarantees equality before the law and equal protection of the laws."
+    },
+    {
+      "id": 14,
+      "text": "In which year was the Indian National Congress founded?",
+      "options": ["1857", "1885", "1905", "1942"],
+      "answerIndex": 1,
+      "explanation": "The INC was founded in 1885; the first session was presided over by W.C. Bonnerjee."
+    },
+    {
+      "id": 15,
+      "text": "“My Experiments with Truth” is the autobiography of:",
+      "options": ["Sardar Patel", "Mahatma Gandhi", "Subhash Bose", "Rabindranath Tagore"],
+      "answerIndex": 1,
+      "explanation": "The Story of My Experiments with Truth is Gandhi’s autobiography."
+    },
+    {
+      "id": 16,
+      "text": "Who was the first Indian woman to go into space?",
+      "options": ["Sunita Williams", "Kalpana Chawla", "Tessy Thomas", "Indira Gandhi"],
+      "answerIndex": 1,
+      "explanation": "Kalpana Chawla (STS‑87, 1997) was the first woman of Indian origin in space."
+    },
+    {
+      "id": 17,
+      "text": "The Quit India Movement was launched in:",
+      "options": ["1930", "1942", "1919", "1920"],
+      "answerIndex": 1,
+      "explanation": "Quit India Movement (Bharat Chodo Andolan) was launched in August 1942."
+    },
+    {
+      "id": 18,
+      "text": "Which is the largest desert in the world?",
+      "options": ["Sahara", "Thar", "Gobi", "Kalahari"],
+      "answerIndex": 0,
+      "explanation": "By hot deserts, Sahara is largest. By total area including polar deserts, Antarctica is the largest."
+    },
+    {
+      "id": 19,
+      "text": "Who invented the telephone?",
+      "options": ["Graham Bell", "Edison", "Marconi", "Newton"],
+      "answerIndex": 0,
+      "explanation": "Alexander Graham Bell is credited with inventing the telephone (patent in 1876)."
+    },
+    {
+      "id": 20,
+      "text": "The “Harappan Civilization” is also known as:",
+      "options": ["Indus Valley Civilization", "Vedic Civilization", "Mesopotamian Civilization", "Egyptian Civilization"],
+      "answerIndex": 0,
+      "explanation": "The Harappan Civilization is another name for the Indus Valley Civilization."
+    },
+    {
+      "id": 21,
+      "text": "Which is the smallest state in India by area?",
+      "options": ["Sikkim", "Goa", "Tripura", "Nagaland"],
+      "answerIndex": 1,
+      "explanation": "Goa is the smallest Indian state by area."
+    },
+    {
+      "id": 22,
+      "text": "The first President of India was:",
+      "options": ["B.R. Ambedkar", "Rajendra Prasad", "Sarvepalli Radhakrishnan", "Nehru"],
+      "answerIndex": 1,
+      "explanation": "Dr. Rajendra Prasad served as India’s first President (1950–1962)."
+    },
+    {
+      "id": 23,
+      "text": "Which Mughal emperor built the Taj Mahal?",
+      "options": ["Akbar", "Shah Jahan", "Aurangzeb", "Humayun"],
+      "answerIndex": 1,
+      "explanation": "Shah Jahan built the Taj Mahal in memory of Mumtaz Mahal."
+    },
+    {
+      "id": 24,
+      "text": "The first battle of Panipat was fought in:",
+      "options": ["1526", "1556", "1761", "1857"],
+      "answerIndex": 0,
+      "explanation": "The First Battle of Panipat (1526) was between Babur and Ibrahim Lodi."
+    },
+    {
+      "id": 25,
+      "text": "Which of the following is called the “Land of Rising Sun”?",
+      "options": ["India", "Japan", "Thailand", "China"],
+      "answerIndex": 1,
+      "explanation": "Japan is popularly known as the Land of the Rising Sun."
+    },
+    {
+      "id": 26,
+      "text": "The nuclear disaster at Chernobyl occurred in which country?",
+      "options": ["Russia", "Ukraine", "Belarus", "Kazakhstan"],
+      "answerIndex": 1,
+      "explanation": "Chernobyl is in present‑day Ukraine (then part of the USSR) where the 1986 disaster occurred."
+    },
+    {
+      "id": 27,
+      "text": "Who is the current Chief Justice of India (as of 2025)?",
+      "options": ["N.V. Ramana", "D.Y. Chandrachud", "Sharad Arvind Bobde", "U.U. Lalit"],
+      "answerIndex": 1,
+      "explanation": "Note: In 2025, the Chief Justice changed during the year (Justice Sanjiv Khanna, then Justice B.R. Gavai). Given the options, D.Y. Chandrachud (CJI 2022–2024) is the closest correct choice from those provided."
+    },
+    {
+      "id": 28,
+      "text": "The first Indian satellite was:",
+      "options": ["Aryabhata", "Bhaskara", "INSAT-1A", "Rohini"],
+      "answerIndex": 0,
+      "explanation": "Aryabhata, launched in 1975, was India’s first satellite."
+    },
+    {
+      "id": 29,
+      "text": "“Iron Man of India” refers to:",
+      "options": ["Bhagat Singh", "Sardar Patel", "Netaji Subhash Bose", "Rajendra Prasad"],
+      "answerIndex": 1,
+      "explanation": "Sardar Vallabhbhai Patel is known as the Iron Man of India."
+    },
+    {
+      "id": 30,
+      "text": "Which of the following is not a Fundamental Right?",
+      "options": ["Right to Equality", "Right to Vote", "Right to Freedom", "Right to Education"],
+      "answerIndex": 1,
+      "explanation": "Right to Vote is a constitutional/statutory right, not a Fundamental Right. Right to Education (Article 21A) is fundamental for ages 6–14."
+    },
+    {
+      "id": 31,
+      "text": "Which gas is most abundant in the Earth’s atmosphere?",
+      "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Argon"],
+      "answerIndex": 1,
+      "explanation": "Nitrogen is ~78% of Earth’s atmosphere."
+    },
+    {
+      "id": 32,
+      "text": "Which Indian state has the largest coastline?",
+      "options": ["Gujarat", "Maharashtra", "Tamil Nadu", "Andhra Pradesh"],
+      "answerIndex": 0,
+      "explanation": "Gujarat has the longest coastline among Indian states."
+    },
+    {
+      "id": 33,
+      "text": "The Headquarters of RBI is located in:",
+      "options": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+      "answerIndex": 1,
+      "explanation": "The Reserve Bank of India’s headquarters is in Mumbai."
+    },
+    {
+      "id": 34,
+      "text": "“Rupee” as a currency was introduced by:",
+      "options": ["Akbar", "Sher Shah Suri", "Aurangzeb", "Jahangir"],
+      "answerIndex": 1,
+      "explanation": "Sher Shah Suri introduced the “Rupiya,” a silver coin, considered a precursor to the modern rupee."
+    },
+    {
+      "id": 35,
+      "text": "Who was the first Indian to win a Nobel Prize?",
+      "options": ["Rabindranath Tagore", "C.V. Raman", "Amartya Sen", "Hargobind Khurana"],
+      "answerIndex": 0,
+      "explanation": "Rabindranath Tagore won the Nobel Prize in Literature in 1913."
+    },
+    {
+      "id": 36,
+      "text": "The largest gland in the human body is:",
+      "options": ["Pancreas", "Liver", "Thyroid", "Kidney"],
+      "answerIndex": 1,
+      "explanation": "The liver is the largest gland in the human body."
+    },
+    {
+      "id": 37,
+      "text": "In India, the Planning Commission was replaced by:",
+      "options": ["NITI Aayog", "Finance Commission", "CAG", "GST Council"],
+      "answerIndex": 0,
+      "explanation": "The Planning Commission was replaced by NITI Aayog in 2015."
+    },
+    {
+      "id": 38,
+      "text": "Which freedom fighter was known as “Netaji”?",
+      "options": ["Bhagat Singh", "Subhash Chandra Bose", "Rajguru", "Chittaranjan Das"],
+      "answerIndex": 1,
+      "explanation": "Subhash Chandra Bose is popularly called “Netaji.”"
+    },
+    {
+      "id": 39,
+      "text": "Which Indian state is known as the “Spice Garden of India”?",
+      "options": ["Kerala", "Karnataka", "Assam", "Tamil Nadu"],
+      "answerIndex": 0,
+      "explanation": "Kerala is known as the Spice Garden of India."
+    },
+    {
+      "id": 40,
+      "text": "Who is known as the “Father of the Nation” in India?",
+      "options": ["Jawaharlal Nehru", "Mahatma Gandhi", "Sardar Patel", "Bal Gangadhar Tilak"],
+      "answerIndex": 1,
+      "explanation": "Mahatma Gandhi is revered as the Father of the Nation in India."
+    }
+  ],
+  "questions2": [
+  {
+    "id": 41,
+    "text": "Which of the following is the largest planet in our solar system?",
+    "options": ["Earth", "Saturn", "Jupiter", "Neptune"],
+    "answerIndex": 2,
+    "explanation": "Jupiter is the largest planet in our solar system by both mass and volume."
+  },
+  {
+    "id": 42,
+    "text": "Who wrote the national song of India, ‘Vande Mataram’?",
+    "options": ["Rabindranath Tagore", "Bankim Chandra Chattopadhyay", "Sarojini Naidu", "Subhash Chandra Bose"],
+    "answerIndex": 1,
+    "explanation": "Bankim Chandra Chattopadhyay wrote 'Vande Mataram' in his novel Anandamath."
+  },
+  {
+    "id": 43,
+    "text": "What is the capital of Australia?",
+    "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+    "answerIndex": 2,
+    "explanation": "Canberra, not Sydney or Melbourne, is the capital of Australia."
+  },
+  {
+    "id": 44,
+    "text": "Which Mughal emperor is known as 'Zinda Pir' (Living Saint)?",
+    "options": ["Babur", "Akbar", "Jahangir", "Aurangzeb"],
+    "answerIndex": 3,
+    "explanation": "Aurangzeb was called 'Zinda Pir' due to his strict religious lifestyle."
+  },
+  {
+    "id": 45,
+    "text": "In which year was the Jallianwala Bagh massacre?",
+    "options": ["1915", "1917", "1919", "1921"],
+    "answerIndex": 2,
+    "explanation": "The Jallianwala Bagh massacre took place on 13 April 1919."
+  },
+  {
+    "id": 46,
+    "text": "The headquarters of UNESCO is located in:",
+    "options": ["New York", "Paris", "Geneva", "London"],
+    "answerIndex": 1,
+    "explanation": "UNESCO’s headquarters is in Paris, France."
+  },
+  {
+    "id": 47,
+    "text": "Which vitamin is produced in the human body when exposed to sunlight?",
+    "options": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+    "answerIndex": 3,
+    "explanation": "Vitamin D is synthesized in the skin on exposure to sunlight."
+  },
+  {
+    "id": 48,
+    "text": "Who was the first Indian Governor-General of Independent India?",
+    "options": ["C. Rajagopalachari", "Rajendra Prasad", "Lord Mountbatten", "Sardar Patel"],
+    "answerIndex": 0,
+    "explanation": "C. Rajagopalachari became the first and last Indian Governor-General in 1948."
+  },
+  {
+    "id": 49,
+    "text": "The 'Golden Quadrilateral' project in India is related to:",
+    "options": ["Railways", "Highways", "Airports", "Ports"],
+    "answerIndex": 1,
+    "explanation": "The Golden Quadrilateral connects India’s four metro cities through highways."
+  },
+  {
+    "id": 50,
+    "text": "Which Indian cricketer is known as the 'Wall'?",
+    "options": ["Sachin Tendulkar", "Rahul Dravid", "Sourav Ganguly", "Anil Kumble"],
+    "answerIndex": 1,
+    "explanation": "Rahul Dravid is called 'The Wall' for his solid batting technique."
+  },
+  {
+    "id": 51,
+    "text": "Which country gifted the 'Statue of Liberty' to the USA?",
+    "options": ["France", "UK", "Germany", "Spain"],
+    "answerIndex": 0,
+    "explanation": "France gifted the Statue of Liberty to the USA in 1886."
+  },
+  {
+    "id": 52,
+    "text": "The Hirakud Dam is built on which river?",
+    "options": ["Mahanadi", "Godavari", "Krishna", "Kaveri"],
+    "answerIndex": 0,
+    "explanation": "Hirakud Dam, one of the longest dams, is built on the Mahanadi River in Odisha."
+  },
+  {
+    "id": 53,
+    "text": "The first Asian Games were held in:",
+    "options": ["Delhi", "Jakarta", "Tokyo", "Bangkok"],
+    "answerIndex": 0,
+    "explanation": "The first Asian Games were held in New Delhi in 1951."
+  },
+  {
+    "id": 54,
+    "text": "What is the SI unit of pressure?",
+    "options": ["Pascal", "Newton", "Joule", "Bar"],
+    "answerIndex": 0,
+    "explanation": "The SI unit of pressure is Pascal (Pa), equal to one Newton per square meter."
+  },
+  {
+    "id": 55,
+    "text": "Who was the founder of the Gupta dynasty?",
+    "options": ["Chandragupta Maurya", "Sri Gupta", "Chandragupta I", "Samudragupta"],
+    "answerIndex": 1,
+    "explanation": "Sri Gupta founded the Gupta dynasty in the 3rd century CE."
+  },
+  {
+    "id": 56,
+    "text": "What is the chemical symbol of Silver?",
+    "options": ["Si", "Ag", "Au", "S"],
+    "answerIndex": 1,
+    "explanation": "The chemical symbol for silver is Ag, from the Latin word 'Argentum'."
+  },
+  {
+    "id": 57,
+    "text": "The capital of Canada is:",
+    "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+    "answerIndex": 2,
+    "explanation": "Ottawa is the capital of Canada, not Toronto or Vancouver."
+  },
+  {
+    "id": 58,
+    "text": "Which is the highest civilian award in India?",
+    "options": ["Padma Vibhushan", "Padma Bhushan", "Bharat Ratna", "Gallantry Award"],
+    "answerIndex": 2,
+    "explanation": "Bharat Ratna is the highest civilian award of India."
+  },
+  {
+    "id": 59,
+    "text": "The term 'Black Revolution' in India is related to:",
+    "options": ["Coal", "Petroleum", "Oilseeds", "Charcoal"],
+    "answerIndex": 1,
+    "explanation": "The Black Revolution refers to petroleum production in India."
+  },
+  {
+    "id": 60,
+    "text": "Which country hosted the FIFA World Cup 2022?",
+    "options": ["Russia", "Qatar", "Brazil", "USA"],
+    "answerIndex": 1,
+    "explanation": "Qatar hosted the FIFA World Cup in 2022."
+  },
+  {
+    "id": 61,
+    "text": "The book 'Wealth of Nations' was written by:",
+    "options": ["Karl Marx", "Adam Smith", "David Ricardo", "John Keynes"],
+    "answerIndex": 1,
+    "explanation": "Adam Smith, considered the father of modern economics, wrote 'Wealth of Nations' in 1776."
+  },
+  {
+    "id": 62,
+    "text": "Which Indian state is the largest producer of tea?",
+    "options": ["Assam", "West Bengal", "Kerala", "Tamil Nadu"],
+    "answerIndex": 0,
+    "explanation": "Assam is the largest producer of tea in India."
+  },
+  {
+    "id": 63,
+    "text": "Who was the first Indian to win an Olympic medal?",
+    "options": ["K.D. Jadhav", "Milkha Singh", "P.T. Usha", "Leander Paes"],
+    "answerIndex": 0,
+    "explanation": "K.D. Jadhav won India’s first individual Olympic medal (bronze in wrestling, 1952)."
+  },
+  {
+    "id": 64,
+    "text": "Which is the largest continent by area?",
+    "options": ["Africa", "Asia", "North America", "Europe"],
+    "answerIndex": 1,
+    "explanation": "Asia is the largest continent, covering about 30% of Earth’s land area."
+  },
+  {
+    "id": 65,
+    "text": "Who discovered the sea route to India in 1498?",
+    "options": ["Christopher Columbus", "Vasco da Gama", "Ferdinand Magellan", "Marco Polo"],
+    "answerIndex": 1,
+    "explanation": "Vasco da Gama discovered the sea route to India, reaching Calicut in 1498."
+  },
+  {
+    "id": 66,
+    "text": "What is the normal pH value of human blood?",
+    "options": ["6.8", "7.4", "7.0", "8.0"],
+    "answerIndex": 1,
+    "explanation": "The normal pH of human blood is about 7.35–7.45, slightly alkaline."
+  },
+  {
+    "id": 67,
+    "text": "Who is known as the 'Grand Old Man of India'?",
+    "options": ["Bal Gangadhar Tilak", "Dadabhai Naoroji", "Gopal Krishna Gokhale", "Lala Lajpat Rai"],
+    "answerIndex": 1,
+    "explanation": "Dadabhai Naoroji was called the 'Grand Old Man of India.'"
+  },
+  {
+    "id": 68,
+    "text": "Which of the following is a non-metal?",
+    "options": ["Aluminium", "Iron", "Sulphur", "Copper"],
+    "answerIndex": 2,
+    "explanation": "Sulphur is a non-metal; aluminium, iron, and copper are metals."
+  },
+  {
+    "id": 69,
+    "text": "The 'Rashtrapati Bhavan' was formerly known as:",
+    "options": ["Government House", "Viceroy’s House", "Parliament House", "Imperial House"],
+    "answerIndex": 1,
+    "explanation": "Rashtrapati Bhavan was formerly the Viceroy’s House during British rule."
+  },
+  {
+    "id": 70,
+    "text": "The G-20 Summit 2023 was hosted by:",
+    "options": ["Indonesia", "India", "Italy", "Saudi Arabia"],
+    "answerIndex": 1,
+    "explanation": "India hosted the G-20 Summit in New Delhi in 2023."
+  },
+  {
+    "id": 71,
+    "text": "Who was the last Governor-General of India?",
+    "options": ["Lord Mountbatten", "C. Rajagopalachari", "Lord Wavell", "Dr. Rajendra Prasad"],
+    "answerIndex": 1,
+    "explanation": "C. Rajagopalachari was the last Governor-General of India."
+  },
+  {
+    "id": 72,
+    "text": "Which city is known as the 'Manchester of India'?",
+    "options": ["Mumbai", "Surat", "Ahmedabad", "Kanpur"],
+    "answerIndex": 2,
+    "explanation": "Ahmedabad is called the 'Manchester of India' due to its textile industry."
+  },
+  {
+    "id": 73,
+    "text": "What is the national animal of India?",
+    "options": ["Elephant", "Tiger", "Lion", "Peacock"],
+    "answerIndex": 1,
+    "explanation": "The Royal Bengal Tiger is the national animal of India."
+  },
+  {
+    "id": 74,
+    "text": "The term 'Habeas Corpus' is related to:",
+    "options": ["Right to Property", "Right to Life and Liberty", "Right to Education", "Right to Religion"],
+    "answerIndex": 1,
+    "explanation": "Habeas Corpus is a writ to protect personal liberty against unlawful detention."
+  },
+  {
+    "id": 75,
+    "text": "Which Indian city is known as the 'Pink City'?",
+    "options": ["Udaipur", "Jaipur", "Jodhpur", "Agra"],
+    "answerIndex": 1,
+    "explanation": "Jaipur, due to its pink-colored buildings, is called the 'Pink City.'"
+  },
+  {
+    "id": 76,
+    "text": "Who was the first woman Prime Minister of India?",
+    "options": ["Sarojini Naidu", "Indira Gandhi", "Sushma Swaraj", "Pratibha Patil"],
+    "answerIndex": 1,
+    "explanation": "Indira Gandhi was the first woman Prime Minister of India."
+  },
+  {
+    "id": 77,
+    "text": "The gas used for the purification of drinking water is:",
+    "options": ["Oxygen", "Chlorine", "Nitrogen", "Carbon Dioxide"],
+    "answerIndex": 1,
+    "explanation": "Chlorine is commonly used to disinfect and purify drinking water."
+  },
+  {
+    "id": 78,
+    "text": "The Indira Gandhi Canal is mainly used for:",
+    "options": ["Hydropower", "Navigation", "Irrigation", "Drinking Water"],
+    "answerIndex": 2,
+    "explanation": "The Indira Gandhi Canal (Rajasthan) is one of the largest irrigation projects."
+  },
+  {
+    "id": 79,
+    "text": "Who was the first Indian woman to win the Nobel Prize?",
+    "options": ["Mother Teresa", "Kalpana Chawla", "Indira Gandhi", "Sarojini Naidu"],
+    "answerIndex": 0,
+    "explanation": "Mother Teresa won the Nobel Peace Prize in 1979."
+  },
+  {
+    "id": 80,
+    "text": "What is the national aquatic animal of India?",
+    "options": ["Blue Whale", "Dolphin", "Turtle", "Shark"],
+    "answerIndex": 1,
+    "explanation": "The Ganges River Dolphin is the national aquatic animal of India."
+  }
+],
+"questions3": [
+  {
+    "id": 81,
+    "text": "The headquarters of SAARC is located in:",
+    "options": ["Kathmandu", "New Delhi", "Islamabad", "Dhaka"],
+    "answerIndex": 0,
+    "explanation": "SAARC HQ is in Kathmandu, Nepal."
+  },
+  {
+    "id": 82,
+    "text": "Which Indian state has the largest forest cover (by area)?",
+    "options": ["Madhya Pradesh", "Arunachal Pradesh", "Chhattisgarh", "Odisha"],
+    "answerIndex": 0,
+    "explanation": "Madhya Pradesh has the highest total forest area; Arunachal is among the highest by percentage."
+  },
+  {
+    "id": 83,
+    "text": "Who was the first Governor-General of independent India?",
+    "options": ["Lord Mountbatten", "Rajendra Prasad", "C. Rajagopalachari", "Jawaharlal Nehru"],
+    "answerIndex": 0,
+    "explanation": "Lord Mountbatten served as the first Governor‑General (1947–48); C. Rajagopalachari was the first Indian Governor‑General."
+  },
+  {
+    "id": 84,
+    "text": "Which is the deepest ocean in the world?",
+    "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+    "answerIndex": 1,
+    "explanation": "The Pacific Ocean is the deepest; it contains the Mariana Trench."
+  },
+  {
+    "id": 85,
+    "text": "Which freedom fighter started the newspaper Young India?",
+    "options": ["Subhash Bose", "Mahatma Gandhi", "B.G. Tilak", "Lala Lajpat Rai"],
+    "answerIndex": 1,
+    "explanation": "Mahatma Gandhi edited and published Young India."
+  },
+  {
+    "id": 86,
+    "text": "The slogan “Inquilab Zindabad” was popularized by:",
+    "options": ["Bhagat Singh", "Chandrashekhar Azad", "Bal Gangadhar Tilak", "Mangal Pandey"],
+    "answerIndex": 0,
+    "explanation": "Coined by Hasrat Mohani; popularized by Bhagat Singh and comrades."
+  },
+  {
+    "id": 87,
+    "text": "Which Indian state shares its boundary with the maximum number of states?",
+    "options": ["Uttar Pradesh", "Madhya Pradesh", "Bihar", "Rajasthan"],
+    "answerIndex": 0,
+    "explanation": "Uttar Pradesh borders 9 states/UTs."
+  },
+  {
+    "id": 88,
+    "text": "Who discovered the circulation of blood in the human body?",
+    "options": ["Louis Pasteur", "William Harvey", "Alexander Fleming", "Robert Koch"],
+    "answerIndex": 1,
+    "explanation": "William Harvey described systemic blood circulation (1628)."
+  },
+  {
+    "id": 89,
+    "text": "Who is the author of Arthashastra?",
+    "options": ["Kalidasa", "Kautilya", "Chanakya", "Vishnugupta"],
+    "answerIndex": 1,
+    "explanation": "Arthashastra is attributed to Kautilya (also known as Chanakya/Vishnugupta)."
+  },
+  {
+    "id": 90,
+    "text": "Which Indian state is the largest producer of tea?",
+    "options": ["Kerala", "Assam", "West Bengal", "Sikkim"],
+    "answerIndex": 1,
+    "explanation": "Assam leads India in tea production."
+  },
+  {
+    "id": 91,
+    "text": "Who founded the Arya Samaj?",
+    "options": ["Raja Ram Mohan Roy", "Swami Vivekananda", "Dayanand Saraswati", "Swami Shraddhanand"],
+    "answerIndex": 2,
+    "explanation": "Swami Dayanand Saraswati founded Arya Samaj in 1875."
+  },
+  {
+    "id": 92,
+    "text": "The headquarters of UNESCO is in:",
+    "options": ["Geneva", "Paris", "New York", "Rome"],
+    "answerIndex": 1,
+    "explanation": "UNESCO HQ is in Paris, France."
+  },
+  {
+    "id": 93,
+    "text": "Who is known as the “Grand Old Man of India”?",
+    "options": ["Bal Gangadhar Tilak", "Dadabhai Naoroji", "Gopal Krishna Gokhale", "Lala Lajpat Rai"],
+    "answerIndex": 1,
+    "explanation": "Dadabhai Naoroji is called the Grand Old Man of India."
+  },
+  {
+    "id": 94,
+    "text": "Which is the longest national highway in India?",
+    "options": ["NH-44", "NH-7", "NH-27", "NH-19"],
+    "answerIndex": 0,
+    "explanation": "NH‑44 (Srinagar–Kanyakumari) is the longest after renumbering."
+  },
+  {
+    "id": 95,
+    "text": "Which is the largest freshwater lake in India?",
+    "options": ["Dal Lake", "Wular Lake", "Chilika Lake", "Loktak Lake"],
+    "answerIndex": 1,
+    "explanation": "Wular Lake (Jammu & Kashmir) is the largest freshwater lake; Chilika is brackish."
+  },
+  {
+    "id": 96,
+    "text": "The “Molten rock beneath the Earth’s surface” is called:",
+    "options": ["Lava", "Magma", "Basalt", "Granite"],
+    "answerIndex": 1,
+    "explanation": "Below surface it is magma; on eruption it is called lava."
+  },
+  {
+    "id": 97,
+    "text": "Which organ in the human body produces insulin?",
+    "options": ["Kidney", "Pancreas", "Liver", "Stomach"],
+    "answerIndex": 1,
+    "explanation": "Beta cells of the pancreas secrete insulin."
+  },
+  {
+    "id": 98,
+    "text": "Which movement was started by Vinoba Bhave in 1951?",
+    "options": ["Chipko Movement", "Bhoodan Movement", "Quit India Movement", "Non-Cooperation Movement"],
+    "answerIndex": 1,
+    "explanation": "Vinoba Bhave launched the Bhoodan (land-gift) Movement."
+  },
+  {
+    "id": 99,
+    "text": "Which ruler introduced the Mansabdari system?",
+    "options": ["Akbar", "Aurangzeb", "Sher Shah Suri", "Humayun"],
+    "answerIndex": 0,
+    "explanation": "Akbar introduced the Mansabdari administrative-military ranking system."
+  },
+  {
+    "id": 100,
+    "text": "Who was the first woman Governor of an Indian state?",
+    "options": ["Sarojini Naidu", "Vijayalakshmi Pandit", "Sucheta Kriplani", "Indira Gandhi"],
+    "answerIndex": 0,
+    "explanation": "Sarojini Naidu became Governor of Uttar Pradesh in 1947."
+  },
+  {
+    "id": 101,
+    "text": "Who gave the call “Dilli Chalo” and formed the INA?",
+    "options": ["Bhagat Singh", "Subhash Chandra Bose", "Sukhdev", "Rajguru"],
+    "answerIndex": 1,
+    "explanation": "Netaji Subhash Chandra Bose reorganized the INA and gave the call “Dilli Chalo.”"
+  },
+  {
+    "id": 102,
+    "text": "Which gas is known as “Laughing Gas”?",
+    "options": ["Carbon dioxide", "Nitrous oxide", "Methane", "Ozone"],
+    "answerIndex": 1,
+    "explanation": "Nitrous oxide (N2O) is called laughing gas."
+  },
+  {
+    "id": 103,
+    "text": "Who was the founder of the Maurya Empire?",
+    "options": ["Bindusara", "Ashoka", "Chandragupta Maurya", "Bimbisara"],
+    "answerIndex": 2,
+    "explanation": "Chandragupta Maurya founded the Mauryan Empire with Chanakya’s guidance."
+  },
+  {
+    "id": 104,
+    "text": "The non-metal that conducts electricity is:",
+    "options": ["Phosphorus", "Carbon (Graphite)", "Sulphur", "Iodine"],
+    "answerIndex": 1,
+    "explanation": "Graphite conducts electricity due to delocalized electrons."
+  },
+  {
+    "id": 105,
+    "text": "The first Indian woman to climb Mount Everest was:",
+    "options": ["Bachendri Pal", "Santosh Yadav", "Arunima Sinha", "Premlata Agarwal"],
+    "answerIndex": 0,
+    "explanation": "Bachendri Pal summited Everest in 1984."
+  },
+  {
+    "id": 106,
+    "text": "Who is known as the “Father of Economics”?",
+    "options": ["Karl Marx", "John Keynes", "Adam Smith", "David Ricardo"],
+    "answerIndex": 2,
+    "explanation": "Adam Smith, author of The Wealth of Nations (1776)."
+  },
+  {
+    "id": 107,
+    "text": "The Reserve Bank of India was established in:",
+    "options": ["1935", "1947", "1950", "1969"],
+    "answerIndex": 0,
+    "explanation": "RBI was established on 1 April 1935."
+  },
+  {
+    "id": 108,
+    "text": "Which is the national aquatic animal of India?",
+    "options": ["Crocodile", "Dolphin", "Tortoise", "Whale"],
+    "answerIndex": 1,
+    "explanation": "The Ganges River Dolphin is India’s national aquatic animal."
+  },
+  {
+    "id": 109,
+    "text": "The first Indian to win an Oscar Award was:",
+    "options": ["A.R. Rahman", "Bhanu Athaiya", "Resul Pookutty", "Satyajit Ray"],
+    "answerIndex": 1,
+    "explanation": "Bhanu Athaiya won the Oscar for Costume Design (Gandhi, 1983)."
+  },
+  {
+    "id": 110,
+    "text": "In which year did India conduct its first nuclear test at Pokhran?",
+    "options": ["1972", "1974", "1977", "1998"],
+    "answerIndex": 1,
+    "explanation": "Pokhran‑I (Smiling Buddha) was conducted in 1974."
+  },
+  {
+    "id": 111,
+    "text": "The highest civilian award of India is:",
+    "options": ["Padma Bhushan", "Padma Shri", "Bharat Ratna", "Param Vir Chakra"],
+    "answerIndex": 2,
+    "explanation": "Bharat Ratna is India’s highest civilian honor."
+  },
+  {
+    "id": 112,
+    "text": "The Indian Constitution was adopted on:",
+    "options": ["15th August 1947", "26th November 1949", "26th January 1950", "30th January 1948"],
+    "answerIndex": 1,
+    "explanation": "Adopted on 26 Nov 1949; it came into force on 26 Jan 1950."
+  },
+  {
+    "id": 113,
+    "text": "Who was the Viceroy of India during the Quit India Movement?",
+    "options": ["Lord Mountbatten", "Lord Linlithgow", "Lord Irwin", "Lord Wavell"],
+    "answerIndex": 1,
+    "explanation": "Lord Linlithgow was Viceroy in August 1942."
+  },
+  {
+    "id": 114,
+    "text": "The head of the Union Council of Ministers is:",
+    "options": ["The President", "The Prime Minister", "The Speaker", "The Vice-President"],
+    "answerIndex": 1,
+    "explanation": "The Prime Minister heads the Council of Ministers."
+  },
+  {
+    "id": 115,
+    "text": "Who is the author of Anand Math?",
+    "options": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Saratchandra Chattopadhyay", "Premchand"],
+    "answerIndex": 0,
+    "explanation": "Anand Math was written by Bankim Chandra Chattopadhyay."
+  },
+  {
+    "id": 116,
+    "text": "The longest bone in the human body is:",
+    "options": ["Femur", "Tibia", "Fibula", "Humerus"],
+    "answerIndex": 0,
+    "explanation": "The femur (thigh bone) is the longest and strongest bone."
+  },
+  {
+    "id": 117,
+    "text": "Which Mughal ruler translated the Upanishads into Persian?",
+    "options": ["Akbar", "Jahangir", "Dara Shikoh", "Aurangzeb"],
+    "answerIndex": 2,
+    "explanation": "Dara Shikoh translated them as Sirr‑i‑Akbar."
+  },
+  {
+    "id": 118,
+    "text": "Which Indian state is the largest producer of coffee?",
+    "options": ["Kerala", "Karnataka", "Tamil Nadu", "Andhra Pradesh"],
+    "answerIndex": 1,
+    "explanation": "Karnataka contributes the majority of India’s coffee output."
+  },
+  {
+    "id": 119,
+    "text": "The nuclear power plant at Kudankulam is in which state?",
+    "options": ["Andhra Pradesh", "Kerala", "Tamil Nadu", "Karnataka"],
+    "answerIndex": 2,
+    "explanation": "Kudankulam Nuclear Power Plant is in Tamil Nadu (Tirunelveli district)."
+  },
+  {
+    "id": 120,
+    "text": "Which Indian city is called the “City of Lakes”?",
+    "options": ["Udaipur", "Jaipur", "Bhopal", "Srinagar"],
+    "answerIndex": 0,
+    "explanation": "Udaipur is popularly called the City of Lakes; Bhopal is also known by this moniker."
+  }
+]
+}

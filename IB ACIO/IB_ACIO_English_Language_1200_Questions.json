@@ -1,0 +1,1764 @@
+{
+  "meta": {
+    "title": "English Language (IB ACIO Tier-1)",
+    "count": 142,
+    "lastUpdated": "2024-06-15",
+    "categories": [
+      { "key": "questions1",  "title": "Reading Comprehension",              "count": 5,  "description": "Multiple passages, inference, main ideas" },
+      { "key": "questions2",  "title": "Cloze Test",                         "count": 10, "description": "Context-based word selection, vocabulary" },
+      { "key": "questions3",  "title": "Detection of Errors",                "count": 10, "description": "Subject-verb agreement, tenses, articles" },
+      { "key": "questions4",  "title": "Improving Sentences",                "count": 10, "description": "Grammar correction, parallel structure" },
+      { "key": "questions5",  "title": "Para Jumbling",                      "count": 5,  "description": "Logical sequence, coherence, flow" },
+      { "key": "questions6",  "title": "Fill in the Blanks",                 "count": 10, "description": "Contextual vocabulary, collocations" },
+      { "key": "questions7",  "title": "One Word Substitution",              "count": 12, "description": "Vocabulary building, precise usage" },
+      { "key": "questions8",  "title": "Parts of Speech",                    "count": 10, "description": "Noun, verb, adjective, adverb identification" },
+      { "key": "questions9",  "title": "Voice Change",                       "count": 10, "description": "Active to passive, all tenses covered" },
+      { "key": "questions10","title": "Modes of Narration",                  "count": 10, "description": "Direct to indirect speech conversion" },
+      { "key": "questions11","title": "Prepositions",                        "count": 10, "description": "Common preposition usage, collocations" },
+      { "key": "questions12","title": "Sentence Structure & Clauses",        "count": 10, "description": "Complex sentences, clause types" },
+      { "key": "questions13","title": "Adjectives",                          "count": 10, "description": "Types, degrees, proper usage" },
+      { "key": "questions14","title": "Completion of Paragraphs",            "count": 5,  "description": "Logical flow, contextual coherence" },
+      { "key": "questions15","title": "Vocabulary (Synonyms/Antonyms)",      "count": 15, "description": "Advanced vocabulary, word relationships" }
+    ],
+    "distributionIntegrity": {
+      "totalDeclared": 142,
+      "sumOfCategories": 142,
+      "validated": true
+    },
+    "note": "Complete English Language question bank covering all major topics for IB ACIO 2025. Based on exam patterns, PYQs, and syllabus analysis. Every question is unique and exam-focused with detailed explanations."
+  },
+  "questions1": [
+    {
+      "id": 1,
+      "text": "Read the following passage and answer the question: 'The concept of emotional intelligence, first popularized by Daniel Goleman, has revolutionized our understanding of human behavior in professional settings. Unlike traditional intelligence, which focuses on cognitive abilities, emotional intelligence encompasses the ability to recognize, understand, and manage our own emotions while effectively dealing with others' emotions. Research has consistently shown that individuals with high emotional intelligence tend to be more successful in leadership roles, have better interpersonal relationships, and demonstrate greater resilience in facing challenges.' Question: According to the passage, emotional intelligence differs from traditional intelligence in that it:",
+      "options": [
+        "Focuses on cognitive abilities",
+        "Emphasizes emotional awareness and management",
+        "Is less important in professional settings",
+        "Cannot be measured effectively"
+      ],
+      "answerIndex": 1,
+      "explanation": "The passage clearly states that unlike traditional intelligence which focuses on cognitive abilities, emotional intelligence encompasses emotional recognition, understanding, and management."
+    },
+    {
+      "id": 2,
+      "text": "Based on the same passage: What does the research suggest about individuals with high emotional intelligence?",
+      "options": [
+        "They have higher IQ scores",
+        "They are more successful in leadership and relationships",
+        "They avoid challenges",
+        "They focus only on their own emotions"
+      ],
+      "answerIndex": 1,
+      "explanation": "The passage states that research shows individuals with high emotional intelligence 'tend to be more successful in leadership roles, have better interpersonal relationships, and demonstrate greater resilience in facing challenges.'"
+    },
+    {
+      "id": 3,
+      "text": "From the passage: The primary focus of emotional intelligence includes all of the following EXCEPT:",
+      "options": [
+        "Recognizing our own emotions",
+        "Understanding others' emotions",
+        "Managing cognitive abilities",
+        "Dealing effectively with others' emotions"
+      ],
+      "answerIndex": 2,
+      "explanation": "The passage mentions recognizing and understanding emotions (own and others') and dealing effectively with others' emotions. Managing cognitive abilities is associated with traditional intelligence, not emotional intelligence."
+    },
+    {
+      "id": 4,
+      "text": "Read the passage: 'Climate change represents one of the most pressing challenges of our time. While natural climate variations have occurred throughout Earth's history, the current rate of change is unprecedented and primarily attributed to human activities. The burning of fossil fuels, deforestation, and industrial processes have significantly increased greenhouse gas concentrations in the atmosphere. Scientists warn that without immediate and decisive action, we may face irreversible consequences including rising sea levels, extreme weather patterns, and threats to global food security.' Question: The passage suggests that current climate change is different from historical climate variations because:",
+      "options": [
+        "It occurs naturally",
+        "It happens at an unprecedented rate due to human activities",
+        "It has no significant impact",
+        "It only affects certain regions"
+      ],
+      "answerIndex": 1,
+      "explanation": "The passage explicitly states that while natural climate variations occurred throughout history, 'the current rate of change is unprecedented and primarily attributed to human activities.'"
+    },
+    {
+      "id": 5,
+      "text": "According to the passage, what are the main human activities contributing to climate change?",
+      "options": [
+        "Agriculture and fishing only",
+        "Burning fossil fuels, deforestation, and industrial processes",
+        "Natural disasters and volcanic eruptions",
+        "Population growth alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "The passage directly lists three human activities: 'The burning of fossil fuels, deforestation, and industrial processes have significantly increased greenhouse gas concentrations.'"
+    }
+  ],
+  "questions2": [
+    {
+      "id": 6,
+      "text": "Fill in the blank: 'The new government policy aims to _____ economic growth while ensuring environmental sustainability.' (1) promote (2) hinder (3) ignore (4) decrease",
+      "options": [
+        "promote",
+        "hinder",
+        "ignore",
+        "decrease"
+      ],
+      "answerIndex": 0,
+      "explanation": "In the context of government policy for economic growth, 'promote' is the most appropriate word meaning to encourage or support growth."
+    },
+    {
+      "id": 7,
+      "text": "Complete the sentence: 'Despite the _____ weather conditions, the rescue team continued their search operations.' (1) favorable (2) adverse (3) pleasant (4) mild",
+      "options": [
+        "favorable",
+        "adverse",
+        "pleasant",
+        "mild"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Despite' indicates contrast. If the rescue team continued 'despite' the weather, it suggests difficult or 'adverse' conditions."
+    },
+    {
+      "id": 8,
+      "text": "Choose the correct word: 'The scientist's research has _____ new possibilities in the field of renewable energy.' (1) closed (2) opened (3) limited (4) restricted",
+      "options": [
+        "closed",
+        "opened",
+        "limited",
+        "restricted"
+      ],
+      "answerIndex": 1,
+      "explanation": "Research typically 'opens' or reveals new possibilities. 'Opened' fits the context of discovering new opportunities in renewable energy."
+    },
+    {
+      "id": 9,
+      "text": "Fill the blank: 'The ancient monument has _____ the test of time and remains a symbol of cultural heritage.' (1) failed (2) avoided (3) withstood (4) ignored",
+      "options": [
+        "failed",
+        "avoided",
+        "withstood",
+        "ignored"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Withstood the test of time' is an idiomatic expression meaning survived or endured through time successfully."
+    },
+    {
+      "id": 10,
+      "text": "Complete: 'The company's _____ approach to employee welfare has resulted in higher job satisfaction.' (1) negligent (2) progressive (3) traditional (4) restrictive",
+      "options": [
+        "negligent",
+        "progressive",
+        "traditional",
+        "restrictive"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the approach resulted in 'higher job satisfaction,' it suggests a positive, forward-thinking or 'progressive' approach."
+    },
+    {
+      "id": 11,
+      "text": "Choose the word: 'The documentary _____ light on the environmental challenges faced by coastal communities.' (1) threw (2) shed (3) cast (4) put",
+      "options": [
+        "threw",
+        "shed",
+        "cast",
+        "put"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Shed light on' is a common idiom meaning to clarify or provide information about something."
+    },
+    {
+      "id": 12,
+      "text": "Fill in: 'The judge's decision was based on _____ evidence presented during the trial.' (1) circumstantial (2) concrete (3) doubtful (4) fabricated",
+      "options": [
+        "circumstantial",
+        "concrete",
+        "doubtful",
+        "fabricated"
+      ],
+      "answerIndex": 1,
+      "explanation": "For a judge to make a decision, it should be based on solid, reliable, or 'concrete' evidence."
+    },
+    {
+      "id": 13,
+      "text": "Complete: 'The athlete's _____ training regimen helped her achieve remarkable results in the competition.' (1) casual (2) rigorous (3) occasional (4) relaxed",
+      "options": [
+        "casual",
+        "rigorous",
+        "occasional",
+        "relaxed"
+      ],
+      "answerIndex": 1,
+      "explanation": "To achieve 'remarkable results,' the training must be intensive and demanding, hence 'rigorous.'"
+    },
+    {
+      "id": 14,
+      "text": "Choose: 'The negotiations between the two countries have reached a _____ point.' (1) trivial (2) critical (3) minor (4) insignificant",
+      "options": [
+        "trivial",
+        "critical",
+        "minor",
+        "insignificant"
+      ],
+      "answerIndex": 1,
+      "explanation": "When negotiations 'reach a point,' it's typically an important juncture, making 'critical' the most appropriate choice."
+    },
+    {
+      "id": 15,
+      "text": "Fill the blank: 'The new technology has the _____ to transform the healthcare industry.' (1) inability (2) potential (3) weakness (4) limitation",
+      "options": [
+        "inability",
+        "potential",
+        "weakness",
+        "limitation"
+      ],
+      "answerIndex": 1,
+      "explanation": "New technology typically has the 'potential' (possibility or capacity) to bring about transformation or change."
+    }
+  ],
+  "questions3": [
+    {
+      "id": 16,
+      "text": "Identify the error: 'Each of the students (A) / have submitted their (B) / assignments on time (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Each' is singular, so the verb should be 'has' not 'have'. The correct sentence should be 'Each of the students has submitted their assignments.'"
+    },
+    {
+      "id": 17,
+      "text": "Find the error: 'The teacher along with (A) / her students are going (B) / on a field trip tomorrow (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "When 'along with' is used, the verb agrees with the first subject. 'The teacher' is singular, so it should be 'is going' not 'are going.'"
+    },
+    {
+      "id": 18,
+      "text": "Spot the error: 'Neither the manager (A) / nor his assistants was (B) / present at the meeting (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "With 'neither...nor,' the verb agrees with the subject closer to it. 'Assistants' is plural, so it should be 'were' not 'was.'"
+    },
+    {
+      "id": 19,
+      "text": "Identify the error: 'One of my friends (A) / have invited me (B) / to their wedding ceremony (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "'One' is singular, so the verb should be 'has' not 'have'. The correct form is 'One of my friends has invited me.'"
+    },
+    {
+      "id": 20,
+      "text": "Find the error: 'The news of the victory (A) / were received with (B) / great enthusiasm by the crowd (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "'News' is singular, so the verb should be 'was' not 'were'. The correct form is 'The news was received with great enthusiasm.'"
+    },
+    {
+      "id": 21,
+      "text": "Spot the error: 'He is one of those persons (A) / who believes in (B) / hard work and dedication (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "The relative pronoun 'who' refers to 'persons' (plural), so the verb should be 'believe' not 'believes.'"
+    },
+    {
+      "id": 22,
+      "text": "Identify the error: 'The committee has (A) / taken their decision (B) / after careful consideration (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Committee' is a collective noun treated as singular, so the pronoun should be 'its' not 'their.' Correct: 'The committee has taken its decision.'"
+    },
+    {
+      "id": 23,
+      "text": "Find the error: 'Between you and I, (A) / this project requires (B) / immediate attention and action (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 0,
+      "explanation": "After the preposition 'between,' the object form 'me' should be used, not 'I.' Correct: 'Between you and me.'"
+    },
+    {
+      "id": 24,
+      "text": "Spot the error: 'The police has (A) / arrested the culprit (B) / who was involved in the robbery (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Police' is always plural, so the verb should be 'have' not 'has.' Correct: 'The police have arrested the culprit.'"
+    },
+    {
+      "id": 25,
+      "text": "Identify the error: 'She is senior than (A) / me in the office (B) / and has more experience (C) / No error (D)'",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Senior' is not used with 'than.' The correct preposition is 'to.' It should be 'She is senior to me.'"
+    }
+  ],
+  "questions4": [
+    {
+      "id": 26,
+      "text": "Improve the sentence: 'Being a rainy day, we decided to stay indoors.'",
+      "options": [
+        "Since it was a rainy day, we decided to stay indoors",
+        "Being a rainy day, we decided to stay indoors",
+        "It being a rainy day, we decided to stay indoors",
+        "As it was raining day, we decided to stay indoors"
+      ],
+      "answerIndex": 0,
+      "explanation": "The original sentence has a dangling modifier. 'Since it was a rainy day' correctly shows the reason for staying indoors."
+    },
+    {
+      "id": 27,
+      "text": "Choose the best improvement: 'The book which I bought yesterday is very interesting.'",
+      "options": [
+        "The book that I bought yesterday is very interesting",
+        "The book which I bought yesterday is very interesting",
+        "The book I bought yesterday is very interesting",
+        "All are correct"
+      ],
+      "answerIndex": 2,
+      "explanation": "When the relative pronoun can be omitted without affecting meaning, it's often better to do so for clarity and conciseness."
+    },
+    {
+      "id": 28,
+      "text": "Improve: 'Having finished the work, the office was closed by him.'",
+      "options": [
+        "Having finished the work, he closed the office",
+        "Having finished the work, the office was closed by him",
+        "After finishing the work, the office was closed by him",
+        "The work being finished, the office was closed by him"
+      ],
+      "answerIndex": 0,
+      "explanation": "The original has a dangling modifier. 'Having finished' should refer to 'he,' not 'the office.' The correct version makes this clear."
+    },
+    {
+      "id": 29,
+      "text": "Select the best version: 'The man is honest as well as he is intelligent.'",
+      "options": [
+        "The man is honest as well as intelligent",
+        "The man is honest as well as he is intelligent",
+        "The man is as honest as intelligent",
+        "The man is honest and also intelligent"
+      ],
+      "answerIndex": 0,
+      "explanation": "Parallel structure requires similar grammatical forms. 'Honest as well as intelligent' maintains parallelism between the two adjectives."
+    },
+    {
+      "id": 30,
+      "text": "Improve the sentence: 'Not only he is talented but also hardworking.'",
+      "options": [
+        "He is not only talented but also hardworking",
+        "Not only he is talented but also hardworking",
+        "Not only is he talented but also hardworking",
+        "He is not only talented but hardworking also"
+      ],
+      "answerIndex": 0,
+      "explanation": "The correlative conjunction 'not only...but also' should be placed to maintain parallel structure. Option A maintains proper parallelism."
+    },
+    {
+      "id": 31,
+      "text": "Choose the improvement: 'Each and every student must bring their own lunch.'",
+      "options": [
+        "Each and every student must bring his or her own lunch",
+        "Each and every student must bring their own lunch",
+        "All students must bring their own lunch",
+        "Each student must bring their lunch"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Each and every student' is singular, so the pronoun should be singular too. 'His or her' maintains grammatical agreement."
+    },
+    {
+      "id": 32,
+      "text": "Improve: 'The reason why he failed is because he didn't study.'",
+      "options": [
+        "The reason he failed is that he didn't study",
+        "The reason why he failed is because he didn't study",
+        "The reason of his failure is because he didn't study",
+        "He failed for the reason because he didn't study"
+      ],
+      "answerIndex": 0,
+      "explanation": "'The reason...is because' is redundant. 'The reason...is that' is the correct construction."
+    },
+    {
+      "id": 33,
+      "text": "Select the best version: 'Being Sunday, the offices were closed.'",
+      "options": [
+        "Since it was Sunday, the offices were closed",
+        "Being Sunday, the offices were closed",
+        "It being Sunday, the offices were closed",
+        "On Sunday being, the offices were closed"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Being Sunday' is a dangling modifier. 'Since it was Sunday' clearly expresses the reason for the offices being closed."
+    },
+    {
+      "id": 34,
+      "text": "Improve the sentence: 'Hardly had I reached home than it started raining.'",
+      "options": [
+        "Hardly had I reached home when it started raining",
+        "Hardly had I reached home than it started raining",
+        "Hardly I had reached home when it started raining",
+        "Hardly had I reached home then it started raining"
+      ],
+      "answerIndex": 0,
+      "explanation": "The correct construction with 'hardly' is 'hardly...when,' not 'hardly...than.'"
+    },
+    {
+      "id": 35,
+      "text": "Choose the improvement: 'He prefers coffee than tea.'",
+      "options": [
+        "He prefers coffee to tea",
+        "He prefers coffee than tea",
+        "He prefers coffee over tea",
+        "He prefers coffee more than tea"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Prefer' takes the preposition 'to,' not 'than.' The correct form is 'prefers coffee to tea.'"
+    }
+  ],
+  "questions5": [
+    {
+      "id": 36,
+      "text": "Arrange the sentences in proper order: (A) However, with proper training and dedication, anyone can master this art. (B) Public speaking is often considered one of the greatest fears among people. (C) The key lies in understanding your audience and preparing thoroughly. (D) Many successful leaders attribute their success to effective communication skills.",
+      "options": [
+        "BACD",
+        "BCAD",
+        "BDAC",
+        "ABCD"
+      ],
+      "answerIndex": 0,
+      "explanation": "B introduces the topic (public speaking as fear), A counters with 'however' (can be mastered), C explains 'the key' to mastering it, D concludes with successful leaders' example."
+    },
+    {
+      "id": 37,
+      "text": "Rearrange the sentences: (A) This led to the development of various online learning platforms. (B) The pandemic changed the way education is delivered worldwide. (C) Students and teachers had to quickly adapt to digital learning methods. (D) As a result, educational institutions were forced to close temporarily.",
+      "options": [
+        "BDCA",
+        "BCDA",
+        "BADC",
+        "BDAC"
+      ],
+      "answerIndex": 0,
+      "explanation": "B introduces the pandemic's impact on education, D explains the consequence (institutions closing), C describes adaptation, A shows the development that resulted."
+    },
+    {
+      "id": 38,
+      "text": "Arrange properly: (A) Scientists have been studying climate change for decades. (B) The effects are now visible in rising sea levels and extreme weather. (C) Immediate action is needed to prevent further damage. (D) Their research has confirmed that human activities are the primary cause.",
+      "options": [
+        "ADBC",
+        "ABDC",
+        "ACDB",
+        "ADCB"
+      ],
+      "answerIndex": 0,
+      "explanation": "A introduces scientists' long-term study, D presents their findings, B shows current visible effects, C concludes with the need for action."
+    },
+    {
+      "id": 39,
+      "text": "Rearrange: (A) Regular exercise helps maintain both physical and mental health. (B) However, many people struggle to find time for fitness activities. (C) Modern lifestyle has made people increasingly sedentary. (D) Simple changes like taking stairs instead of elevators can make a difference.",
+      "options": [
+        "CABD",
+        "ACBD",
+        "CBAD",
+        "ABCD"
+      ],
+      "answerIndex": 0,
+      "explanation": "C introduces the problem (sedentary lifestyle), A states the solution (exercise benefits), B acknowledges the challenge (lack of time), D offers practical advice."
+    },
+    {
+      "id": 40,
+      "text": "Arrange the sentences: (A) The invention of the internet has revolutionized communication. (B) People can now connect instantly with others across the globe. (C) This has led to the emergence of social media platforms. (D) However, it has also created new challenges like cybercrime and privacy issues.",
+      "options": [
+        "ABCD",
+        "ACBD",
+        "ABDC",
+        "ACDB"
+      ],
+      "answerIndex": 0,
+      "explanation": "A introduces the internet revolution, B explains the immediate benefit (global connection), C shows what followed (social media), D presents the challenges that emerged."
+    }
+  ],
+  "questions6": [
+    {
+      "id": 41,
+      "text": "The company's decision to _____ its operations globally has resulted in increased market share. (Choose the most appropriate word)",
+      "options": [
+        "contract",
+        "expand",
+        "limit",
+        "reduce"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the decision resulted in 'increased market share,' it suggests growth or 'expand' operations globally."
+    },
+    {
+      "id": 42,
+      "text": "The lawyer's _____ argument convinced the jury of his client's innocence.",
+      "options": [
+        "weak",
+        "compelling",
+        "confusing",
+        "irrelevant"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the argument 'convinced the jury,' it must have been persuasive or 'compelling.'"
+    },
+    {
+      "id": 43,
+      "text": "Despite facing numerous obstacles, she remained _____ in pursuing her dreams.",
+      "options": [
+        "hesitant",
+        "doubtful",
+        "steadfast",
+        "uncertain"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Despite facing obstacles' suggests she didn't give up, indicating she was 'steadfast' (determined and unwavering)."
+    },
+    {
+      "id": 44,
+      "text": "The CEO's _____ leadership style motivated employees to achieve exceptional results.",
+      "options": [
+        "authoritarian",
+        "inspirational",
+        "passive",
+        "negligent"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the leadership style 'motivated employees to achieve exceptional results,' it was positive and 'inspirational.'"
+    },
+    {
+      "id": 45,
+      "text": "The scientist's research findings were _____ by peer review before publication.",
+      "options": [
+        "ignored",
+        "validated",
+        "rejected",
+        "dismissed"
+      ],
+      "answerIndex": 1,
+      "explanation": "Peer review is typically done to verify and confirm research, so findings are 'validated' before publication."
+    },
+    {
+      "id": 46,
+      "text": "The ancient ruins provide _____ evidence of the civilization's advanced architecture.",
+      "options": [
+        "doubtful",
+        "tangible",
+        "questionable",
+        "false"
+      ],
+      "answerIndex": 1,
+      "explanation": "Physical ruins serve as concrete, physical proof, making them 'tangible' evidence."
+    },
+    {
+      "id": 47,
+      "text": "The company's _____ commitment to environmental sustainability has earned public recognition.",
+      "options": [
+        "superficial",
+        "genuine",
+        "fake",
+        "temporary"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the commitment 'earned public recognition,' it suggests it was real and 'genuine.'"
+    },
+    {
+      "id": 48,
+      "text": "The teacher's _____ explanation helped students understand the complex concept easily.",
+      "options": [
+        "ambiguous",
+        "lucid",
+        "confusing",
+        "vague"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the explanation helped students understand easily, it was clear and 'lucid.'"
+    },
+    {
+      "id": 49,
+      "text": "The government's new policy aims to _____ economic inequality in the country.",
+      "options": [
+        "increase",
+        "worsen",
+        "alleviate",
+        "ignore"
+      ],
+      "answerIndex": 2,
+      "explanation": "Government policies typically aim to reduce problems, so the goal would be to 'alleviate' (reduce or relieve) inequality."
+    },
+    {
+      "id": 50,
+      "text": "The artist's _____ use of colors created a visually stunning masterpiece.",
+      "options": [
+        "monotonous",
+        "skillful",
+        "careless",
+        "random"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the use of colors created a 'stunning masterpiece,' it demonstrates expertise and was 'skillful.'"
+    }
+  ],
+  "questions7": [
+    {
+      "id": 51,
+      "text": "One word for 'a person who studies ancient history and prehistory through excavation':",
+      "options": [
+        "Anthropologist",
+        "Archaeologist",
+        "Geologist",
+        "Historian"
+      ],
+      "answerIndex": 1,
+      "explanation": "An archaeologist studies human history through excavation and analysis of artifacts and other physical remains."
+    },
+    {
+      "id": 52,
+      "text": "One word for 'a government ruled by a small group of people':",
+      "options": [
+        "Democracy",
+        "Monarchy",
+        "Oligarchy",
+        "Autocracy"
+      ],
+      "answerIndex": 2,
+      "explanation": "Oligarchy is a form of power structure in which power is held by a small group of people."
+    },
+    {
+      "id": 53,
+      "text": "One word for 'fear of heights':",
+      "options": [
+        "Claustrophobia",
+        "Acrophobia",
+        "Agoraphobia",
+        "Xenophobia"
+      ],
+      "answerIndex": 1,
+      "explanation": "Acrophobia is the extreme or irrational fear of heights."
+    },
+    {
+      "id": 54,
+      "text": "One word for 'a person who can use both hands with equal skill':",
+      "options": [
+        "Ambiguous",
+        "Ambidextrous",
+        "Ambivalent",
+        "Ambitious"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ambidextrous means able to use both hands equally well."
+    },
+    {
+      "id": 55,
+      "text": "One word for 'the act of killing one's own father':",
+      "options": [
+        "Matricide",
+        "Suicide",
+        "Patricide",
+        "Homicide"
+      ],
+      "answerIndex": 2,
+      "explanation": "Patricide is the act of killing one's own father. Matricide is killing one's mother."
+    },
+    {
+      "id": 56,
+      "text": "One word for 'a person who abstains from alcohol':",
+      "options": [
+        "Vegetarian",
+        "Teetotaler",
+        "Philanthropist",
+        "Atheist"
+      ],
+      "answerIndex": 1,
+      "explanation": "A teetotaler is a person who abstains completely from alcohol."
+    },
+    {
+      "id": 57,
+      "text": "One word for 'a study of birds':",
+      "options": [
+        "Entomology",
+        "Ornithology",
+        "Zoology",
+        "Botany"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ornithology is the scientific study of birds. Entomology is the study of insects."
+    },
+    {
+      "id": 58,
+      "text": "One word for 'a place where weapons and military equipment are stored':",
+      "options": [
+        "Arsenal",
+        "Granary",
+        "Repository",
+        "Treasury"
+      ],
+      "answerIndex": 0,
+      "explanation": "An arsenal is a collection of weapons and military equipment or a place where such items are stored."
+    },
+    {
+      "id": 59,
+      "text": "One word for 'a person who believes that nothing can be known about God':",
+      "options": [
+        "Atheist",
+        "Agnostic",
+        "Theist",
+        "Deist"
+      ],
+      "answerIndex": 1,
+      "explanation": "An agnostic believes that nothing can be known about the existence or nature of God. An atheist denies the existence of God."
+    },
+    {
+      "id": 60,
+      "text": "One word for 'a remedy for all diseases':",
+      "options": [
+        "Antidote",
+        "Panacea",
+        "Vaccine",
+        "Medicine"
+      ],
+      "answerIndex": 1,
+      "explanation": "Panacea is a solution or remedy for all difficulties or diseases; a universal cure."
+    },
+    {
+      "id": 61,
+      "text": "One word for 'a person who loves books':",
+      "options": [
+        "Bibliophile",
+        "Philosopher",
+        "Philanthropist",
+        "Bibliophobe"
+      ],
+      "answerIndex": 0,
+      "explanation": "A bibliophile is a person who collects or has a great love of books."
+    },
+    {
+      "id": 62,
+      "text": "One word for 'the practice of having more than one wife at the same time':",
+      "options": [
+        "Monogamy",
+        "Polygamy",
+        "Bigamy",
+        "Celibacy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Polygamy is the practice of marrying multiple spouses. Bigamy is specifically having two wives/husbands."
+    }
+  ],
+  "questions8": [
+    {
+      "id": 63,
+      "text": "Identify the part of speech of the underlined word: 'She runs *quickly* to catch the bus.'",
+      "options": [
+        "Noun",
+        "Adjective",
+        "Adverb",
+        "Verb"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Quickly' modifies the verb 'runs' and tells us how she runs, making it an adverb."
+    },
+    {
+      "id": 64,
+      "text": "What part of speech is the word 'beautiful' in: 'The beautiful flowers bloom in spring'?",
+      "options": [
+        "Noun",
+        "Adjective",
+        "Adverb",
+        "Pronoun"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Beautiful' describes the noun 'flowers,' making it an adjective."
+    },
+    {
+      "id": 65,
+      "text": "Identify the part of speech: 'We will meet *during* the lunch break.'",
+      "options": [
+        "Preposition",
+        "Conjunction",
+        "Adverb",
+        "Interjection"
+      ],
+      "answerIndex": 0,
+      "explanation": "'During' shows the relationship between 'meet' and 'lunch break,' making it a preposition."
+    },
+    {
+      "id": 66,
+      "text": "What is the part of speech of 'and' in: 'John and Mary are coming'?",
+      "options": [
+        "Preposition",
+        "Conjunction",
+        "Interjection",
+        "Adverb"
+      ],
+      "answerIndex": 1,
+      "explanation": "'And' connects two nouns (John, Mary), making it a conjunction."
+    },
+    {
+      "id": 67,
+      "text": "Identify the part of speech of 'theirs' in: 'This book is theirs.'",
+      "options": [
+        "Noun",
+        "Pronoun",
+        "Adjective",
+        "Adverb"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Theirs' is a possessive pronoun that replaces a noun phrase (their book)."
+    },
+    {
+      "id": 68,
+      "text": "What part of speech is 'Oh' in: 'Oh! I forgot my wallet.'",
+      "options": [
+        "Adverb",
+        "Interjection",
+        "Conjunction",
+        "Preposition"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Oh' expresses sudden emotion or surprise, making it an interjection."
+    },
+    {
+      "id": 69,
+      "text": "Identify: 'The cat *under* the table is sleeping.'",
+      "options": [
+        "Adjective",
+        "Preposition",
+        "Adverb",
+        "Conjunction"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Under' shows the position relationship between 'cat' and 'table,' making it a preposition."
+    },
+    {
+      "id": 70,
+      "text": "What is 'wisdom' in: 'Her wisdom helped solve the problem'?",
+      "options": [
+        "Adjective",
+        "Verb",
+        "Noun",
+        "Adverb"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Wisdom' is a concept/quality that can be possessed, making it an abstract noun."
+    },
+    {
+      "id": 71,
+      "text": "Part of speech of 'themselves': 'They did it themselves.'",
+      "options": [
+        "Reflexive Pronoun",
+        "Personal Pronoun",
+        "Possessive Pronoun",
+        "Demonstrative Pronoun"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Themselves' refers back to the subject 'they' and emphasizes who performed the action, making it a reflexive pronoun."
+    },
+    {
+      "id": 72,
+      "text": "Identify 'very' in: 'She is very intelligent.'",
+      "options": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Very' modifies the adjective 'intelligent,' indicating degree, making it an adverb of degree."
+    }
+  ],
+  "questions9": [
+    {
+      "id": 73,
+      "text": "Change to passive voice: 'The teacher is explaining the lesson.'",
+      "options": [
+        "The lesson is being explained by the teacher",
+        "The lesson was explained by the teacher",
+        "The lesson is explained by the teacher",
+        "The lesson has been explained by the teacher"
+      ],
+      "answerIndex": 0,
+      "explanation": "Present continuous active 'is explaining' becomes present continuous passive 'is being explained.'"
+    },
+    {
+      "id": 74,
+      "text": "Convert to active voice: 'The report was submitted by the student.'",
+      "options": [
+        "The student submitted the report",
+        "The student had submitted the report",
+        "The student submits the report",
+        "The student is submitting the report"
+      ],
+      "answerIndex": 0,
+      "explanation": "Past passive 'was submitted' becomes simple past active 'submitted.'"
+    },
+    {
+      "id": 75,
+      "text": "Change to passive: 'They have completed the project.'",
+      "options": [
+        "The project has been completed by them",
+        "The project was completed by them",
+        "The project is completed by them",
+        "The project had been completed by them"
+      ],
+      "answerIndex": 0,
+      "explanation": "Present perfect active 'have completed' becomes present perfect passive 'has been completed.'"
+    },
+    {
+      "id": 76,
+      "text": "Convert to active: 'The cake will be baked by my mother.'",
+      "options": [
+        "My mother will bake the cake",
+        "My mother bakes the cake",
+        "My mother is baking the cake",
+        "My mother has baked the cake"
+      ],
+      "answerIndex": 0,
+      "explanation": "Future passive 'will be baked' becomes simple future active 'will bake.'"
+    },
+    {
+      "id": 77,
+      "text": "Change to passive: 'The committee is reviewing the proposal.'",
+      "options": [
+        "The proposal is being reviewed by the committee",
+        "The proposal was reviewed by the committee",
+        "The proposal is reviewed by the committee",
+        "The proposal has been reviewed by the committee"
+      ],
+      "answerIndex": 0,
+      "explanation": "Present continuous active 'is reviewing' changes to present continuous passive 'is being reviewed.'"
+    },
+    {
+      "id": 78,
+      "text": "Convert to active: 'The book has been read by millions of people.'",
+      "options": [
+        "Millions of people have read the book",
+        "Millions of people read the book",
+        "Millions of people are reading the book",
+        "Millions of people will read the book"
+      ],
+      "answerIndex": 0,
+      "explanation": "Present perfect passive 'has been read' becomes present perfect active 'have read.'"
+    },
+    {
+      "id": 79,
+      "text": "Change to passive: 'The storm damaged many houses.'",
+      "options": [
+        "Many houses were damaged by the storm",
+        "Many houses are damaged by the storm",
+        "Many houses have been damaged by the storm",
+        "Many houses will be damaged by the storm"
+      ],
+      "answerIndex": 0,
+      "explanation": "Simple past active 'damaged' becomes simple past passive 'were damaged.'"
+    },
+    {
+      "id": 80,
+      "text": "Convert to active: 'The door was opened by the security guard.'",
+      "options": [
+        "The security guard opened the door",
+        "The security guard opens the door",
+        "The security guard is opening the door",
+        "The security guard has opened the door"
+      ],
+      "answerIndex": 0,
+      "explanation": "Past passive 'was opened' converts to simple past active 'opened.'"
+    },
+    {
+      "id": 81,
+      "text": "Change to passive: 'She will sing a beautiful song.'",
+      "options": [
+        "A beautiful song will be sung by her",
+        "A beautiful song was sung by her",
+        "A beautiful song is sung by her",
+        "A beautiful song has been sung by her"
+      ],
+      "answerIndex": 0,
+      "explanation": "Future active 'will sing' becomes future passive 'will be sung.'"
+    },
+    {
+      "id": 82,
+      "text": "Convert to active: 'The meeting is being conducted by the manager.'",
+      "options": [
+        "The manager is conducting the meeting",
+        "The manager conducted the meeting",
+        "The manager conducts the meeting",
+        "The manager has conducted the meeting"
+      ],
+      "answerIndex": 0,
+      "explanation": "Present continuous passive 'is being conducted' becomes present continuous active 'is conducting.'"
+    }
+  ],
+  "questions10": [
+    {
+      "id": 83,
+      "text": "Change to indirect speech: She said, 'I am going to the market.'",
+      "options": [
+        "She said that she was going to the market",
+        "She said that she is going to the market",
+        "She said that she goes to the market",
+        "She said that she will go to the market"
+      ],
+      "answerIndex": 0,
+      "explanation": "In indirect speech, present continuous 'am going' changes to past continuous 'was going' and first person 'I' changes to third person 'she.'"
+    },
+    {
+      "id": 84,
+      "text": "Convert to direct speech: He told me that he had finished his work.",
+      "options": [
+        "He said to me, 'I have finished my work'",
+        "He said to me, 'I had finished my work'",
+        "He said to me, 'I finished my work'",
+        "He said to me, 'I will finish my work'"
+      ],
+      "answerIndex": 0,
+      "explanation": "Past perfect 'had finished' in indirect speech becomes present perfect 'have finished' in direct speech."
+    },
+    {
+      "id": 85,
+      "text": "Change to indirect: 'Will you help me?' she asked him.",
+      "options": [
+        "She asked him if he would help her",
+        "She asked him if he will help her",
+        "She asked him that will he help her",
+        "She asked him whether he helps her"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yes/No questions use 'if/whether,' future 'will' changes to conditional 'would,' and pronouns change appropriately."
+    },
+    {
+      "id": 86,
+      "text": "Convert to direct: The teacher ordered the students to submit their assignments.",
+      "options": [
+        "The teacher said to students, 'Submit your assignments'",
+        "The teacher said to students, 'You should submit your assignments'",
+        "The teacher said to students, 'Please submit your assignments'",
+        "The teacher said to students, 'Submitted your assignments'"
+      ],
+      "answerIndex": 0,
+      "explanation": "Indirect imperatives (ordered) become direct imperatives in the original form."
+    },
+    {
+      "id": 87,
+      "text": "Change to indirect: He said, 'I can solve this problem.'",
+      "options": [
+        "He said that he could solve that problem",
+        "He said that he can solve this problem",
+        "He said that he could solve this problem",
+        "He said that he can solve that problem"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Can' changes to 'could,' and demonstrative 'this' changes to 'that' in indirect speech."
+    },
+    {
+      "id": 88,
+      "text": "Convert to direct: She wondered if it would rain that day.",
+      "options": [
+        "She said, 'Will it rain today?'",
+        "She said, 'Would it rain today?'",
+        "She said, 'Does it rain today?'",
+        "She said, 'It will rain today'"
+      ],
+      "answerIndex": 0,
+      "explanation": "Conditional 'would' in indirect becomes future 'will' in direct, and 'that day' becomes 'today.'"
+    },
+    {
+      "id": 89,
+      "text": "Change to indirect: 'Where are you going?' he asked me.",
+      "options": [
+        "He asked me where I was going",
+        "He asked me where am I going",
+        "He asked me where I am going",
+        "He asked me that where I was going"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wh-questions use the same interrogative word, present continuous 'are going' becomes 'was going.'"
+    },
+    {
+      "id": 90,
+      "text": "Convert to direct: My mother advised me to study regularly.",
+      "options": [
+        "My mother said to me, 'Study regularly'",
+        "My mother said to me, 'You should study regularly'",
+        "My mother said to me, 'Please study regularly'",
+        "My mother said to me, 'You must study regularly'"
+      ],
+      "answerIndex": 1,
+      "explanation": "Advice in indirect speech typically becomes 'should' + verb in direct speech."
+    },
+    {
+      "id": 91,
+      "text": "Change to indirect: She said, 'What a beautiful flower!'",
+      "options": [
+        "She exclaimed that it was a very beautiful flower",
+        "She said that it is a beautiful flower",
+        "She exclaimed what a beautiful flower it was",
+        "She said that what a beautiful flower"
+      ],
+      "answerIndex": 0,
+      "explanation": "Exclamatory sentences use 'exclaimed' and 'what a' becomes 'very' in indirect speech."
+    },
+    {
+      "id": 92,
+      "text": "Convert to direct: He suggested that we should go for a walk.",
+      "options": [
+        "He said, 'Let us go for a walk'",
+        "He said, 'We should go for a walk'",
+        "He said, 'Go for a walk'",
+        "He said, 'Let's we go for a walk'"
+      ],
+      "answerIndex": 0,
+      "explanation": "Suggestions in indirect speech typically become 'Let us/Let's' in direct speech."
+    }
+  ],
+  "questions11": [
+    {
+      "id": 93,
+      "text": "Fill in with correct preposition: She is good _____ mathematics.",
+      "options": [
+        "in",
+        "at",
+        "with",
+        "on"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Good at' is the correct preposition used with subjects or skills."
+    },
+    {
+      "id": 94,
+      "text": "Choose the right preposition: The meeting is scheduled _____ Monday.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "answerIndex": 1,
+      "explanation": "'On' is used with days of the week."
+    },
+    {
+      "id": 95,
+      "text": "Complete with preposition: He has been working here _____ 2015.",
+      "options": [
+        "from",
+        "since",
+        "for",
+        "until"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Since' is used with a specific point in time (year 2015)."
+    },
+    {
+      "id": 96,
+      "text": "Fill in: The book is lying _____ the table.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "over"
+      ],
+      "answerIndex": 0,
+      "explanation": "'On' indicates the book is resting on the surface of the table."
+    },
+    {
+      "id": 97,
+      "text": "Choose correct preposition: She is interested _____ learning Spanish.",
+      "options": [
+        "for",
+        "in",
+        "at",
+        "with"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Interested in' is the correct collocation for showing interest in something."
+    },
+    {
+      "id": 98,
+      "text": "Complete: The plane will arrive _____ 3 PM.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "by"
+      ],
+      "answerIndex": 2,
+      "explanation": "'At' is used with specific times like 3 PM."
+    },
+    {
+      "id": 99,
+      "text": "Fill with preposition: She is afraid _____ heights.",
+      "options": [
+        "from",
+        "of",
+        "with",
+        "by"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Afraid of' is the correct preposition to express fear about something."
+    },
+    {
+      "id": 100,
+      "text": "Choose: The cat jumped _____ the wall.",
+      "options": [
+        "over",
+        "above",
+        "on",
+        "in"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Over' indicates movement from one side of the wall to the other."
+    },
+    {
+      "id": 101,
+      "text": "Complete: He is responsible _____ this project.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Responsible for' is the correct preposition when someone has charge of something."
+    },
+    {
+      "id": 102,
+      "text": "Fill in: They have been married _____ twenty years.",
+      "options": [
+        "since",
+        "for",
+        "from",
+        "until"
+      ],
+      "answerIndex": 1,
+      "explanation": "'For' is used with duration of time (twenty years)."
+    }
+  ],
+  "questions12": [
+    {
+      "id": 103,
+      "text": "Identify the type of sentence: 'Although it was raining, we went for a walk.'",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Complex sentence",
+        "Compound-complex sentence"
+      ],
+      "answerIndex": 2,
+      "explanation": "The sentence has one main clause 'we went for a walk' and one dependent clause 'Although it was raining,' making it complex."
+    },
+    {
+      "id": 104,
+      "text": "What type of clause is underlined: 'The book *that I bought yesterday* is interesting.'",
+      "options": [
+        "Noun clause",
+        "Adjective clause",
+        "Adverb clause",
+        "Independent clause"
+      ],
+      "answerIndex": 1,
+      "explanation": "The clause 'that I bought yesterday' modifies the noun 'book,' making it an adjective clause."
+    },
+    {
+      "id": 105,
+      "text": "Identify the sentence type: 'She studied hard, and she passed the exam.'",
+      "options": [
+        "Simple sentence",
+        "Compound sentence",
+        "Complex sentence",
+        "Fragment"
+      ],
+      "answerIndex": 1,
+      "explanation": "Two independent clauses joined by 'and' make this a compound sentence."
+    },
+    {
+      "id": 106,
+      "text": "What kind of clause: 'I will go *wherever you want*.'",
+      "options": [
+        "Noun clause",
+        "Adjective clause",
+        "Adverb clause",
+        "Main clause"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Wherever you want' acts as the object of the verb 'will go,' functioning as a noun clause."
+    },
+    {
+      "id": 107,
+      "text": "Sentence type: 'When the bell rings, students leave, and teachers rest.'",
+      "options": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "answerIndex": 3,
+      "explanation": "Contains one dependent clause 'When the bell rings' and two independent clauses, making it compound-complex."
+    },
+    {
+      "id": 108,
+      "text": "Type of clause underlined: 'She will succeed *because she works hard*.'",
+      "options": [
+        "Noun clause",
+        "Adjective clause",
+        "Adverb clause",
+        "Independent clause"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Because she works hard' modifies the verb 'will succeed' by providing reason, making it an adverb clause."
+    },
+    {
+      "id": 109,
+      "text": "Identify: 'The man who called you is my brother.'",
+      "options": [
+        "Simple sentence with adjective clause",
+        "Compound sentence",
+        "Complex sentence with noun clause",
+        "Simple sentence"
+      ],
+      "answerIndex": 0,
+      "explanation": "Main clause 'The man is my brother' with adjective clause 'who called you' modifying 'man.'"
+    },
+    {
+      "id": 110,
+      "text": "What is underlined: '*What you said* is absolutely correct.'",
+      "options": [
+        "Noun clause",
+        "Adjective clause",
+        "Adverb clause",
+        "Prepositional phrase"
+      ],
+      "answerIndex": 0,
+      "explanation": "'What you said' functions as the subject of the sentence, making it a noun clause."
+    },
+    {
+      "id": 111,
+      "text": "Sentence structure: 'Run fast!'",
+      "options": [
+        "Declarative",
+        "Interrogative",
+        "Imperative",
+        "Exclamatory"
+      ],
+      "answerIndex": 2,
+      "explanation": "This is a command or instruction, making it an imperative sentence."
+    },
+    {
+      "id": 112,
+      "text": "Identify the clause: 'I know *that she is honest*.'",
+      "options": [
+        "Noun clause",
+        "Adjective clause",
+        "Adverb clause",
+        "Independent clause"
+      ],
+      "answerIndex": 0,
+      "explanation": "'That she is honest' serves as the object of the verb 'know,' functioning as a noun clause."
+    }
+  ],
+  "questions13": [
+    {
+      "id": 113,
+      "text": "Identify the type of adjective: 'This is my *third* attempt.'",
+      "options": [
+        "Descriptive adjective",
+        "Demonstrative adjective",
+        "Possessive adjective",
+        "Numeral adjective"
+      ],
+      "answerIndex": 3,
+      "explanation": "'Third' indicates order/position and is a numeral adjective (specifically, an ordinal adjective)."
+    },
+    {
+      "id": 114,
+      "text": "Choose the correct degree: 'She is _____ than her sister.'",
+      "options": [
+        "more beautiful",
+        "most beautiful",
+        "beautiful",
+        "beautifullest"
+      ],
+      "answerIndex": 0,
+      "explanation": "Comparing two people requires the comparative degree. 'More beautiful' is correct for multi-syllable adjectives."
+    },
+    {
+      "id": 115,
+      "text": "What type of adjective: '*These* books are interesting.'",
+      "options": [
+        "Descriptive",
+        "Demonstrative",
+        "Possessive",
+        "Interrogative"
+      ],
+      "answerIndex": 1,
+      "explanation": "'These' points to specific books and is a demonstrative adjective."
+    },
+    {
+      "id": 116,
+      "text": "Correct superlative form of 'good':",
+      "options": [
+        "gooder",
+        "more good",
+        "best",
+        "most good"
+      ],
+      "answerIndex": 2,
+      "explanation": "'Good' has an irregular comparative and superlative: good → better → best."
+    },
+    {
+      "id": 117,
+      "text": "Identify: 'The *sleeping* child looks peaceful.'",
+      "options": [
+        "Present participle as adjective",
+        "Past participle as adjective",
+        "Gerund",
+        "Noun"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Sleeping' is a present participle (-ing form) functioning as an adjective describing 'child.'"
+    },
+    {
+      "id": 118,
+      "text": "Choose correct form: 'Of all students, he is the _____ intelligent.'",
+      "options": [
+        "more",
+        "most",
+        "much",
+        "many"
+      ],
+      "answerIndex": 1,
+      "explanation": "When comparing more than two (all students), use the superlative form 'most intelligent.'"
+    },
+    {
+      "id": 119,
+      "text": "Type of adjective: '*Whose* car is parked outside?'",
+      "options": [
+        "Possessive",
+        "Interrogative",
+        "Demonstrative",
+        "Descriptive"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Whose' is used to ask a question about possession, making it an interrogative adjective."
+    },
+    {
+      "id": 120,
+      "text": "Correct form: 'This is the _____ of the two options.'",
+      "options": [
+        "best",
+        "better",
+        "good",
+        "most good"
+      ],
+      "answerIndex": 1,
+      "explanation": "When comparing exactly two things, use the comparative form 'better,' not superlative."
+    },
+    {
+      "id": 121,
+      "text": "Identify adjective type: 'I bought *some* apples.'",
+      "options": [
+        "Quantitative",
+        "Qualitative",
+        "Demonstrative",
+        "Possessive"
+      ],
+      "answerIndex": 0,
+      "explanation": "'Some' indicates quantity (though indefinite) and is a quantitative adjective."
+    },
+    {
+      "id": 122,
+      "text": "What type: 'The *broken* window needs repair.'",
+      "options": [
+        "Present participle as adjective",
+        "Past participle as adjective",
+        "Gerund as adjective",
+        "Infinitive as adjective"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Broken' is a past participle (-ed form) functioning as an adjective describing the window's condition."
+    }
+  ],
+  "questions14": [
+    {
+      "id": 123,
+      "text": "Choose the sentence that best completes the paragraph: 'Digital technology has revolutionized the way we communicate. Social media platforms allow instant connection with people worldwide. Video conferencing has made remote work possible. _____ However, we must balance digital interaction with face-to-face communication.'",
+      "options": [
+        "Technology has no drawbacks",
+        "These advances have made our lives more convenient and connected",
+        "People prefer traditional communication methods",
+        "Digital devices are expensive"
+      ],
+      "answerIndex": 1,
+      "explanation": "The sentence should logically connect the benefits mentioned before transitioning to the 'However' clause about balance."
+    },
+    {
+      "id": 124,
+      "text": "Complete the paragraph: 'Regular exercise is essential for maintaining good health. It strengthens the cardiovascular system and improves muscle tone. Exercise also releases endorphins, which enhance mood. _____ Therefore, incorporating physical activity into daily routine is highly recommended.'",
+      "options": [
+        "Exercise is only for athletes",
+        "Moreover, it helps in maintaining healthy weight and reducing stress",
+        "Physical activity can be dangerous",
+        "Gyms are too expensive for most people"
+      ],
+      "answerIndex": 1,
+      "explanation": "The sentence should add another benefit of exercise to support the conclusion that it should be part of daily routine."
+    },
+    {
+      "id": 125,
+      "text": "Choose the best completion: 'Climate change is one of the most pressing issues of our time. Rising temperatures are melting polar ice caps and causing sea levels to rise. Extreme weather events are becoming more frequent and severe. _____ It requires immediate global action to prevent catastrophic consequences.'",
+      "options": [
+        "Climate change is natural",
+        "These effects threaten ecosystems and human settlements worldwide",
+        "Weather has always been unpredictable",
+        "Technology will solve all problems"
+      ],
+      "answerIndex": 1,
+      "explanation": "The sentence should summarize the impact of the mentioned effects to justify the call for immediate action."
+    },
+    {
+      "id": 126,
+      "text": "Complete: 'Reading books offers numerous benefits beyond entertainment. It improves vocabulary and language skills while enhancing cognitive function. Books expose readers to different perspectives and cultures. _____ This makes reading an invaluable habit for personal growth.'",
+      "options": [
+        "Television is more popular than books",
+        "Furthermore, reading reduces stress and promotes mental relaxation",
+        "Books are becoming obsolete",
+        "Only fiction books are worth reading"
+      ],
+      "answerIndex": 1,
+      "explanation": "The sentence should provide an additional benefit to support the conclusion about reading being valuable for personal growth."
+    },
+    {
+      "id": 127,
+      "text": "Choose completion: 'Renewable energy sources are becoming increasingly important in the fight against climate change. Solar and wind power are now more cost-effective than fossil fuels in many regions. Governments worldwide are investing heavily in clean energy infrastructure. _____ This transition is essential for a sustainable future.'",
+      "options": [
+        "Fossil fuels are still the best option",
+        "These developments indicate a promising shift toward environmental sustainability",
+        "Renewable energy is unreliable",
+        "Energy consumption should be reduced to zero"
+      ],
+      "answerIndex": 1,
+      "explanation": "The sentence should connect the positive developments mentioned to support the conclusion about sustainability."
+    }
+  ],
+  "questions15": [
+    {
+      "id": 128,
+      "text": "Choose the synonym for 'ABUNDANT':",
+      "options": [
+        "Scarce",
+        "Plentiful",
+        "Limited",
+        "Sparse"
+      ],
+      "answerIndex": 1,
+      "explanation": "Abundant means existing in large quantities; plentiful means the same."
+    },
+    {
+      "id": 129,
+      "text": "Find the antonym of 'CANDID':",
+      "options": [
+        "Honest",
+        "Frank",
+        "Deceptive",
+        "Sincere"
+      ],
+      "answerIndex": 2,
+      "explanation": "Candid means truthful and straightforward; deceptive means misleading or dishonest."
+    },
+    {
+      "id": 130,
+      "text": "Synonym for 'METICULOUS':",
+      "options": [
+        "Careless",
+        "Thorough",
+        "Hasty",
+        "Superficial"
+      ],
+      "answerIndex": 1,
+      "explanation": "Meticulous means showing great attention to detail; thorough means complete and careful."
+    },
+    {
+      "id": 131,
+      "text": "Antonym of 'OPTIMISTIC':",
+      "options": [
+        "Hopeful",
+        "Confident",
+        "Pessimistic",
+        "Positive"
+      ],
+      "answerIndex": 2,
+      "explanation": "Optimistic means hopeful about the future; pessimistic means expecting the worst."
+    },
+    {
+      "id": 132,
+      "text": "Synonym for 'ELOQUENT':",
+      "options": [
+        "Articulate",
+        "Inarticulate",
+        "Silent",
+        "Confused"
+      ],
+      "answerIndex": 0,
+      "explanation": "Eloquent means fluent and persuasive in speech; articulate means expressing oneself clearly."
+    },
+    {
+      "id": 133,
+      "text": "Antonym of 'TRANSIENT':",
+      "options": [
+        "Temporary",
+        "Brief",
+        "Permanent",
+        "Short-lived"
+      ],
+      "answerIndex": 2,
+      "explanation": "Transient means lasting only for a short time; permanent means lasting forever."
+    },
+    {
+      "id": 134,
+      "text": "Synonym for 'PRAGMATIC':",
+      "options": [
+        "Idealistic",
+        "Practical",
+        "Theoretical",
+        "Impractical"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pragmatic means dealing with things practically; practical means concerned with actual use."
+    },
+    {
+      "id": 135,
+      "text": "Antonym of 'BENEVOLENT':",
+      "options": [
+        "Kind",
+        "Charitable",
+        "Malevolent",
+        "Generous"
+      ],
+      "answerIndex": 2,
+      "explanation": "Benevolent means well-meaning and kindly; malevolent means having evil intentions."
+    },
+    {
+      "id": 136,
+      "text": "Synonym for 'CULMINATE':",
+      "options": [
+        "Begin",
+        "Peak",
+        "Start",
+        "Initiate"
+      ],
+      "answerIndex": 1,
+      "explanation": "Culminate means reach the highest point; peak means the highest point of achievement."
+    },
+    {
+      "id": 137,
+      "text": "Antonym of 'ENHANCE':",
+      "options": [
+        "Improve",
+        "Augment",
+        "Diminish",
+        "Strengthen"
+      ],
+      "answerIndex": 2,
+      "explanation": "Enhance means improve or increase; diminish means make smaller or reduce."
+    },
+    {
+      "id": 138,
+      "text": "Synonym for 'INDIGENOUS':",
+      "options": [
+        "Foreign",
+        "Native",
+        "Imported",
+        "External"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indigenous means originating naturally in a place; native means belonging to a place by birth."
+    },
+    {
+      "id": 139,
+      "text": "Antonym of 'VERBOSE':",
+      "options": [
+        "Wordy",
+        "Talkative",
+        "Concise",
+        "Lengthy"
+      ],
+      "answerIndex": 2,
+      "explanation": "Verbose means using more words than needed; concise means brief and clear."
+    },
+    {
+      "id": 140,
+      "text": "Synonym for 'SCRUTINIZE':",
+      "options": [
+        "Ignore",
+        "Examine",
+        "Overlook",
+        "Neglect"
+      ],
+      "answerIndex": 1,
+      "explanation": "Scrutinize means examine carefully; examine means inspect in detail."
+    },
+    {
+      "id": 141,
+      "text": "Antonym of 'FRIVOLOUS':",
+      "options": [
+        "Serious",
+        "Trivial",
+        "Silly",
+        "Playful"
+      ],
+      "answerIndex": 0,
+      "explanation": "Frivolous means not serious or important; serious means thoughtful and important."
+    },
+    {
+      "id": 142,
+      "text": "Synonym for 'UBIQUITOUS':",
+      "options": [
+        "Rare",
+        "Omnipresent",
+        "Limited",
+        "Specific"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ubiquitous means present everywhere; omnipresent means existing everywhere at once."
+    }
+  ]
+}

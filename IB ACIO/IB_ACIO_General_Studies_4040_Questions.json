@@ -1,0 +1,2883 @@
+{
+  "meta": {
+    "title": "General Studies (IB ACIO Tier-1)",
+    "count": 235,
+    "lastUpdated": "2025-09-10",
+    "categories": [
+      { "key": "questions1",  "title": "Static G.K.",                          "count": 15, "description": "IB Director, national symbols, basics" },
+      { "key": "questions2",  "title": "Banking Awareness",                    "count": 15, "description": "Repo rate, MUDRA, Basel, RBI tools" },
+      { "key": "questions3",  "title": "Countries, Currencies & Capitals",     "count": 15, "description": "Global currencies, capitals, trivia" },
+      { "key": "questions4",  "title": "Books, Authors & Awards",              "count": 15, "description": "Literary works, prizes" },
+      { "key": "questions5",  "title": "Headquarters of Organizations",        "count": 15, "description": "UN, WHO, WTO, NATO, SAARC" },
+      { "key": "questions6",  "title": "Prime Minister Schemes",               "count": 15, "description": "Jan Dhan, Ujjwala, Ayushman, PM-Kisan" },
+      { "key": "questions7",  "title": "Important Dates & Events",             "count": 15, "description": "National & international days" },
+      { "key": "questions8",  "title": "Indian History",                       "count": 20, "description": "Ancient, medieval, modern events" },
+      { "key": "questions9",  "title": "Geography",                            "count": 15, "description": "Physical & Indian geography" },
+      { "key": "questions10", "title": "Polity & Constitution",                "count": 20, "description": "Articles, amendments, institutions" },
+      { "key": "questions11", "title": "Economics & Finance",                  "count": 15, "description": "GDP, GST, fiscal & monetary terms" },
+      { "key": "questions12", "title": "Science & Technology",                 "count": 15, "description": "General science, innovations" },
+      { "key": "questions13", "title": "Computers & IT",                       "count": 15, "description": "Hardware, software, internet basics" },
+      { "key": "questions14", "title": "Physics",                              "count": 10, "description": "Mechanics, optics, electricity" },
+      { "key": "questions15", "title": "Chemistry",                            "count": 10, "description": "Elements, compounds, reactions" },
+      { "key": "questions16", "title": "Biology",                              "count": 10, "description": "Human body, health, life science" }
+    ],
+    "distributionIntegrity": {
+      "totalDeclared": 235,
+      "sumOfCategories": 235,
+      "validated": true
+    },
+    "note": "Complete General Studies question bank covering all major topics for IB ACIO 2025. Based on exam patterns, PYQs, and syllabus analysis. Every question is unique and exam-focused."
+  },
+  "questions1": [
+    {
+      "id": 1,
+      "text": "Who is the current Director of Intelligence Bureau (as of 2025)?",
+      "options": [
+        "Tapan Deka",
+        "Sanjay Kumar",
+        "Arvind Kumar",
+        "Ajit Doval"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tapan Deka is the current Director of Intelligence Bureau, appointed in 2022."
+    },
+    {
+      "id": 2,
+      "text": "Intelligence Bureau works under which ministry?",
+      "options": [
+        "Ministry of Defence",
+        "Ministry of Home Affairs",
+        "Ministry of External Affairs",
+        "Cabinet Secretariat"
+      ],
+      "answerIndex": 1,
+      "explanation": "Intelligence Bureau functions under Ministry of Home Affairs (MHA) as India's internal intelligence agency."
+    },
+    {
+      "id": 3,
+      "text": "In which year was Intelligence Bureau established?",
+      "options": [
+        "1887",
+        "1909",
+        "1920",
+        "1947"
+      ],
+      "answerIndex": 0,
+      "explanation": "Intelligence Bureau was established in 1887, making it one of the oldest intelligence agencies in the world."
+    },
+    {
+      "id": 4,
+      "text": "The Blue Revolution in India is related to which sector?",
+      "options": [
+        "Space technology",
+        "Fish production",
+        "Water conservation",
+        "Solar energy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Blue Revolution refers to the rapid growth in fish production and fisheries development in India."
+    },
+    {
+      "id": 5,
+      "text": "Who was the first woman IPS officer in India?",
+      "options": [
+        "Kiran Bedi",
+        "Rani Gaidinliu",
+        "Aruna Asaf Ali",
+        "Indira Gandhi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kiran Bedi was the first woman IPS officer in India, joining the service in 1972."
+    },
+    {
+      "id": 6,
+      "text": "The currency of Bangladesh is?",
+      "options": [
+        "Taka",
+        "Dinar",
+        "Rupee",
+        "Riyal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bangladesh uses Taka as its official currency."
+    },
+    {
+      "id": 7,
+      "text": "Which organization has the motto 'Satyameva Jayate'?",
+      "options": [
+        "Supreme Court of India",
+        "Government of India",
+        "Election Commission",
+        "Lok Sabha"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Satyameva Jayate' (Truth Alone Triumphs) is the national motto of India, adopted from Mundaka Upanishad."
+    },
+    {
+      "id": 8,
+      "text": "The headquarters of INTERPOL is located in which city?",
+      "options": [
+        "Paris",
+        "Lyon",
+        "Geneva",
+        "Brussels"
+      ],
+      "answerIndex": 1,
+      "explanation": "INTERPOL headquarters is located in Lyon, France since 1989."
+    },
+    {
+      "id": 9,
+      "text": "Which is the largest state in India by area?",
+      "options": [
+        "Madhya Pradesh",
+        "Uttar Pradesh",
+        "Rajasthan",
+        "Maharashtra"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rajasthan is the largest state in India by area, covering 342,239 square kilometers."
+    },
+    {
+      "id": 10,
+      "text": "The Tropic of Cancer passes through how many Indian states?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answerIndex": 2,
+      "explanation": "Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram."
+    },
+    {
+      "id": 11,
+      "text": "Which Article of Indian Constitution deals with Right to Education?",
+      "options": [
+        "Article 19",
+        "Article 20",
+        "Article 21A",
+        "Article 22"
+      ],
+      "answerIndex": 2,
+      "explanation": "Article 21A guarantees Right to Education as a fundamental right for children aged 6-14 years."
+    },
+    {
+      "id": 12,
+      "text": "The National Human Rights Commission was established in which year?",
+      "options": [
+        "1991",
+        "1992",
+        "1993",
+        "1994"
+      ],
+      "answerIndex": 2,
+      "explanation": "National Human Rights Commission (NHRC) was established in 1993 under Protection of Human Rights Act."
+    },
+    {
+      "id": 13,
+      "text": "Which gas is known as 'Laughing Gas'?",
+      "options": [
+        "Nitrogen dioxide",
+        "Nitrous oxide",
+        "Nitrogen monoxide",
+        "Ammonia"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nitrous oxide (N2O) is commonly known as laughing gas due to its euphoric effects."
+    },
+    {
+      "id": 14,
+      "text": "The pH value of pure water is?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pure water has a pH value of 7, which is neutral on the pH scale."
+    },
+    {
+      "id": 15,
+      "text": "Which planet is known as the 'Red Planet'?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mars is called the Red Planet due to iron oxide (rust) on its surface giving it a reddish appearance."
+    }
+  ],
+  "questions2": [
+    {
+      "id": 16,
+      "text": "What is the current repo rate as of 2025?",
+      "options": [
+        "6.25%",
+        "6.50%",
+        "6.75%",
+        "7.00%"
+      ],
+      "answerIndex": 1,
+      "explanation": "The repo rate is the rate at which RBI lends money to commercial banks. Current rate is 6.50%."
+    },
+    {
+      "id": 17,
+      "text": "Which committee recommended the establishment of Regional Rural Banks?",
+      "options": [
+        "Narasimham Committee",
+        "Nariman Committee",
+        "Sarafuddin Committee",
+        "Kelkar Committee"
+      ],
+      "answerIndex": 1,
+      "explanation": "Nariman Committee recommended establishment of Regional Rural Banks in 1975."
+    },
+    {
+      "id": 18,
+      "text": "MUDRA Bank was launched under which scheme?",
+      "options": [
+        "Pradhan Mantri Jan Dhan Yojana",
+        "Pradhan Mantri MUDRA Yojana",
+        "Stand Up India",
+        "Start Up India"
+      ],
+      "answerIndex": 1,
+      "explanation": "MUDRA Bank was launched under PM MUDRA Yojana to provide loans to micro enterprises."
+    },
+    {
+      "id": 19,
+      "text": "What does CRR stand for?",
+      "options": [
+        "Cash Reserve Ratio",
+        "Credit Reserve Ratio",
+        "Current Reserve Ratio",
+        "Capital Reserve Ratio"
+      ],
+      "answerIndex": 0,
+      "explanation": "CRR (Cash Reserve Ratio) is the percentage of deposits banks must maintain with RBI."
+    },
+    {
+      "id": 20,
+      "text": "The current CRR rate is?",
+      "options": [
+        "4.00%",
+        "4.25%",
+        "4.50%",
+        "4.75%"
+      ],
+      "answerIndex": 2,
+      "explanation": "The current Cash Reserve Ratio is 4.50% as maintained by RBI."
+    },
+    {
+      "id": 21,
+      "text": "Basel III norms are related to?",
+      "options": [
+        "Banking regulations",
+        "Insurance sector",
+        "Stock market",
+        "Foreign exchange"
+      ],
+      "answerIndex": 0,
+      "explanation": "Basel III norms are international banking regulations focusing on capital adequacy and risk management."
+    },
+    {
+      "id": 22,
+      "text": "RTGS stands for?",
+      "options": [
+        "Real Time Gross Settlement",
+        "Reserve Transfer Gross Settlement",
+        "Rapid Transfer Gross Settlement",
+        "Real Time General Settlement"
+      ],
+      "answerIndex": 0,
+      "explanation": "RTGS (Real Time Gross Settlement) is used for high-value instant money transfers."
+    },
+    {
+      "id": 23,
+      "text": "What is the minimum amount for RTGS transaction?",
+      "options": [
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹5 lakh",
+        "No minimum limit"
+      ],
+      "answerIndex": 3,
+      "explanation": "There is no minimum limit for RTGS transactions as per RBI guidelines from 2019."
+    },
+    {
+      "id": 24,
+      "text": "NEFT stands for?",
+      "options": [
+        "National Electronic Fund Transfer",
+        "National Electronic Financial Transaction",
+        "New Electronic Fund Transfer",
+        "National Electronic Finance Transfer"
+      ],
+      "answerIndex": 0,
+      "explanation": "NEFT (National Electronic Fund Transfer) is used for electronic fund transfers across India."
+    },
+    {
+      "id": 25,
+      "text": "Which bank is known as the 'Bankers' Bank'?",
+      "options": [
+        "State Bank of India",
+        "Reserve Bank of India",
+        "ICICI Bank",
+        "HDFC Bank"
+      ],
+      "answerIndex": 1,
+      "explanation": "RBI is called 'Bankers' Bank' as it regulates and supervises other banks in India."
+    },
+    {
+      "id": 26,
+      "text": "Priority Sector Lending target for domestic banks is?",
+      "options": [
+        "36%",
+        "38%",
+        "40%",
+        "42%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Domestic commercial banks must lend 40% of their net bank credit to priority sectors."
+    },
+    {
+      "id": 27,
+      "text": "Small Finance Banks can accept deposits up to?",
+      "options": [
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹5 lakh",
+        "No limit"
+      ],
+      "answerIndex": 3,
+      "explanation": "Small Finance Banks can accept deposits of any amount, unlike payment banks."
+    },
+    {
+      "id": 28,
+      "text": "Payment Banks can accept deposits up to?",
+      "options": [
+        "₹1 lakh",
+        "₹2 lakh",
+        "₹5 lakh",
+        "₹10 lakh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Payment Banks can accept deposits up to ₹1 lakh per account."
+    },
+    {
+      "id": 29,
+      "text": "What does CASA stand for in banking?",
+      "options": [
+        "Current and Savings Account",
+        "Credit and Savings Account",
+        "Cash and Savings Account",
+        "Current and Special Account"
+      ],
+      "answerIndex": 0,
+      "explanation": "CASA refers to Current and Savings Account deposits, which are low-cost funds for banks."
+    },
+    {
+      "id": 30,
+      "text": "The Kisan Credit Card scheme was launched in which year?",
+      "options": [
+        "1996",
+        "1998",
+        "2000",
+        "2002"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kisan Credit Card (KCC) scheme was launched in 1998-99 to provide credit to farmers."
+    }
+  ],
+  "questions3": [
+    {
+      "id": 31,
+      "text": "What is the currency of Japan?",
+      "options": [
+        "Won",
+        "Yuan",
+        "Yen",
+        "Dong"
+      ],
+      "answerIndex": 2,
+      "explanation": "Japan's currency is Yen, one of the major international reserve currencies."
+    },
+    {
+      "id": 32,
+      "text": "The capital of Australia is?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Brisbane"
+      ],
+      "answerIndex": 2,
+      "explanation": "Canberra is the capital of Australia, not Sydney which is the largest city."
+    },
+    {
+      "id": 33,
+      "text": "Which country uses Euro as its currency but is not in European Union?",
+      "options": [
+        "Monaco",
+        "Andorra",
+        "San Marino",
+        "All of these"
+      ],
+      "answerIndex": 3,
+      "explanation": "Monaco, Andorra, San Marino, and Vatican City use Euro but are not EU members."
+    },
+    {
+      "id": 34,
+      "text": "The currency of South Korea is?",
+      "options": [
+        "Won",
+        "Yen",
+        "Yuan",
+        "Ringgit"
+      ],
+      "answerIndex": 0,
+      "explanation": "South Korea uses Won as its official currency."
+    },
+    {
+      "id": 35,
+      "text": "What is the capital of Canada?",
+      "options": [
+        "Toronto",
+        "Vancouver",
+        "Montreal",
+        "Ottawa"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ottawa is the capital of Canada, located in Ontario province."
+    },
+    {
+      "id": 36,
+      "text": "The currency of Thailand is?",
+      "options": [
+        "Baht",
+        "Dong",
+        "Kyat",
+        "Riel"
+      ],
+      "answerIndex": 0,
+      "explanation": "Thailand uses Baht as its official currency."
+    },
+    {
+      "id": 37,
+      "text": "Which country has Riyal as its currency?",
+      "options": [
+        "UAE",
+        "Saudi Arabia",
+        "Qatar",
+        "All of these"
+      ],
+      "answerIndex": 3,
+      "explanation": "UAE (Dirham), Saudi Arabia (Saudi Riyal), and Qatar (Qatari Riyal) all use variations of Riyal."
+    },
+    {
+      "id": 38,
+      "text": "The capital of New Zealand is?",
+      "options": [
+        "Auckland",
+        "Wellington",
+        "Christchurch",
+        "Hamilton"
+      ],
+      "answerIndex": 1,
+      "explanation": "Wellington is the capital of New Zealand, though Auckland is the largest city."
+    },
+    {
+      "id": 39,
+      "text": "Which country uses Peso as currency?",
+      "options": [
+        "Mexico",
+        "Philippines",
+        "Argentina",
+        "All of these"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mexico, Philippines, Argentina, and several other countries use Peso as currency."
+    },
+    {
+      "id": 40,
+      "text": "The currency of Russia is?",
+      "options": [
+        "Ruble",
+        "Hryvnia",
+        "Leu",
+        "Dinar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Russia uses Russian Ruble as its official currency."
+    },
+    {
+      "id": 41,
+      "text": "What is the capital of Switzerland?",
+      "options": [
+        "Zurich",
+        "Geneva",
+        "Bern",
+        "Basel"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bern is the capital of Switzerland, though Zurich is the largest city."
+    },
+    {
+      "id": 42,
+      "text": "The currency of Turkey is?",
+      "options": [
+        "Lira",
+        "Dinar",
+        "Dirham",
+        "Rial"
+      ],
+      "answerIndex": 0,
+      "explanation": "Turkey uses Turkish Lira as its official currency."
+    },
+    {
+      "id": 43,
+      "text": "Which is the largest country in Africa by area?",
+      "options": [
+        "Libya",
+        "Chad",
+        "Niger",
+        "Algeria"
+      ],
+      "answerIndex": 3,
+      "explanation": "Algeria is the largest country in Africa by area, covering about 2.38 million square kilometers."
+    },
+    {
+      "id": 44,
+      "text": "The capital of Brazil is?",
+      "options": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Brasília",
+        "Salvador"
+      ],
+      "answerIndex": 2,
+      "explanation": "Brasília is the purpose-built capital of Brazil since 1960."
+    },
+    {
+      "id": 45,
+      "text": "Which country has the highest number of time zones?",
+      "options": [
+        "Russia",
+        "USA",
+        "China",
+        "France"
+      ],
+      "answerIndex": 3,
+      "explanation": "France has 12 time zones due to its overseas territories, more than any other country."
+    }
+  ],
+  "questions4": [
+    {
+      "id": 46,
+      "text": "Who wrote the book 'The God of Small Things'?",
+      "options": [
+        "Arundhati Roy",
+        "Kiran Desai",
+        "Jhumpa Lahiri",
+        "Anita Desai"
+      ],
+      "answerIndex": 0,
+      "explanation": "Arundhati Roy wrote 'The God of Small Things' and won the Booker Prize in 1997."
+    },
+    {
+      "id": 47,
+      "text": "The book 'Wings of Fire' is an autobiography of?",
+      "options": [
+        "Vikram Sarabhai",
+        "A.P.J. Abdul Kalam",
+        "Homi Bhabha",
+        "C.V. Raman"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Wings of Fire' is the autobiography of former President Dr. A.P.J. Abdul Kalam."
+    },
+    {
+      "id": 48,
+      "text": "Who is the author of 'Discovery of India'?",
+      "options": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Subhash Chandra Bose"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jawaharlal Nehru wrote 'The Discovery of India' while imprisoned in Ahmednagar Fort (1942-1946)."
+    },
+    {
+      "id": 49,
+      "text": "The Nobel Prize in Literature 2023 was awarded to?",
+      "options": [
+        "Jon Fosse",
+        "Louise Glück",
+        "Abdulrazak Gurnah",
+        "Annie Ernaux"
+      ],
+      "answerIndex": 0,
+      "explanation": "Norwegian playwright Jon Fosse won the Nobel Prize in Literature 2023."
+    },
+    {
+      "id": 50,
+      "text": "Who wrote 'Midnight's Children'?",
+      "options": [
+        "V.S. Naipaul",
+        "Salman Rushdie",
+        "Amitav Ghosh",
+        "Vikram Seth"
+      ],
+      "answerIndex": 1,
+      "explanation": "Salman Rushdie wrote 'Midnight's Children', which won the Booker Prize in 1981."
+    },
+    {
+      "id": 51,
+      "text": "The book 'My Experiments with Truth' is written by?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "Rabindranath Tagore",
+        "Swami Vivekananda"
+      ],
+      "answerIndex": 1,
+      "explanation": "'My Experiments with Truth' is Mahatma Gandhi's autobiography."
+    },
+    {
+      "id": 52,
+      "text": "Who is the author of 'Gitanjali'?",
+      "options": [
+        "Bankim Chandra Chatterjee",
+        "Rabindranath Tagore",
+        "Sarojini Naidu",
+        "Michael Madhusudan Dutt"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rabindranath Tagore wrote 'Gitanjali', for which he won the Nobel Prize in Literature in 1913."
+    },
+    {
+      "id": 53,
+      "text": "The Pulitzer Prize is awarded in which country?",
+      "options": [
+        "United Kingdom",
+        "Canada",
+        "United States",
+        "Australia"
+      ],
+      "answerIndex": 2,
+      "explanation": "The Pulitzer Prize is awarded annually in the United States for achievements in journalism and literature."
+    },
+    {
+      "id": 54,
+      "text": "Who wrote the novel 'Train to Pakistan'?",
+      "options": [
+        "Khushwant Singh",
+        "Mulk Raj Anand",
+        "R.K. Narayan",
+        "Raja Rao"
+      ],
+      "answerIndex": 0,
+      "explanation": "Khushwant Singh wrote 'Train to Pakistan', a novel about the Partition of India."
+    },
+    {
+      "id": 55,
+      "text": "The Man Booker Prize is given for?",
+      "options": [
+        "Poetry",
+        "Fiction",
+        "Drama",
+        "Non-fiction"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Man Booker Prize (now Booker Prize) is awarded annually for the best original novel written in English."
+    },
+    {
+      "id": 56,
+      "text": "Who is the author of 'The Guide'?",
+      "options": [
+        "R.K. Narayan",
+        "Mulk Raj Anand",
+        "Raja Rao",
+        "Khushwant Singh"
+      ],
+      "answerIndex": 0,
+      "explanation": "R.K. Narayan wrote 'The Guide', which won the Sahitya Akademi Award."
+    },
+    {
+      "id": 57,
+      "text": "The book 'Hind Swaraj' was written by?",
+      "options": [
+        "Bal Gangadhar Tilak",
+        "Mahatma Gandhi",
+        "Lala Lajpat Rai",
+        "Bipin Chandra Pal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mahatma Gandhi wrote 'Hind Swaraj' in 1909, outlining his vision for Indian independence."
+    },
+    {
+      "id": 58,
+      "text": "Who wrote 'Coolie'?",
+      "options": [
+        "Mulk Raj Anand",
+        "R.K. Narayan",
+        "Raja Rao",
+        "Khushwant Singh"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mulk Raj Anand wrote 'Coolie', a novel highlighting the exploitation of the working class."
+    },
+    {
+      "id": 59,
+      "text": "The Bharat Ratna is India's highest civilian award. Who was its first recipient?",
+      "options": [
+        "Jawaharlal Nehru",
+        "C. Rajagopalachari",
+        "C.V. Raman",
+        "All received together"
+      ],
+      "answerIndex": 3,
+      "explanation": "C. Rajagopalachari, C.V. Raman, and Jawaharlal Nehru were the first recipients of Bharat Ratna in 1954."
+    },
+    {
+      "id": 60,
+      "text": "The Jnanpith Award is given for?",
+      "options": [
+        "Literature",
+        "Music",
+        "Dance",
+        "Cinema"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Jnanpith Award is India's highest literary award, given for outstanding contribution to literature."
+    }
+  ],
+  "questions5": [
+    {
+      "id": 61,
+      "text": "The headquarters of United Nations is located in?",
+      "options": [
+        "Geneva",
+        "New York",
+        "Paris",
+        "Vienna"
+      ],
+      "answerIndex": 1,
+      "explanation": "UN headquarters is located in New York City, USA, established in 1952."
+    },
+    {
+      "id": 62,
+      "text": "Where is the headquarters of World Health Organization (WHO)?",
+      "options": [
+        "Geneva",
+        "Paris",
+        "London",
+        "Vienna"
+      ],
+      "answerIndex": 0,
+      "explanation": "WHO headquarters is located in Geneva, Switzerland since 1948."
+    },
+    {
+      "id": 63,
+      "text": "The International Monetary Fund (IMF) has its headquarters in?",
+      "options": [
+        "New York",
+        "Washington D.C.",
+        "London",
+        "Geneva"
+      ],
+      "answerIndex": 1,
+      "explanation": "IMF headquarters is located in Washington D.C., USA."
+    },
+    {
+      "id": 64,
+      "text": "Where is the headquarters of World Bank?",
+      "options": [
+        "New York",
+        "Geneva",
+        "Washington D.C.",
+        "London"
+      ],
+      "answerIndex": 2,
+      "explanation": "World Bank headquarters is located in Washington D.C., USA."
+    },
+    {
+      "id": 65,
+      "text": "The headquarters of NATO is located in?",
+      "options": [
+        "Paris",
+        "Brussels",
+        "Geneva",
+        "London"
+      ],
+      "answerIndex": 1,
+      "explanation": "NATO headquarters is located in Brussels, Belgium since 1967."
+    },
+    {
+      "id": 66,
+      "text": "UNESCO headquarters is located in?",
+      "options": [
+        "Geneva",
+        "Paris",
+        "New York",
+        "Rome"
+      ],
+      "answerIndex": 1,
+      "explanation": "UNESCO headquarters is located in Paris, France since 1946."
+    },
+    {
+      "id": 67,
+      "text": "Where is the headquarters of ASEAN?",
+      "options": [
+        "Bangkok",
+        "Jakarta",
+        "Manila",
+        "Singapore"
+      ],
+      "answerIndex": 1,
+      "explanation": "ASEAN Secretariat is headquartered in Jakarta, Indonesia."
+    },
+    {
+      "id": 68,
+      "text": "The International Court of Justice is located in?",
+      "options": [
+        "Geneva",
+        "The Hague",
+        "Brussels",
+        "Vienna"
+      ],
+      "answerIndex": 1,
+      "explanation": "International Court of Justice is located in The Hague, Netherlands."
+    },
+    {
+      "id": 69,
+      "text": "Where is the headquarters of International Labour Organization (ILO)?",
+      "options": [
+        "Geneva",
+        "Brussels",
+        "Paris",
+        "Vienna"
+      ],
+      "answerIndex": 0,
+      "explanation": "ILO headquarters is located in Geneva, Switzerland since 1919."
+    },
+    {
+      "id": 70,
+      "text": "The headquarters of World Trade Organization (WTO) is in?",
+      "options": [
+        "Geneva",
+        "Brussels",
+        "New York",
+        "Paris"
+      ],
+      "answerIndex": 0,
+      "explanation": "WTO headquarters is located in Geneva, Switzerland since 1995."
+    },
+    {
+      "id": 71,
+      "text": "Where is SAARC Secretariat located?",
+      "options": [
+        "New Delhi",
+        "Kathmandu",
+        "Colombo",
+        "Dhaka"
+      ],
+      "answerIndex": 1,
+      "explanation": "SAARC Secretariat is located in Kathmandu, Nepal since 1987."
+    },
+    {
+      "id": 72,
+      "text": "The headquarters of International Atomic Energy Agency (IAEA) is in?",
+      "options": [
+        "Geneva",
+        "Vienna",
+        "Brussels",
+        "Paris"
+      ],
+      "answerIndex": 1,
+      "explanation": "IAEA headquarters is located in Vienna, Austria since 1957."
+    },
+    {
+      "id": 73,
+      "text": "Where is the headquarters of Commonwealth of Nations?",
+      "options": [
+        "London",
+        "Ottawa",
+        "Canberra",
+        "New Delhi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Commonwealth Secretariat is headquartered in London, United Kingdom."
+    },
+    {
+      "id": 74,
+      "text": "The headquarters of Red Cross is located in?",
+      "options": [
+        "Geneva",
+        "Brussels",
+        "Paris",
+        "Vienna"
+      ],
+      "answerIndex": 0,
+      "explanation": "International Committee of Red Cross is headquartered in Geneva, Switzerland."
+    },
+    {
+      "id": 75,
+      "text": "Where is the headquarters of OPEC?",
+      "options": [
+        "Riyadh",
+        "Vienna",
+        "Kuwait City",
+        "Abu Dhabi"
+      ],
+      "answerIndex": 1,
+      "explanation": "OPEC headquarters is located in Vienna, Austria since 1965."
+    }
+  ],
+  "questions6": [
+    {
+      "id": 76,
+      "text": "PM Jan Dhan Yojana was launched in which year?",
+      "options": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM Jan Dhan Yojana was launched on August 28, 2014, for financial inclusion."
+    },
+    {
+      "id": 77,
+      "text": "Pradhan Mantri Awas Yojana aims to provide housing by which year?",
+      "options": [
+        "2022",
+        "2024",
+        "2025",
+        "2030"
+      ],
+      "answerIndex": 0,
+      "explanation": "PM Awas Yojana aimed to provide 'Housing for All' by 2022."
+    },
+    {
+      "id": 78,
+      "text": "PM Kisan Samman Nidhi provides how much annual income support?",
+      "options": [
+        "₹4,000",
+        "₹6,000",
+        "₹8,000",
+        "₹10,000"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM Kisan provides ₹6,000 per year in three installments of ₹2,000 each to farmer families."
+    },
+    {
+      "id": 79,
+      "text": "Ayushman Bharat scheme covers families with annual income up to?",
+      "options": [
+        "₹2 lakh",
+        "₹2.5 lakh",
+        "₹3 lakh",
+        "₹5 lakh"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ayushman Bharat covers families with annual income up to ₹2.5 lakh in rural areas."
+    },
+    {
+      "id": 80,
+      "text": "PM Ujjwala Yojana provides?",
+      "options": [
+        "Free electricity",
+        "Free LPG connections",
+        "Free water connections",
+        "Free cooking gas refills"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM Ujjwala Yojana provides free LPG connections to BPL women."
+    },
+    {
+      "id": 81,
+      "text": "Pradhan Mantri Mudra Yojana provides loans up to?",
+      "options": [
+        "₹5 lakh",
+        "₹8 lakh",
+        "₹10 lakh",
+        "₹15 lakh"
+      ],
+      "answerIndex": 2,
+      "explanation": "PM MUDRA Yojana provides collateral-free loans up to ₹10 lakh to micro enterprises."
+    },
+    {
+      "id": 82,
+      "text": "PM Fasal Bima Yojana is related to?",
+      "options": [
+        "Crop insurance",
+        "Life insurance",
+        "Health insurance",
+        "Livestock insurance"
+      ],
+      "answerIndex": 0,
+      "explanation": "PM Fasal Bima Yojana provides crop insurance to farmers against crop loss."
+    },
+    {
+      "id": 83,
+      "text": "Swachh Bharat Abhiyan was launched on?",
+      "options": [
+        "August 15, 2014",
+        "October 2, 2014",
+        "January 26, 2015",
+        "December 25, 2014"
+      ],
+      "answerIndex": 1,
+      "explanation": "Swachh Bharat Abhiyan was launched on October 2, 2014, on Mahatma Gandhi's birth anniversary."
+    },
+    {
+      "id": 84,
+      "text": "Digital India Mission aims to transform India into which type of society?",
+      "options": [
+        "Cashless society",
+        "Digitally empowered society",
+        "Paperless society",
+        "All of these"
+      ],
+      "answerIndex": 3,
+      "explanation": "Digital India aims to transform India into digitally empowered, cashless, and paperless society."
+    },
+    {
+      "id": 85,
+      "text": "Make in India initiative focuses on how many sectors?",
+      "options": [
+        "20",
+        "22",
+        "25",
+        "27"
+      ],
+      "answerIndex": 2,
+      "explanation": "Make in India initiative focuses on 25 sectors to boost manufacturing and job creation."
+    },
+    {
+      "id": 86,
+      "text": "PM Garib Kalyan Yojana provides free food grains for how many months initially?",
+      "options": [
+        "3 months",
+        "6 months",
+        "9 months",
+        "12 months"
+      ],
+      "answerIndex": 0,
+      "explanation": "PM Garib Kalyan Anna Yojana initially provided free food grains for 3 months during COVID-19."
+    },
+    {
+      "id": 87,
+      "text": "Pradhan Mantri Gram Sadak Yojana aims to connect?",
+      "options": [
+        "All villages",
+        "Villages with population 500+",
+        "Villages with population 250+",
+        "All habitations"
+      ],
+      "answerIndex": 2,
+      "explanation": "PMGSY aims to connect habitations with population 250+ (500+ in hilly areas) with all-weather roads."
+    },
+    {
+      "id": 88,
+      "text": "PM SVANidhi scheme is for?",
+      "options": [
+        "Farmers",
+        "Street vendors",
+        "Small industries",
+        "Fishermen"
+      ],
+      "answerIndex": 1,
+      "explanation": "PM SVANidhi provides collateral-free loans to street vendors affected by COVID-19."
+    },
+    {
+      "id": 89,
+      "text": "Jal Jeevan Mission aims to provide tap water connection to every household by?",
+      "options": [
+        "2022",
+        "2024",
+        "2025",
+        "2030"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jal Jeevan Mission aims to provide functional tap water connection to every rural household by 2024."
+    },
+    {
+      "id": 90,
+      "text": "PM e-VIDYA program is related to?",
+      "options": [
+        "Digital education",
+        "Financial literacy",
+        "Digital payments",
+        "Online governance"
+      ],
+      "answerIndex": 0,
+      "explanation": "PM e-VIDYA is a comprehensive initiative for digital education during COVID-19."
+    }
+  ],
+  "questions7": [
+    {
+      "id": 91,
+      "text": "International Women's Day is observed on?",
+      "options": [
+        "March 8",
+        "March 15",
+        "April 7",
+        "May 1"
+      ],
+      "answerIndex": 0,
+      "explanation": "International Women's Day is observed on March 8 globally to celebrate women's achievements."
+    },
+    {
+      "id": 92,
+      "text": "World Environment Day is celebrated on?",
+      "options": [
+        "June 5",
+        "July 11",
+        "August 9",
+        "September 16"
+      ],
+      "answerIndex": 0,
+      "explanation": "World Environment Day is celebrated on June 5 annually to raise environmental awareness."
+    },
+    {
+      "id": 93,
+      "text": "International Yoga Day is observed on?",
+      "options": [
+        "June 15",
+        "June 21",
+        "July 1",
+        "July 15"
+      ],
+      "answerIndex": 1,
+      "explanation": "International Yoga Day is observed on June 21, proposed by India at UN in 2014."
+    },
+    {
+      "id": 94,
+      "text": "World Health Day is celebrated on?",
+      "options": [
+        "April 7",
+        "May 17",
+        "June 14",
+        "July 28"
+      ],
+      "answerIndex": 0,
+      "explanation": "World Health Day is celebrated on April 7, marking the founding of WHO."
+    },
+    {
+      "id": 95,
+      "text": "International Literacy Day is observed on?",
+      "options": [
+        "September 8",
+        "October 5",
+        "November 14",
+        "December 10"
+      ],
+      "answerIndex": 0,
+      "explanation": "International Literacy Day is observed on September 8 to promote literacy worldwide."
+    },
+    {
+      "id": 96,
+      "text": "National Science Day in India is celebrated on?",
+      "options": [
+        "February 28",
+        "March 14",
+        "April 18",
+        "May 11"
+      ],
+      "answerIndex": 0,
+      "explanation": "National Science Day is celebrated on February 28 to commemorate C.V. Raman's discovery."
+    },
+    {
+      "id": 97,
+      "text": "World Telecommunication Day is observed on?",
+      "options": [
+        "May 17",
+        "June 23",
+        "July 11",
+        "August 19"
+      ],
+      "answerIndex": 0,
+      "explanation": "World Telecommunication Day is observed on May 17, established by ITU."
+    },
+    {
+      "id": 98,
+      "text": "National Technology Day in India is celebrated on?",
+      "options": [
+        "May 11",
+        "June 18",
+        "July 15",
+        "August 20"
+      ],
+      "answerIndex": 0,
+      "explanation": "National Technology Day is celebrated on May 11 to commemorate Pokhran nuclear tests."
+    },
+    {
+      "id": 99,
+      "text": "World AIDS Day is observed on?",
+      "options": [
+        "November 14",
+        "December 1",
+        "December 10",
+        "December 25"
+      ],
+      "answerIndex": 1,
+      "explanation": "World AIDS Day is observed on December 1 to raise awareness about HIV/AIDS."
+    },
+    {
+      "id": 100,
+      "text": "International Human Rights Day is celebrated on?",
+      "options": [
+        "December 1",
+        "December 10",
+        "December 25",
+        "January 1"
+      ],
+      "answerIndex": 1,
+      "explanation": "International Human Rights Day is celebrated on December 10, marking the adoption of UDHR."
+    },
+    {
+      "id": 101,
+      "text": "National Voters' Day in India is observed on?",
+      "options": [
+        "January 25",
+        "February 15",
+        "March 23",
+        "April 19"
+      ],
+      "answerIndex": 0,
+      "explanation": "National Voters' Day is observed on January 25, marking the foundation day of Election Commission."
+    },
+    {
+      "id": 102,
+      "text": "World Food Day is celebrated on?",
+      "options": [
+        "October 16",
+        "November 20",
+        "September 27",
+        "August 14"
+      ],
+      "answerIndex": 0,
+      "explanation": "World Food Day is celebrated on October 16, marking the founding of FAO."
+    },
+    {
+      "id": 103,
+      "text": "National Sports Day in India is celebrated on?",
+      "options": [
+        "August 29",
+        "September 17",
+        "October 2",
+        "November 14"
+      ],
+      "answerIndex": 0,
+      "explanation": "National Sports Day is celebrated on August 29, the birth anniversary of Major Dhyan Chand."
+    },
+    {
+      "id": 104,
+      "text": "World Teacher's Day is observed on?",
+      "options": [
+        "September 5",
+        "October 5",
+        "November 5",
+        "December 5"
+      ],
+      "answerIndex": 1,
+      "explanation": "World Teacher's Day is observed on October 5 to appreciate teachers' contributions."
+    },
+    {
+      "id": 105,
+      "text": "International Day of Peace is observed on?",
+      "options": [
+        "September 21",
+        "October 24",
+        "November 11",
+        "December 7"
+      ],
+      "answerIndex": 0,
+      "explanation": "International Day of Peace is observed on September 21 to promote peace worldwide."
+    }
+  ],
+  "questions8": [
+    {
+      "id": 106,
+      "text": "The Harappan site Dholavira is located in which state?",
+      "options": [
+        "Rajasthan",
+        "Gujarat",
+        "Punjab",
+        "Haryana"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dholavira, one of the largest Harappan sites, is located in Gujarat's Kutch district."
+    },
+    {
+      "id": 107,
+      "text": "Which Gupta ruler is known as 'Indian Napoleon'?",
+      "options": [
+        "Chandragupta I",
+        "Samudragupta",
+        "Chandragupta II",
+        "Skandagupta"
+      ],
+      "answerIndex": 1,
+      "explanation": "Samudragupta is called 'Indian Napoleon' due to his military conquests and territorial expansion."
+    },
+    {
+      "id": 108,
+      "text": "The first Buddhist Council was held at?",
+      "options": [
+        "Rajgriha",
+        "Vaishali",
+        "Pataliputra",
+        "Kashmir"
+      ],
+      "answerIndex": 0,
+      "explanation": "The first Buddhist Council was held at Rajgriha (modern Rajgir) immediately after Buddha's death."
+    },
+    {
+      "id": 109,
+      "text": "Who founded the Mauryan Empire?",
+      "options": [
+        "Chandragupta Maurya",
+        "Bindusara",
+        "Ashoka",
+        "Bimbisara"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chandragupta Maurya founded the Mauryan Empire around 321 BCE with Chanakya's help."
+    },
+    {
+      "id": 110,
+      "text": "The capital of Chalukya dynasty was?",
+      "options": [
+        "Badami",
+        "Aihole",
+        "Pattadakal",
+        "Hampi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Badami (Vatapi) was the capital of the early Chalukya dynasty."
+    },
+    {
+      "id": 111,
+      "text": "Which Mughal emperor built the Red Fort?",
+      "options": [
+        "Akbar",
+        "Jahangir",
+        "Shah Jahan",
+        "Aurangzeb"
+      ],
+      "answerIndex": 2,
+      "explanation": "Shah Jahan built the Red Fort (Lal Qila) in Delhi as his fortified palace."
+    },
+    {
+      "id": 112,
+      "text": "The Battle of Plassey was fought in?",
+      "options": [
+        "1757",
+        "1764",
+        "1799",
+        "1857"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Battle of Plassey was fought on June 23, 1757, establishing British dominance in Bengal."
+    },
+    {
+      "id": 113,
+      "text": "Who was the last Mughal emperor?",
+      "options": [
+        "Aurangzeb",
+        "Shah Alam II",
+        "Bahadur Shah Zafar",
+        "Akbar Shah II"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bahadur Shah Zafar was the last Mughal emperor, exiled after the 1857 revolt."
+    },
+    {
+      "id": 114,
+      "text": "The Quit India Movement was launched in?",
+      "options": [
+        "1940",
+        "1942",
+        "1944",
+        "1946"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Quit India Movement was launched on August 8, 1942, demanding immediate independence."
+    },
+    {
+      "id": 115,
+      "text": "Who founded the Indian National Congress?",
+      "options": [
+        "A.O. Hume",
+        "Dadabhai Naoroji",
+        "W.C. Bonnerjee",
+        "Surendranath Banerjee"
+      ],
+      "answerIndex": 0,
+      "explanation": "Allan Octavian Hume founded the Indian National Congress in 1885."
+    },
+    {
+      "id": 116,
+      "text": "The Sepoy Mutiny started from which place?",
+      "options": [
+        "Delhi",
+        "Meerut",
+        "Kanpur",
+        "Lucknow"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Sepoy Mutiny of 1857 started from Meerut on May 10, 1857."
+    },
+    {
+      "id": 117,
+      "text": "Who was known as the 'Grand Old Man of India'?",
+      "options": [
+        "Bal Gangadhar Tilak",
+        "Dadabhai Naoroji",
+        "Gopal Krishna Gokhale",
+        "Lala Lajpat Rai"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dadabhai Naoroji was known as the 'Grand Old Man of India' for his contribution to the freedom struggle."
+    },
+    {
+      "id": 118,
+      "text": "The Partition of Bengal took place in?",
+      "options": [
+        "1905",
+        "1911",
+        "1919",
+        "1947"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Partition of Bengal was announced on July 19, 1905, by Lord Curzon."
+    },
+    {
+      "id": 119,
+      "text": "Who wrote 'Poverty and Un-British Rule in India'?",
+      "options": [
+        "Dadabhai Naoroji",
+        "R.C. Dutt",
+        "Mahadev Govind Ranade",
+        "Gopal Krishna Gokhale"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dadabhai Naoroji wrote 'Poverty and Un-British Rule in India', exposing economic exploitation."
+    },
+    {
+      "id": 120,
+      "text": "The Khilafat Movement was started in which year?",
+      "options": [
+        "1919",
+        "1920",
+        "1921",
+        "1922"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Khilafat Movement was started in 1919 to protest against the treatment of Ottoman Caliph."
+    },
+    {
+      "id": 121,
+      "text": "Who was the first Governor-General of independent India?",
+      "options": [
+        "Lord Mountbatten",
+        "C. Rajagopalachari",
+        "Lord Wavell",
+        "Lord Linlithgow"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lord Mountbatten was the first Governor-General of independent India (August 1947 - June 1948)."
+    },
+    {
+      "id": 122,
+      "text": "The Indus Valley Civilization flourished during?",
+      "options": [
+        "3000-2000 BCE",
+        "2600-1900 BCE",
+        "2000-1500 BCE",
+        "1500-1000 BCE"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Indus Valley Civilization flourished from approximately 2600 to 1900 BCE."
+    },
+    {
+      "id": 123,
+      "text": "Which ruler built the Sanchi Stupa?",
+      "options": [
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Kanishka",
+        "Harsha"
+      ],
+      "answerIndex": 1,
+      "explanation": "Emperor Ashoka built the Great Stupa at Sanchi in the 3rd century BCE."
+    },
+    {
+      "id": 124,
+      "text": "The Ajanta Caves belong to which period?",
+      "options": [
+        "Mauryan",
+        "Gupta",
+        "Buddhist",
+        "Both Mauryan and Gupta"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ajanta Caves were built in two phases: Mauryan period (2nd century BCE) and Gupta period (5th-6th century CE)."
+    },
+    {
+      "id": 125,
+      "text": "Who established the Slave Dynasty?",
+      "options": [
+        "Qutb-ud-din Aibak",
+        "Iltutmish",
+        "Balban",
+        "Alauddin Khalji"
+      ],
+      "answerIndex": 0,
+      "explanation": "Qutb-ud-din Aibak established the Slave Dynasty (Delhi Sultanate) in 1206 CE."
+    }
+  ],
+  "questions9": [
+    {
+      "id": 126,
+      "text": "Which river is known as the 'Sorrow of Bihar'?",
+      "options": [
+        "Ganga",
+        "Kosi",
+        "Gandak",
+        "Bagmati"
+      ],
+      "answerIndex": 1,
+      "explanation": "River Kosi is called 'Sorrow of Bihar' due to frequent floods and course changes."
+    },
+    {
+      "id": 127,
+      "text": "The highest peak in India is?",
+      "options": [
+        "K2",
+        "Kanchenjunga",
+        "Nanda Devi",
+        "Mount Everest"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kanchenjunga (8,586m) is the highest peak entirely within India. K2 is partially in Pakistan."
+    },
+    {
+      "id": 128,
+      "text": "Which state has the longest coastline in India?",
+      "options": [
+        "Maharashtra",
+        "Tamil Nadu",
+        "Gujarat",
+        "Andhra Pradesh"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gujarat has the longest coastline in India (1,214.7 km), followed by Andhra Pradesh."
+    },
+    {
+      "id": 129,
+      "text": "The Tropic of Cancer does NOT pass through which state?",
+      "options": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Odisha",
+        "Tripura"
+      ],
+      "answerIndex": 2,
+      "explanation": "Tropic of Cancer passes through 8 states but not Odisha. It passes through Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, WB, Tripura, and Mizoram."
+    },
+    {
+      "id": 130,
+      "text": "Which is the largest freshwater lake in India?",
+      "options": [
+        "Dal Lake",
+        "Wular Lake",
+        "Chilika Lake",
+        "Loktak Lake"
+      ],
+      "answerIndex": 1,
+      "explanation": "Wular Lake in Jammu & Kashmir is the largest freshwater lake in India."
+    },
+    {
+      "id": 131,
+      "text": "The Western Ghats are known as what in Karnataka?",
+      "options": [
+        "Nilgiri Hills",
+        "Sahyadri",
+        "Malnad",
+        "Anamalai"
+      ],
+      "answerIndex": 2,
+      "explanation": "In Karnataka, the Western Ghats are known as Malnad (literally meaning 'hill country')."
+    },
+    {
+      "id": 132,
+      "text": "Which river forms the famous Jog Falls?",
+      "options": [
+        "Kaveri",
+        "Sharavathi",
+        "Tungabhadra",
+        "Krishna"
+      ],
+      "answerIndex": 1,
+      "explanation": "River Sharavathi forms the famous Jog Falls in Karnataka, the second-highest waterfall in India."
+    },
+    {
+      "id": 133,
+      "text": "The Deccan Plateau is primarily composed of?",
+      "options": [
+        "Granite",
+        "Basalt",
+        "Sandstone",
+        "Limestone"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Deccan Plateau is primarily composed of basalt rock formed by volcanic activity."
+    },
+    {
+      "id": 134,
+      "text": "Which mountain range separates India from Myanmar?",
+      "options": [
+        "Arakan Yoma",
+        "Patkai Hills",
+        "Lushai Hills",
+        "All of these"
+      ],
+      "answerIndex": 3,
+      "explanation": "Arakan Yoma, Patkai Hills, and Lushai Hills together form the eastern boundary separating India from Myanmar."
+    },
+    {
+      "id": 135,
+      "text": "The largest delta in the world is formed by which rivers?",
+      "options": [
+        "Ganga-Brahmaputra",
+        "Nile",
+        "Mississippi",
+        "Amazon"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Sundarbans delta formed by Ganga-Brahmaputra is the largest delta in the world."
+    },
+    {
+      "id": 136,
+      "text": "Which soil is most suitable for cotton cultivation?",
+      "options": [
+        "Alluvial soil",
+        "Red soil",
+        "Black soil",
+        "Laterite soil"
+      ],
+      "answerIndex": 2,
+      "explanation": "Black soil (regur soil) is most suitable for cotton cultivation due to its moisture retention capacity."
+    },
+    {
+      "id": 137,
+      "text": "The Nilgiri Hills are located at the junction of which states?",
+      "options": [
+        "Tamil Nadu, Kerala, Karnataka",
+        "Tamil Nadu, Andhra Pradesh, Karnataka",
+        "Kerala, Karnataka, Andhra Pradesh",
+        "Tamil Nadu, Kerala, Andhra Pradesh"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Nilgiri Hills are located at the junction of Tamil Nadu, Kerala, and Karnataka."
+    },
+    {
+      "id": 138,
+      "text": "Which pass connects Himachal Pradesh with Tibet?",
+      "options": [
+        "Rohtang Pass",
+        "Shipki La",
+        "Baralacha Pass",
+        "Kunzum Pass"
+      ],
+      "answerIndex": 1,
+      "explanation": "Shipki La pass connects Himachal Pradesh with Tibet through the Sutlej river valley."
+    },
+    {
+      "id": 139,
+      "text": "The southernmost point of India is?",
+      "options": [
+        "Kanyakumari",
+        "Indira Point",
+        "Point Calimere",
+        "Dhanushkodi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indira Point in Great Nicobar Island is the southernmost point of India."
+    },
+    {
+      "id": 140,
+      "text": "Which city is known as the 'Silicon Valley of India'?",
+      "options": [
+        "Hyderabad",
+        "Pune",
+        "Bengaluru",
+        "Chennai"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bengaluru is known as the 'Silicon Valley of India' due to its IT industry concentration."
+    }
+  ],
+  "questions10": [
+    {
+      "id": 141,
+      "text": "How many fundamental rights are guaranteed by Indian Constitution?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answerIndex": 0,
+      "explanation": "Indian Constitution guarantees 6 fundamental rights: Right to Equality, Freedom, against Exploitation, Freedom of Religion, Cultural and Educational Rights, and Constitutional Remedies."
+    },
+    {
+      "id": 142,
+      "text": "Which article deals with Right to Constitutional Remedies?",
+      "options": [
+        "Article 30",
+        "Article 31",
+        "Article 32",
+        "Article 33"
+      ],
+      "answerIndex": 2,
+      "explanation": "Article 32 deals with Right to Constitutional Remedies, called the 'heart and soul' of the Constitution by Dr. Ambedkar."
+    },
+    {
+      "id": 143,
+      "text": "The President of India is elected by?",
+      "options": [
+        "Direct election",
+        "Lok Sabha",
+        "Electoral College",
+        "Rajya Sabha"
+      ],
+      "answerIndex": 2,
+      "explanation": "The President is elected by an Electoral College consisting of elected members of both houses of Parliament and state legislatures."
+    },
+    {
+      "id": 144,
+      "text": "The minimum age to become President of India is?",
+      "options": [
+        "30 years",
+        "35 years",
+        "40 years",
+        "45 years"
+      ],
+      "answerIndex": 1,
+      "explanation": "The minimum age to become President of India is 35 years as per Article 58."
+    },
+    {
+      "id": 145,
+      "text": "Who appoints the Chief Justice of India?",
+      "options": [
+        "Prime Minister",
+        "President",
+        "Lok Sabha Speaker",
+        "Chief Justice of Supreme Court"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Chief Justice of India is appointed by the President after consultation with judges of Supreme Court and High Courts."
+    },
+    {
+      "id": 146,
+      "text": "The Rajya Sabha can have maximum how many members?",
+      "options": [
+        "238",
+        "245",
+        "250",
+        "255"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rajya Sabha can have maximum 250 members - 238 elected from states/UTs and 12 nominated by President."
+    },
+    {
+      "id": 147,
+      "text": "Which amendment is known as 'Mini Constitution'?",
+      "options": [
+        "42nd Amendment",
+        "44th Amendment",
+        "52nd Amendment",
+        "73rd Amendment"
+      ],
+      "answerIndex": 0,
+      "explanation": "42nd Amendment (1976) is called 'Mini Constitution' due to extensive changes made to the Constitution."
+    },
+    {
+      "id": 148,
+      "text": "The concept of Judicial Review is borrowed from which country?",
+      "options": [
+        "Britain",
+        "USA",
+        "Canada",
+        "Australia"
+      ],
+      "answerIndex": 1,
+      "explanation": "The concept of Judicial Review is borrowed from the USA, allowing courts to review government actions."
+    },
+    {
+      "id": 149,
+      "text": "Which house is known as the House of Elders?",
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Vidhan Sabha",
+        "Vidhan Parishad"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rajya Sabha is known as the House of Elders or Upper House of Parliament."
+    },
+    {
+      "id": 150,
+      "text": "The Finance Commission is constituted every how many years?",
+      "options": [
+        "3 years",
+        "4 years",
+        "5 years",
+        "6 years"
+      ],
+      "answerIndex": 2,
+      "explanation": "The Finance Commission is constituted every 5 years to recommend distribution of taxes between Centre and states."
+    },
+    {
+      "id": 151,
+      "text": "Which article provides for establishment of Finance Commission?",
+      "options": [
+        "Article 275",
+        "Article 280",
+        "Article 285",
+        "Article 290"
+      ],
+      "answerIndex": 1,
+      "explanation": "Article 280 provides for the establishment of Finance Commission every 5 years."
+    },
+    {
+      "id": 152,
+      "text": "The Governor of a state is appointed by?",
+      "options": [
+        "Chief Minister",
+        "President",
+        "Prime Minister",
+        "State Legislature"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Governor of a state is appointed by the President for a term of 5 years."
+    },
+    {
+      "id": 153,
+      "text": "How many schedules are there in Indian Constitution?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answerIndex": 2,
+      "explanation": "Indian Constitution has 12 schedules covering various aspects like states, languages, forms of oaths, etc."
+    },
+    {
+      "id": 154,
+      "text": "Which part of Constitution deals with Fundamental Rights?",
+      "options": [
+        "Part II",
+        "Part III",
+        "Part IV",
+        "Part V"
+      ],
+      "answerIndex": 1,
+      "explanation": "Part III (Articles 12-35) of the Constitution deals with Fundamental Rights."
+    },
+    {
+      "id": 155,
+      "text": "The idea of Concurrent List is borrowed from which country?",
+      "options": [
+        "USA",
+        "Canada",
+        "Britain",
+        "Australia"
+      ],
+      "answerIndex": 3,
+      "explanation": "The idea of Concurrent List in Indian Constitution is borrowed from Australia."
+    },
+    {
+      "id": 156,
+      "text": "Who has the power to dissolve Lok Sabha?",
+      "options": [
+        "Prime Minister",
+        "President",
+        "Speaker",
+        "Supreme Court"
+      ],
+      "answerIndex": 1,
+      "explanation": "The President has the power to dissolve Lok Sabha on the advice of Prime Minister."
+    },
+    {
+      "id": 157,
+      "text": "The Speaker of Lok Sabha is elected by?",
+      "options": [
+        "President",
+        "Prime Minister",
+        "Members of Lok Sabha",
+        "Electoral College"
+      ],
+      "answerIndex": 2,
+      "explanation": "The Speaker of Lok Sabha is elected by the members of Lok Sabha from among themselves."
+    },
+    {
+      "id": 158,
+      "text": "Which article deals with amendment procedure?",
+      "options": [
+        "Article 356",
+        "Article 368",
+        "Article 370",
+        "Article 372"
+      ],
+      "answerIndex": 1,
+      "explanation": "Article 368 deals with the procedure for amendment of the Constitution."
+    },
+    {
+      "id": 159,
+      "text": "Money Bill can be introduced only in?",
+      "options": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Both houses",
+        "Any house"
+      ],
+      "answerIndex": 0,
+      "explanation": "Money Bill can be introduced only in Lok Sabha as per Article 110."
+    },
+    {
+      "id": 160,
+      "text": "The Chief Election Commissioner can be removed by?",
+      "options": [
+        "President",
+        "Prime Minister",
+        "Parliament",
+        "Supreme Court"
+      ],
+      "answerIndex": 2,
+      "explanation": "The Chief Election Commissioner can be removed only by Parliament through impeachment process like a Supreme Court judge."
+    }
+  ],
+  "questions11": [
+    {
+      "id": 161,
+      "text": "What does GDP stand for?",
+      "options": [
+        "Gross Domestic Product",
+        "General Development Program",
+        "Global Development Plan",
+        "Gross Development Product"
+      ],
+      "answerIndex": 0,
+      "explanation": "GDP stands for Gross Domestic Product, measuring the total value of goods and services produced in a country."
+    },
+    {
+      "id": 162,
+      "text": "The current GST structure in India has how many tax slabs?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answerIndex": 2,
+      "explanation": "India's GST has 5 tax slabs: 0%, 5%, 12%, 18%, and 28% for different goods and services."
+    },
+    {
+      "id": 163,
+      "text": "Which committee recommended Goods and Services Tax (GST)?",
+      "options": [
+        "Kelkar Committee",
+        "Chelliah Committee",
+        "Vijay Kelkar Committee",
+        "Raja Chelliah Committee"
+      ],
+      "answerIndex": 3,
+      "explanation": "Raja Chelliah Committee (1993) first recommended GST implementation in India."
+    },
+    {
+      "id": 164,
+      "text": "The current fiscal year in India runs from?",
+      "options": [
+        "January to December",
+        "April to March",
+        "July to June",
+        "October to September"
+      ],
+      "answerIndex": 1,
+      "explanation": "India's fiscal year runs from April 1 to March 31 of the following year."
+    },
+    {
+      "id": 165,
+      "text": "What is the full form of SEBI?",
+      "options": [
+        "Securities Exchange Board of India",
+        "Securities and Exchange Board of India",
+        "Stock Exchange Board of India",
+        "Stock and Exchange Board of India"
+      ],
+      "answerIndex": 1,
+      "explanation": "SEBI stands for Securities and Exchange Board of India, the stock market regulator."
+    },
+    {
+      "id": 166,
+      "text": "The Monetary Policy Committee (MPC) has how many members?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answerIndex": 1,
+      "explanation": "MPC has 6 members: 3 from RBI (including Governor as Chairman) and 3 external members appointed by Government."
+    },
+    {
+      "id": 167,
+      "text": "What is inflation targeting in monetary policy?",
+      "options": [
+        "Controlling money supply",
+        "Maintaining specific inflation rate",
+        "Increasing economic growth",
+        "Reducing unemployment"
+      ],
+      "answerIndex": 1,
+      "explanation": "Inflation targeting means maintaining inflation within a specific range, currently 4% (+/-2%) in India."
+    },
+    {
+      "id": 168,
+      "text": "Which index measures industrial production in India?",
+      "options": [
+        "WPI",
+        "CPI",
+        "IIP",
+        "PMI"
+      ],
+      "answerIndex": 2,
+      "explanation": "IIP (Index of Industrial Production) measures the growth of industrial sector in India."
+    },
+    {
+      "id": 169,
+      "text": "The term 'Base Rate' in banking refers to?",
+      "options": [
+        "Interest rate on deposits",
+        "Minimum lending rate",
+        "Repo rate",
+        "Bank rate"
+      ],
+      "answerIndex": 1,
+      "explanation": "Base Rate is the minimum rate below which banks cannot lend (replaced by MCLR in 2016)."
+    },
+    {
+      "id": 170,
+      "text": "MCLR stands for?",
+      "options": [
+        "Marginal Cost of Funds based Lending Rate",
+        "Minimum Cost of Lending Rate",
+        "Maximum Cost Lending Rate",
+        "Marginal Credit Lending Rate"
+      ],
+      "answerIndex": 0,
+      "explanation": "MCLR (Marginal Cost of Funds based Lending Rate) replaced Base Rate in 2016 for better transmission of policy rates."
+    },
+    {
+      "id": 171,
+      "text": "What is a 'Bull Market'?",
+      "options": [
+        "Market with falling prices",
+        "Market with rising prices",
+        "Stable market",
+        "Volatile market"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bull Market refers to a stock market with rising prices and optimistic investor sentiment."
+    },
+    {
+      "id": 172,
+      "text": "The term 'Fiscal Deficit' means?",
+      "options": [
+        "Excess of income over expenditure",
+        "Excess of expenditure over income",
+        "Total government debt",
+        "Revenue deficit"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fiscal Deficit is the excess of total government expenditure over total government receipts."
+    },
+    {
+      "id": 173,
+      "text": "What is 'Quantitative Easing'?",
+      "options": [
+        "Reducing money supply",
+        "Increasing money supply by central bank",
+        "Controlling inflation",
+        "Reducing fiscal deficit"
+      ],
+      "answerIndex": 1,
+      "explanation": "Quantitative Easing is a monetary policy where central bank increases money supply by buying government securities."
+    },
+    {
+      "id": 174,
+      "text": "The Laffer Curve shows relationship between?",
+      "options": [
+        "Tax rates and tax revenue",
+        "Inflation and unemployment",
+        "Growth and development",
+        "Supply and demand"
+      ],
+      "answerIndex": 0,
+      "explanation": "Laffer Curve illustrates the relationship between tax rates and tax revenue collected by government."
+    },
+    {
+      "id": 175,
+      "text": "What does 'Stagflation' mean?",
+      "options": [
+        "High inflation with high growth",
+        "Low inflation with low growth",
+        "High inflation with low growth",
+        "Deflation with recession"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stagflation is a situation of high inflation combined with high unemployment and slow economic growth."
+    }
+  ],
+  "questions12": [
+    {
+      "id": 176,
+      "text": "What is the chemical symbol for Gold?",
+      "options": [
+        "Go",
+        "Gd",
+        "Au",
+        "Ag"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gold's chemical symbol is Au, derived from the Latin word 'aurum'."
+    },
+    {
+      "id": 177,
+      "text": "Which gas is used in electric bulbs?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Argon",
+        "Carbon dioxide"
+      ],
+      "answerIndex": 2,
+      "explanation": "Argon gas is used in electric bulbs to prevent oxidation of the tungsten filament."
+    },
+    {
+      "id": 178,
+      "text": "The unit of electric current is?",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ampere is the SI unit of electric current, named after André-Marie Ampère."
+    },
+    {
+      "id": 179,
+      "text": "Which vitamin is produced by skin when exposed to sunlight?",
+      "options": [
+        "Vitamin A",
+        "Vitamin B",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "answerIndex": 3,
+      "explanation": "Vitamin D is synthesized by skin when exposed to UVB radiation from sunlight."
+    },
+    {
+      "id": 180,
+      "text": "What is the hardest natural substance?",
+      "options": [
+        "Iron",
+        "Gold",
+        "Diamond",
+        "Quartz"
+      ],
+      "answerIndex": 2,
+      "explanation": "Diamond is the hardest natural substance with a hardness of 10 on Mohs scale."
+    },
+    {
+      "id": 181,
+      "text": "The process of converting sugar into alcohol is called?",
+      "options": [
+        "Oxidation",
+        "Fermentation",
+        "Distillation",
+        "Crystallization"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fermentation is the process where microorganisms convert sugar into alcohol and carbon dioxide."
+    },
+    {
+      "id": 182,
+      "text": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Earth",
+        "Mars"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mercury is the closest planet to the Sun in our solar system."
+    },
+    {
+      "id": 183,
+      "text": "What is the main component of natural gas?",
+      "options": [
+        "Ethane",
+        "Propane",
+        "Methane",
+        "Butane"
+      ],
+      "answerIndex": 2,
+      "explanation": "Methane (CH4) is the main component of natural gas, typically comprising 70-90%."
+    },
+    {
+      "id": 184,
+      "text": "Which blood group is known as universal donor?",
+      "options": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "answerIndex": 3,
+      "explanation": "O negative blood group is the universal donor as it can be given to people with any blood type."
+    },
+    {
+      "id": 185,
+      "text": "The speed of light in vacuum is approximately?",
+      "options": [
+        "3 × 10⁸ m/s",
+        "3 × 10⁶ m/s",
+        "3 × 10¹⁰ m/s",
+        "3 × 10⁴ m/s"
+      ],
+      "answerIndex": 0,
+      "explanation": "The speed of light in vacuum is approximately 3 × 10⁸ meters per second."
+    },
+    {
+      "id": 186,
+      "text": "Which gas is known as 'dry ice' in solid form?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answerIndex": 2,
+      "explanation": "Solid carbon dioxide is known as dry ice because it sublimates directly to gas without becoming liquid."
+    },
+    {
+      "id": 187,
+      "text": "The SI unit of force is?",
+      "options": [
+        "Dyne",
+        "Newton",
+        "Joule",
+        "Pascal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Newton is the SI unit of force, named after Sir Isaac Newton."
+    },
+    {
+      "id": 188,
+      "text": "Which organ produces insulin in human body?",
+      "options": [
+        "Liver",
+        "Kidney",
+        "Pancreas",
+        "Thyroid"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pancreas produces insulin, a hormone that regulates blood sugar levels."
+    },
+    {
+      "id": 189,
+      "text": "What is the chemical formula of water?",
+      "options": [
+        "HO",
+        "H2O",
+        "H3O",
+        "H2O2"
+      ],
+      "answerIndex": 1,
+      "explanation": "Water has the chemical formula H2O, consisting of two hydrogen atoms and one oxygen atom."
+    },
+    {
+      "id": 190,
+      "text": "Which metal is liquid at room temperature?",
+      "options": [
+        "Lead",
+        "Mercury",
+        "Tin",
+        "Zinc"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mercury is the only metal that is liquid at room temperature."
+    }
+  ],
+  "questions13": [
+    {
+      "id": 191,
+      "text": "What does CPU stand for?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Processing Unit",
+        "Central Program Unit",
+        "Computer Program Unit"
+      ],
+      "answerIndex": 0,
+      "explanation": "CPU stands for Central Processing Unit, the brain of the computer that executes instructions."
+    },
+    {
+      "id": 192,
+      "text": "Which of the following is an input device?",
+      "options": [
+        "Monitor",
+        "Printer",
+        "Keyboard",
+        "Speaker"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keyboard is an input device used to enter data and commands into the computer."
+    },
+    {
+      "id": 193,
+      "text": "What does RAM stand for?",
+      "options": [
+        "Read Access Memory",
+        "Random Access Memory",
+        "Rapid Access Memory",
+        "Real Access Memory"
+      ],
+      "answerIndex": 1,
+      "explanation": "RAM stands for Random Access Memory, which stores data temporarily while computer is running."
+    },
+    {
+      "id": 194,
+      "text": "Which company developed the Windows operating system?",
+      "options": [
+        "Apple",
+        "Google",
+        "Microsoft",
+        "IBM"
+      ],
+      "answerIndex": 2,
+      "explanation": "Microsoft developed the Windows operating system, first released in 1985."
+    },
+    {
+      "id": 195,
+      "text": "What is the binary equivalent of decimal number 10?",
+      "options": [
+        "1010",
+        "1100",
+        "1001",
+        "1101"
+      ],
+      "answerIndex": 0,
+      "explanation": "Decimal 10 in binary is 1010 (8+2=10)."
+    },
+    {
+      "id": 196,
+      "text": "Which protocol is used for sending emails?",
+      "options": [
+        "HTTP",
+        "FTP",
+        "SMTP",
+        "TCP"
+      ],
+      "answerIndex": 2,
+      "explanation": "SMTP (Simple Mail Transfer Protocol) is used for sending emails over the internet."
+    },
+    {
+      "id": 197,
+      "text": "What does URL stand for?",
+      "options": [
+        "Universal Resource Locator",
+        "Uniform Resource Locator",
+        "Universal Reference Locator",
+        "Uniform Reference Locator"
+      ],
+      "answerIndex": 1,
+      "explanation": "URL stands for Uniform Resource Locator, the address of a resource on the internet."
+    },
+    {
+      "id": 198,
+      "text": "Which storage device has the largest capacity typically?",
+      "options": [
+        "Floppy Disk",
+        "CD-ROM",
+        "DVD",
+        "Hard Disk"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hard Disk typically has the largest storage capacity among these options."
+    },
+    {
+      "id": 199,
+      "text": "What is the full form of HTML?",
+      "options": [
+        "High Text Markup Language",
+        "Hypertext Markup Language",
+        "Home Tool Markup Language",
+        "Hyperlink Text Markup Language"
+      ],
+      "answerIndex": 1,
+      "explanation": "HTML stands for Hypertext Markup Language, used to create web pages."
+    },
+    {
+      "id": 200,
+      "text": "Which key combination is used to copy text in Windows?",
+      "options": [
+        "Ctrl+C",
+        "Ctrl+V",
+        "Ctrl+X",
+        "Ctrl+Z"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ctrl+C is the keyboard shortcut to copy selected text or objects in Windows."
+    },
+    {
+      "id": 201,
+      "text": "What does Wi-Fi stand for?",
+      "options": [
+        "Wireless Fidelity",
+        "Wide Fidelity",
+        "Wireless Frequency",
+        "Wide Frequency"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wi-Fi stands for Wireless Fidelity, a technology for wireless networking."
+    },
+    {
+      "id": 202,
+      "text": "Which programming language is known as the 'mother of all languages'?",
+      "options": [
+        "FORTRAN",
+        "COBOL",
+        "C",
+        "Assembly"
+      ],
+      "answerIndex": 2,
+      "explanation": "C programming language is often called the 'mother of all languages' due to its influence on other languages."
+    },
+    {
+      "id": 203,
+      "text": "What is the maximum length of a filename in Windows?",
+      "options": [
+        "255 characters",
+        "256 characters",
+        "260 characters",
+        "512 characters"
+      ],
+      "answerIndex": 0,
+      "explanation": "Windows allows filenames up to 255 characters in length."
+    },
+    {
+      "id": 204,
+      "text": "Which company manufactures the iPhone?",
+      "options": [
+        "Samsung",
+        "Google",
+        "Apple",
+        "Microsoft"
+      ],
+      "answerIndex": 2,
+      "explanation": "Apple Inc. manufactures the iPhone smartphone series."
+    },
+    {
+      "id": 205,
+      "text": "What does PDF stand for?",
+      "options": [
+        "Portable Document Format",
+        "Personal Document Format",
+        "Public Document Format",
+        "Private Document Format"
+      ],
+      "answerIndex": 0,
+      "explanation": "PDF stands for Portable Document Format, developed by Adobe Systems."
+    }
+  ],
+  "questions14": [
+    {
+      "id": 206,
+      "text": "What is the SI unit of energy?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Newton",
+        "Pascal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Joule is the SI unit of energy, named after James Prescott Joule."
+    },
+    {
+      "id": 207,
+      "text": "The phenomenon of splitting of white light into component colors is called?",
+      "options": [
+        "Reflection",
+        "Refraction",
+        "Dispersion",
+        "Diffraction"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dispersion is the phenomenon where white light splits into its component colors when passing through a prism."
+    },
+    {
+      "id": 208,
+      "text": "What is the acceleration due to gravity on Earth?",
+      "options": [
+        "9.8 m/s²",
+        "10 m/s²",
+        "9.6 m/s²",
+        "9.9 m/s²"
+      ],
+      "answerIndex": 0,
+      "explanation": "The acceleration due to gravity on Earth is approximately 9.8 m/s²."
+    },
+    {
+      "id": 209,
+      "text": "Which law states that 'action and reaction are equal and opposite'?",
+      "options": [
+        "First law of motion",
+        "Second law of motion",
+        "Third law of motion",
+        "Law of gravitation"
+      ],
+      "answerIndex": 2,
+      "explanation": "Newton's third law of motion states that for every action, there is an equal and opposite reaction."
+    },
+    {
+      "id": 210,
+      "text": "The unit of electric resistance is?",
+      "options": [
+        "Ampere",
+        "Volt",
+        "Ohm",
+        "Watt"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ohm is the SI unit of electrical resistance, named after Georg Ohm."
+    },
+    {
+      "id": 211,
+      "text": "What type of lens is used to correct myopia?",
+      "options": [
+        "Convex lens",
+        "Concave lens",
+        "Bifocal lens",
+        "Cylindrical lens"
+      ],
+      "answerIndex": 1,
+      "explanation": "Concave lens is used to correct myopia (short-sightedness) by diverging light rays."
+    },
+    {
+      "id": 212,
+      "text": "The principle of working of a rocket is based on?",
+      "options": [
+        "Bernoulli's principle",
+        "Archimedes' principle",
+        "Newton's third law",
+        "Pascal's law"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rockets work on Newton's third law of motion - gases expelled downward create upward thrust."
+    },
+    {
+      "id": 213,
+      "text": "What is the speed of sound in air at room temperature?",
+      "options": [
+        "330 m/s",
+        "340 m/s",
+        "350 m/s",
+        "360 m/s"
+      ],
+      "answerIndex": 1,
+      "explanation": "The speed of sound in air at room temperature (20°C) is approximately 340 m/s."
+    },
+    {
+      "id": 214,
+      "text": "Which particle has no electric charge?",
+      "options": [
+        "Proton",
+        "Electron",
+        "Neutron",
+        "Alpha particle"
+      ],
+      "answerIndex": 2,
+      "explanation": "Neutron has no electric charge; it is electrically neutral."
+    },
+    {
+      "id": 215,
+      "text": "The working principle of a transformer is based on?",
+      "options": [
+        "Self induction",
+        "Mutual induction",
+        "Electromagnetic induction",
+        "Electrostatic induction"
+      ],
+      "answerIndex": 1,
+      "explanation": "Transformer works on the principle of mutual induction between primary and secondary coils."
+    }
+  ],
+  "questions15": [
+    {
+      "id": 216,
+      "text": "What is the atomic number of Hydrogen?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hydrogen has atomic number 1, meaning it has one proton in its nucleus."
+    },
+    {
+      "id": 217,
+      "text": "Which gas is released when metals react with acids?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Nitrogen"
+      ],
+      "answerIndex": 2,
+      "explanation": "When metals react with acids, hydrogen gas is typically released."
+    },
+    {
+      "id": 218,
+      "text": "What is the chemical formula of common salt?",
+      "options": [
+        "NaCl",
+        "KCl",
+        "CaCl₂",
+        "MgCl₂"
+      ],
+      "answerIndex": 0,
+      "explanation": "Common salt has the chemical formula NaCl (Sodium Chloride)."
+    },
+    {
+      "id": 219,
+      "text": "Which acid is present in vinegar?",
+      "options": [
+        "Citric acid",
+        "Tartaric acid",
+        "Acetic acid",
+        "Lactic acid"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vinegar contains acetic acid (CH₃COOH), typically 3-9% by volume."
+    },
+    {
+      "id": 220,
+      "text": "What is the most abundant gas in Earth's atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Argon"
+      ],
+      "answerIndex": 2,
+      "explanation": "Nitrogen makes up about 78% of Earth's atmosphere, making it the most abundant gas."
+    },
+    {
+      "id": 221,
+      "text": "Which element has the chemical symbol 'Fe'?",
+      "options": [
+        "Fluorine",
+        "Iron",
+        "Lead",
+        "Francium"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fe is the chemical symbol for Iron, derived from the Latin word 'ferrum'."
+    },
+    {
+      "id": 222,
+      "text": "What is the pH value of pure water?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pure water has a pH of 7, which is neutral on the pH scale."
+    },
+    {
+      "id": 223,
+      "text": "Which gas is used for artificial ripening of fruits?",
+      "options": [
+        "Ethylene",
+        "Methane",
+        "Propane",
+        "Butane"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ethylene gas is used for artificial ripening of fruits as it's a natural plant hormone."
+    },
+    {
+      "id": 224,
+      "text": "What is the molecular formula of glucose?",
+      "options": [
+        "C₆H₁₂O₆",
+        "C₁₂H₂₂O₁₁",
+        "C₆H₁₀O₅",
+        "C₅H₁₀O₅"
+      ],
+      "answerIndex": 0,
+      "explanation": "Glucose has the molecular formula C₆H₁₂O₆."
+    },
+    {
+      "id": 225,
+      "text": "Which metal is used in galvanization?",
+      "options": [
+        "Copper",
+        "Zinc",
+        "Aluminum",
+        "Tin"
+      ],
+      "answerIndex": 1,
+      "explanation": "Zinc is used in galvanization to protect iron and steel from corrosion."
+    }
+  ],
+  "questions16": [
+    {
+      "id": 226,
+      "text": "Which is the largest organ in human body?",
+      "options": [
+        "Liver",
+        "Brain",
+        "Skin",
+        "Lungs"
+      ],
+      "answerIndex": 2,
+      "explanation": "Skin is the largest organ in human body, covering the entire external surface."
+    },
+    {
+      "id": 227,
+      "text": "How many chambers are there in human heart?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2,
+      "explanation": "Human heart has 4 chambers: two atria (upper chambers) and two ventricles (lower chambers)."
+    },
+    {
+      "id": 228,
+      "text": "Which blood cells help in blood clotting?",
+      "options": [
+        "Red blood cells",
+        "White blood cells",
+        "Platelets",
+        "Plasma"
+      ],
+      "answerIndex": 2,
+      "explanation": "Platelets (thrombocytes) are responsible for blood clotting to prevent excessive bleeding."
+    },
+    {
+      "id": 229,
+      "text": "What is the powerhouse of the cell?",
+      "options": [
+        "Nucleus",
+        "Mitochondria",
+        "Ribosome",
+        "Golgi apparatus"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mitochondria is called the powerhouse of cell as it produces energy (ATP) for cellular activities."
+    },
+    {
+      "id": 230,
+      "text": "Which vitamin deficiency causes scurvy?",
+      "options": [
+        "Vitamin A",
+        "Vitamin B",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "answerIndex": 2,
+      "explanation": "Scurvy is caused by deficiency of Vitamin C (ascorbic acid)."
+    },
+    {
+      "id": 231,
+      "text": "What is the normal body temperature of humans?",
+      "options": [
+        "96.8°F",
+        "97.8°F",
+        "98.6°F",
+        "99.6°F"
+      ],
+      "answerIndex": 2,
+      "explanation": "Normal human body temperature is 98.6°F (37°C)."
+    },
+    {
+      "id": 232,
+      "text": "Which gland is known as master gland?",
+      "options": [
+        "Thyroid",
+        "Adrenal",
+        "Pituitary",
+        "Pancreas"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pituitary gland is called master gland as it controls other endocrine glands."
+    },
+    {
+      "id": 233,
+      "text": "What is the scientific name of human beings?",
+      "options": [
+        "Homo erectus",
+        "Homo sapiens",
+        "Homo habilis",
+        "Homo neanderthalensis"
+      ],
+      "answerIndex": 1,
+      "explanation": "The scientific name for human beings is Homo sapiens sapiens."
+    },
+    {
+      "id": 234,
+      "text": "Which organ purifies blood in human body?",
+      "options": [
+        "Heart",
+        "Lungs",
+        "Liver",
+        "Kidneys"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kidneys filter and purify blood by removing waste products and excess water."
+    },
+    {
+      "id": 235,
+      "text": "How many bones are there in adult human body?",
+      "options": [
+        "204",
+        "206",
+        "208",
+        "210"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adult human body has 206 bones (babies are born with about 270 bones)."
+    }
+  ]
+}

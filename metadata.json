@@ -1,0 +1,23 @@
+{
+	"exams": {
+		"IB ACIO": {
+			"title": "IB ACIO Tier-1",
+            "subjectQuestions": 859,
+			"subjects": {
+				"Reasoning": { "file": "IB ACIO/IB_ACIO_Reasoning_Logical_Aptitude_4040_Questions.json", "count": 155 },
+				"English Language": { "file": "IB ACIO/IB_ACIO_English_Language_1200_Questions.json", "count": 142 },
+				"Numerical Aptitude": { "file": "IB ACIO/IB_ACIO_Numerical_Aptitude_4040_Questions.json", "count": 160 },
+				"General Studies": { "file": "IB ACIO/IB_ACIO_General_Studies_4040_Questions.json", "count": 235 },
+				"Current Affairs": { "file": "IB ACIO/IB_ACIO_Current_Affairs_4040_Questions.json", "count": 187 }
+			}
+		},
+		"Basic": {
+			"title": "General / Basic",
+            "subjectQuestions": 120,
+			"subjects": {
+				"General Knowledge": { "file": "Basic/GKquestions.json", "count": 120 }
+			}
+		}
+	}
+}
+
