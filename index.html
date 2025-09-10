@@ -5,6 +5,10 @@
   <title>GK MCQ Quiz – IB ACIO Tier‑1 (40 Qs)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0e7afe" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -109,6 +113,17 @@
       <div id="data-warning" class="hint" hidden>
         Having trouble loading questions? If you opened this file directly (file://), please serve via a local server (e.g., VS Code Live Server, or run “python -m http.server” in this folder) and open http://localhost:8000/
       </div>
+
+      <div id="analytics-controls" class="card small" style="margin-top:16px;">
+        <h3 style="margin-top:0;font-size:1rem;">Performance Data</h3>
+        <div class="an-buttons" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+          <button type="button" id="export-analytics" class="btn">Export</button>
+          <button type="button" id="import-analytics" class="btn">Import</button>
+          <button type="button" id="reset-analytics" class="btn" style="background:#3a2a2a;border-color:#553d3d">Reset</button>
+          <input type="file" id="import-file" accept="application/json" style="display:none" />
+        </div>
+        <small id="analytics-meta" style="display:block;margin-top:8px;color:var(--muted);font-size:.7rem;">Tracks attempts, accuracy, streak, avg time (local only).</small>
+      </div>
     </section>
 
     <!-- Quiz Screen -->
@@ -158,9 +173,46 @@
   </main>
 
   <footer class="app-footer">
-    <small>Share to your friends 👨🏻‍🤝‍🧑🏽 • Best of luck for exam ❤️ </small>
+    <div style="display:flex;flex-direction:column;gap:8px;align-items:center;">
+      <button id="install-btn" class="btn" style="display:none;">Install App</button>
+      <small>Share to your friends 👨🏻‍🤝‍🧑🏽 • Best of luck for exam ❤️ </small>
+    </div>
   </footer>
 
   <script src="./app.js" defer></script>
+  <script>
+    // Register service worker
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(console.error);
+      });
+    }
+    // Prevent 300ms delay & double-tap zoom on buttons (iOS Safari fallback)
+    document.addEventListener('touchstart', () => {}, {passive:true});
+
+    // Install prompt handling
+    let deferredPrompt = null;
+    const installBtn = document.getElementById('install-btn');
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      if (installBtn) installBtn.style.display = 'inline-flex';
+    });
+    if (installBtn) {
+      installBtn.addEventListener('click', async () => {
+        if (!deferredPrompt) return;
+        installBtn.disabled = true;
+        try {
+          const choice = await deferredPrompt.prompt();
+          // choice.outcome may be 'accepted' or 'dismissed'
+        } catch (err) { console.warn(err); }
+        deferredPrompt = null;
+        installBtn.style.display = 'none';
+      });
+    }
+    window.addEventListener('appinstalled', () => {
+      if (installBtn) installBtn.style.display = 'none';
+    });
+  </script>
 </body>
 </html>

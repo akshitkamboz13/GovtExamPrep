@@ -56,6 +56,7 @@ PowerShell examples:\npython -m http.server 8000\n# or\nnpx http-server -p 8000\
     timerInterval: null,
     submitted: false,
   currentSetInfo: null, // {label, desc, range}
+  qStartTime: null, // timestamp when current question shown
   };
 
   // Utils
@@ -78,6 +79,7 @@ PowerShell examples:\npython -m http.server 8000\n# or\nnpx http-server -p 8000\
     const q = state.questions[state.index];
     if (!q) return;
     els.questionText.textContent = q.text;
+  state.qStartTime = performance.now();
 
     // Clear options
     els.options.innerHTML = '';
@@ -136,6 +138,37 @@ PowerShell examples:\npython -m http.server 8000\n# or\nnpx http-server -p 8000\
     Array.from(els.options.querySelectorAll('.option')).forEach((b) => b.disabled = true);
 
     applyAnswerFeedback(selected);
+
+    // Analytics tracking (per question attempts / correct / streak / avg time)
+    try {
+      // Derive stable key: prefer q.id else hash of text
+      const q = state.questions[state.index];
+      let key = (q && (q.id || q.qid)) ? ('id:' + (q.id || q.qid)) : null;
+      if (!key && q && q.text) {
+        // simple hash
+        let h = 0; const t = q.text; for (let i=0;i<t.length;i++){h=(h*31 + t.charCodeAt(i))|0;} key = 'tx:' + h;
+      }
+      if (key) {
+        const raw = localStorage.getItem('quiz.analytics') || '{}';
+        const stats = JSON.parse(raw);
+        if (!stats[key]) stats[key] = { attempts:0, correct:0, text: (q && q.text ? q.text.slice(0,140) : ''), streak:0, maxStreak:0, totalTimeMs:0 };
+        stats[key].attempts += 1;
+        const correctNow = selected === q.answerIndex;
+        if (correctNow) {
+          stats[key].correct += 1;
+          stats[key].streak = (stats[key].streak || 0) + 1;
+          if ((stats[key].streak||0) > (stats[key].maxStreak||0)) stats[key].maxStreak = stats[key].streak;
+        } else {
+          stats[key].streak = 0; // reset current streak
+        }
+        // time taken
+        if (state.qStartTime) {
+          const dt = performance.now() - state.qStartTime;
+          stats[key].totalTimeMs += dt;
+        }
+        localStorage.setItem('quiz.analytics', JSON.stringify(stats));
+      }
+    } catch (err) { /* ignore */ }
 
     // Update nav
     els.nextBtn.disabled = state.index === state.questions.length - 1 ? true : false;
@@ -262,11 +295,27 @@ PowerShell examples:\npython -m http.server 8000\n# or\nnpx http-server -p 8000\
     // Build result
     const total = state.questions.length;
     const percent = Math.round((state.score / total) * 100);
-    els.resultSummary.textContent = `You scored ${state.score}/${total} (${percent}%).${auto ? " (Auto-submitted on time up)" : ""}`;
+
+    // Lifetime aggregate accuracy from analytics
+    let lifetimeLine = '';
+    try {
+      const a = JSON.parse(localStorage.getItem('quiz.analytics') || '{}');
+      let att=0, cor=0;
+      Object.values(a).forEach(v => { att += v.attempts||0; cor += v.correct||0; });
+      if (att>0) {
+        const lp = Math.round((cor/att)*100);
+        lifetimeLine = ` Lifetime accuracy: ${cor}/${att} (${lp}%).`;
+      }
+    } catch(e) {}
+    els.resultSummary.textContent = `You scored ${state.score}/${total} (${percent}%).${auto ? " (Auto-submitted on time up)" : ""}${lifetimeLine}`;
 
     // Build review
     els.reviewList.innerHTML = '';
-    state.questions.forEach((q, i) => {
+  // Load analytics map once
+  let analytics = {};
+  try { analytics = JSON.parse(localStorage.getItem('quiz.analytics') || '{}'); } catch(e) {}
+
+  state.questions.forEach((q, i) => {
       const wrap = document.createElement('div');
       wrap.className = 'review-item';
       const your = state.answers[i];
@@ -284,6 +333,24 @@ PowerShell examples:\npython -m http.server 8000\n# or\nnpx http-server -p 8000\
       const correctLine = document.createElement('div');
       correctLine.textContent = `Correct: (${String.fromCharCode(97 + correct)}) ${q.options[correct]}`;
       wrap.appendChild(correctLine);
+
+    // Analytics snippet per question
+      try {
+        let key = (q && (q.id || q.qid)) ? ('id:' + (q.id || q.qid)) : null;
+        if (!key && q && q.text) {
+          let h = 0; const t = q.text; for (let j=0;j<t.length;j++){h=(h*31 + t.charCodeAt(j))|0;} key = 'tx:' + h;
+        }
+        const stat = key ? analytics[key] : null;
+        if (stat && stat.attempts > 0) {
+      const acc = Math.round((stat.correct / stat.attempts) * 100);
+      const avgMs = stat.attempts ? Math.round(stat.totalTimeMs / stat.attempts) : 0;
+      const meta = document.createElement('div');
+      meta.style.fontSize = '.7rem';
+      meta.style.opacity = .7;
+      meta.textContent = `History: ${stat.correct}/${stat.attempts} (${acc}%) • Avg time: ${avgMs} ms • Best streak: ${stat.maxStreak||0}`;
+      wrap.appendChild(meta);
+        }
+      } catch(e) {}
 
       if (q.explanation) {
         const expl = document.createElement('div');
@@ -973,5 +1040,85 @@ PowerShell examples:\npython -m http.server 8000\n# or\nnpx http-server -p 8000\
         if (e.key === 'ArrowDown') { e.preventDefault(); if (dec && !dec.disabled) dec.click(); }
       });
     });
+
+    // Analytics controls logic
+    const exportBtn = document.getElementById('export-analytics');
+    const importBtn = document.getElementById('import-analytics');
+    const resetBtn = document.getElementById('reset-analytics');
+    const importFile = document.getElementById('import-file');
+    const analyticsMeta = document.getElementById('analytics-meta');
+
+    function refreshAnalyticsMeta(){
+      try {
+        const a = JSON.parse(localStorage.getItem('quiz.analytics') || '{}');
+        let att=0, cor=0; Object.values(a).forEach(v=>{att+=v.attempts||0; cor+=v.correct||0});
+        if (analyticsMeta) analyticsMeta.textContent = att>0 ? `Tracked: ${att} attempts • Accuracy ${(cor/att*100).toFixed(1)}%` : 'No performance data yet.';
+      } catch(e){ if (analyticsMeta) analyticsMeta.textContent='Performance data unavailable.' }
+    }
+    refreshAnalyticsMeta();
+
+    if (exportBtn) exportBtn.addEventListener('click', () => {
+      try {
+        const data = localStorage.getItem('quiz.analytics') || '{}';
+        const blob = new Blob([data], {type:'application/json'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = 'quiz-analytics.json'; a.click();
+        setTimeout(()=>URL.revokeObjectURL(url), 1000);
+      } catch(e) { alert('Export failed'); }
+    });
+    if (importBtn) importBtn.addEventListener('click', () => { if (importFile) importFile.click(); });
+    if (importFile) importFile.addEventListener('change', (ev) => {
+      const file = ev.target.files && ev.target.files[0]; if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const incoming = JSON.parse(reader.result || '{}');
+          const existing = JSON.parse(localStorage.getItem('quiz.analytics') || '{}');
+          // merge: sum numeric fields; keep max for maxStreak; concat text if missing
+          Object.keys(incoming).forEach(k => {
+            const src = incoming[k];
+            if (!existing[k]) { existing[k] = src; }
+            else {
+              existing[k].attempts = (existing[k].attempts||0) + (src.attempts||0);
+              existing[k].correct = (existing[k].correct||0) + (src.correct||0);
+              existing[k].totalTimeMs = (existing[k].totalTimeMs||0) + (src.totalTimeMs||0);
+              existing[k].maxStreak = Math.max(existing[k].maxStreak||0, src.maxStreak||0);
+              // streak not merged (session only)
+              if (!existing[k].text && src.text) existing[k].text = src.text;
+            }
+          });
+          localStorage.setItem('quiz.analytics', JSON.stringify(existing));
+          refreshAnalyticsMeta();
+          alert('Import complete');
+        } catch(err){ alert('Import failed'); }
+      };
+      reader.readAsText(file);
+      ev.target.value='';
+    });
+    if (resetBtn) resetBtn.addEventListener('click', () => {
+      if (confirm('Reset all stored performance analytics?')) {
+        localStorage.removeItem('quiz.analytics');
+        refreshAnalyticsMeta();
+      }
+    });
+
+    // Optional: Prewarm cache of key JSON after service worker ready
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.ready.then(reg => {
+        // fetch metadata then message SW with file list
+        fetch('./metadata.json').then(r=>r.json()).then(meta => {
+          try {
+            const files = [];
+            if (meta && meta.exams) {
+              Object.values(meta.exams).forEach(ex => {
+                if (ex.subjects) Object.values(ex.subjects).forEach(s => { if (s.file) files.push('./'+s.file); });
+              });
+            }
+            reg.active && reg.active.postMessage({ type:'PREWARM', files: Array.from(new Set(files)) });
+          } catch(e) {}
+        }).catch(()=>{});
+      });
+    }
   });
 })();

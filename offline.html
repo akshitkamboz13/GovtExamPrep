@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Offline – Govt Exam Prep</title>
+<meta name="theme-color" content="#0e7afe" />
+<link rel="stylesheet" href="./styles.css" />
+<style>
+body,html{height:100%;display:flex;align-items:center;justify-content:center}
+.offline-box{max-width:480px;text-align:center;padding:32px;border:1px solid var(--border);background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)}
+.offline-box h1{margin:0 0 12px;font-size:1.4rem}
+.offline-actions{margin-top:18px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.small-note{margin-top:14px;font-size:.75rem;color:var(--muted)}
+</style>
+</head><body>
+<div class="offline-box">
+  <h1>You're Offline</h1>
+  <p>Core app shell is cached, but the requested content wasn't available. Reconnect and retry.</p>
+  <div class="offline-actions">
+    <button onclick="location.reload()" class="btn primary">Retry</button>
+    <button onclick="location.href='index.html'" class="btn">Home</button>
+  </div>
+  <p class="small-note">Tip: Install the app for more reliable offline access.</p>
+</div>
+</body></html>
